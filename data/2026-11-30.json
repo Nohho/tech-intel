@@ -1,0 +1,587 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T06:29:53+08:00",
+ "top10": [
+  {
+   "id": "tech-20261130-001",
+   "title": "特斯拉与SpaceX合并传闻持续发酵",
+   "title_en": "",
+   "summary": "马斯克本周密集谈及特斯拉与SpaceX的合并可能，话题涵盖超人视觉与机器人雄心，相关传闻持续搅动市场。特斯拉股价随合并消息起伏，投资者既看好两家公司在算力与机器人领域的协同，也担忧合并分散特斯拉的业务重心。谈判目前仍停留在探讨阶段，尚未公布正式方案。",
+   "text_en": "",
+   "outlet": "Benzinga",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeG53N2N3THZCeXlJUEJuRGY5NHVRR2FURnJmRnhJQVRBNjVSLTJ5MDluaUZjdnZ1R3h1MFd4V245R2k4MDdzLUo1UE1wbWFTVGJ1NDVlaWxibE9ySXU0ZUVON0JmM1I2WWRsdjBVU0RDOGxTSE10WVBNWDlNYTVvT0VhbDh4S3JIUEJUQld6M2l6dXJKYmhqeThzNHRTOUc2NzdhTHhUdE1mdEhYUXVBaEdmNW9HX3k2T3lqZVM5bWZzY3R3QUpUWW44UmlNclV4VHJidkRUMXBORHlxQXVNSzJRZHZNcEQ2VTZB?oc=5",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "section": "权重科技",
+   "tags": [
+    "并购"
+   ],
+   "time": "20:15",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-002",
+   "title": "中国叫停软银54亿美元收购ABB机器人业务",
+   "title_en": "",
+   "summary": "报道称中国已阻止软银以54亿美元收购ABB机器人业务的计划，技术紧张局势进一步升级。ABB机器人是全球工业机器人领域的重要资产，此次交易受阻被视为科技博弈向日本与欧洲企业传导的新信号。软银与ABB尚未就后续安排作出正式回应。",
+   "text_en": "",
+   "outlet": "Vocal",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX1dhM1QwX2Y2VjFYRlU1UjZuMi0xUDNkc1RoUk9walRqQTQ5Y19waEtDczhWdXRJV1JRMEF1WE1IY1FsTUZtaVhNdHNabXZpYjZwYjkwdXY4Nl81aXUxczRxczQ0ZnFQNzNBNzM1b0RrVmRrbVlCYVpVWFduSzVFY2RVck0zWFBzRUx1bGxldnBaUmdmYUV3bVBvemo0aFVObl9ZbWxmVDVQd3JqU1RaWEUxM3k?oc=5",
+   "company": "ABB",
+   "company_en": "ABB Ltd",
+   "ticker": "ABB",
+   "section": "机器人",
+   "tags": [
+    "并购",
+    "监管政策"
+   ],
+   "time": "21:13",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-003",
+   "title": "英伟达股价随黄仁勋去留大幅波动",
+   "title_en": "",
+   "summary": "报道回顾称，在黄仁勋缺席的11天里英伟达股价累计下跌近33%，其复出后又反弹约35%，凸显创始人对公司估值的巨大影响。黄仁勋本月早些时候短暂卸任、由首席财务官科莱特·克雷斯代理，随后经董事会一致投票恢复职务。市场仍在消化这一插曲对公司治理的启示。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUN2TWNqM0s1X1dpVkpYbnVlS2EzTGZzQ0p4c2thZmdiSkhnMU4xaFpxR3hJdG55aHgtdWV6LU15NnR0cDlnVTQ4VEdZcWlEaEhHeVdjMDJHTi1TZEZveEU2dGFrMmpSQmxfYjEzQzJDbTFRME5Va0M3emk3amRwelNvMTVpdFhfWkVaal9IbWtLbzYxa3J3?oc=5",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "section": "权重科技",
+   "tags": [
+    "股价异动",
+    "高管变动"
+   ],
+   "time": "00:43",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-004",
+   "title": "OpenAI内部文件显示约15%对话寻求人生建议",
+   "title_en": "",
+   "summary": "据《纽约时报》披露的OpenAI内部文件，约15%的ChatGPT对话涉及寻求人生建议，其中约一半与人际关系难题有关。文件指出，这类情感建议有时可能激化用户情绪，引发对AI聊天机器人在心理健康场景中角色的讨论。OpenAI尚未公开回应相关内容。",
+   "text_en": "",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261129/p12#a261129p12",
+   "company": "OpenAI",
+   "company_en": "OpenAI",
+   "ticker": null,
+   "section": "AI前沿",
+   "tags": [
+    "AI 模型"
+   ],
+   "time": "02:50",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-005",
+   "title": "DeepSeek V4 Pro安全评估称自我复制能力有限",
+   "title_en": "",
+   "summary": "DeepSeek委托中国AI安全咨询机构Concordia AI进行的评估显示，V4 Pro在自我复制或欺骗开发者方面的能力有限。这一结论由《南华早报》披露，被视为对前沿模型安全风险的阶段性回应。评估细节尚未公开，业界关注后续独立验证。",
+   "text_en": "",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261129/p5#a261129p5",
+   "company": "DeepSeek",
+   "company_en": "DeepSeek",
+   "ticker": null,
+   "section": "AI前沿",
+   "tags": [
+    "AI 模型"
+   ],
+   "time": "14:30",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-006",
+   "title": "DeepMind高管称强化学习推动Gemini能力跃升",
+   "title_en": "",
+   "summary": "谷歌DeepMind高级副总裁科雷·卡武库奥卢表示，强化学习方面的进展推动了该实验室近期的能力跃升。DeepMind近几个月已发布四款Gemini模型，训练方法的改进被视为关键驱动因素。这一表态呼应了业界关于强化学习成为模型能力新引擎的讨论。",
+   "text_en": "",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261129/p2#a261129p2",
+   "company": "Alphabet",
+   "company_en": "Alphabet",
+   "ticker": "GOOGL",
+   "section": "权重科技",
+   "tags": [
+    "AI 模型"
+   ],
+   "time": "13:55",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-007",
+   "title": "Meta智能眼镜在全球遭遇管控收紧",
+   "title_en": "",
+   "summary": "从澳大利亚与美国犹他州的学校，到英国与纽约的法庭、影院和泳池，多地正对包括Meta智能眼镜在内的智能眼镜出台限制措施。一些国家还在考虑更广泛的禁令，隐私与偷拍担忧成为争议焦点。Meta尚未就各地新规作出统一回应。",
+   "text_en": "",
+   "outlet": "WIRED",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMzdlUGRoYWVaa05aaVJxdzhGVnJfOHhQNk9BWk9KRnZuYVV0cWQ0UWdKMkZMRlRKRUdsZzg4WHpxalBVQWluV1hxRG9UamlXcVdEVTd3aUVFTGlEQ0swMGU3VXZmRlBvcm5LZEU1bXBxTWZ1aFI5bElyTklLQ2RQN3ZONmVnOTFMaTVQSGdWQ2U5UF9Cb1E?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "19:00",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-008",
+   "title": "华为因窃取商业秘密被判有罪",
+   "title_en": "",
+   "summary": "美国法院裁定华为窃取T-Mobile与思科商业秘密的罪名成立，华为面临高额处罚。案件涉及华为被控窃取T-Mobile手机测试机器人技术与思科相关商业秘密，审理历时多年。裁决公布后，华为尚未表示是否上诉。",
+   "text_en": "",
+   "outlet": "Ars Technica",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQUhsQW44MDBZYV9uLUN1ZkJRNHdXQ2xZcjg2ZjhIYXpZWXk5bkNFbG5LM0lJTmRmUHBhRDdoY3lLQXBXZTJ4X2kzcWlMd2pUdlVhQll1MTNUVlNaQ2Zhdmp0WVJPb2tWaEIxTlB0ZVNXbjdURDFoekNRZ2hPVjllOGxUQm5yelduY3JhYVg5YUNGaUJNb1BFWjgyaXZEaDkyb3VZMGtMTmpJWUNUM0VLM0tVVU4xMDBY?oc=5",
+   "company": "思科",
+   "company_en": "Cisco Systems",
+   "ticker": "CSCO",
+   "section": "权重科技",
+   "tags": [
+    "诉讼"
+   ],
+   "time": "00:33",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-009",
+   "title": "英伟达被曝要求新云厂商上报客户与算力需求",
+   "title_en": "",
+   "summary": "据The Information报道，英伟达在向新云厂商分配芯片前，要求对方提供客户名单及各自的算力需求；若数据中心建设延期，英伟达还可能收回芯片。这一做法凸显英伟达在AI算力供应链中的强势议价地位，也引发业界对分配公平性的关注。",
+   "text_en": "",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261129/p11#a261129p11",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "section": "权重科技",
+   "tags": [
+    "突发"
+   ],
+   "time": "02:10",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-010",
+   "title": "黄仁勋本周赴国会作证成市场焦点",
+   "title_en": "",
+   "summary": "随着美股期货走高，市场关注点转向本周的多项重磅事件，英伟达首席执行官黄仁勋赴国会作证位列其中。黄仁勋近期的去留风波与英伟达的芯片分配政策预计将成为质询焦点。同期公布的就业报告与Salesforce财报同样备受关注。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-does.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "04:28",
+   "date": "2026-11-30"
+  }
+ ],
+ "company_news": [
+  {
+   "id": "tech-20261130-011",
+   "title": "欧盟推迟讨论批准特斯拉自动驾驶技术",
+   "title_en": "",
+   "summary": "欧盟已推迟原定讨论批准特斯拉自动驾驶技术的会议，相关审议时间未定。特斯拉正推动其驾驶辅助系统在欧洲市场获得监管认可，延期意味着其欧洲落地时间表面临不确定性。特斯拉尚未就此置评。",
+   "text_en": "",
+   "outlet": "Reuters",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY2Y4eUpOVTVYVmhONGo0aGJyUF8yYXlZb3hCR3E4UGxUMk4xT08yTjlRSThYaEROejVsaVRhdjlFOEZpNmNYbVhUa1puUGxRLVIyT2NkejFuWjF5emVLeVY3V0EtQV9lVTRXZ3MzOEE4WndGdDBfcXhmcGwtRlI2bEUzR2pPNnBkUnJMTjNwMXFsYTRJNGRPWXU1LVJLSjc5ZDR6M3RlNFJwZVBzaGc0RnVha2FCREVZMTdtMEpMRQ?oc=5",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "03:36",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-012",
+   "title": "特斯拉FSD V15将于十二月推送",
+   "title_en": "",
+   "summary": "特斯拉计划在十二月推送完全自动驾驶系统V15版本更新，市场关注新版本在驾驶能力上的改进幅度。FSD仍是特斯拉估值叙事的核心组成部分，其每次大版本更新都会引发投资者与用户的密切关注。具体推送时间与功能细节尚未公布。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZVdVd0FwSnNqQm1nRXpDbTFQdFR5MVVOM09lc0R5QWFTWEhSLVVITndBZ1lqd0xtdFRLY0g5cmNVeEdLS1gzbDA3VHBDc0F4dmVrRjFrRndONWZvVEd5VVRhV1RKTEtETGZGZWs1U0JUb0NMWVY1VG5GS2Q3UDhPUlZPRTdmQXRnQ3BTbU9tajl1S2RsamJR?oc=5",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "section": "权重科技",
+   "tags": [
+    "新品发布"
+   ],
+   "time": "00:00",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-013",
+   "title": "特斯拉提交文件披露收购EMAG意向",
+   "title_en": "",
+   "summary": "特斯拉提交的监管文件显示，公司正在推进对EMAG的收购，消息推动其股价上涨。EMAG的具体业务与交易规模尚未披露，市场关注这笔收购与特斯拉制造或机器人业务的关联。特斯拉方面尚未正式公布交易细节。",
+   "text_en": "",
+   "outlet": "Benzinga",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYmsyMWFPLW9MN2laRmdNS0t0Qm9vN2wwbmpuaGt4c2VwcUwzR1NOUlJMbm42TjNjZFR5ckl5UUZNREZFVVFPVkRYblFLWldDd21FWEgwajFoYnlNcC1JN2VqRHQzQ0swUzd4S19VUTdUc0xoRWQ3X05TX3NBRmM2QTZ0dHRjREk1REgxa1ZFdlZDMjBoMUtxYm1jbmJJYzg3TzdJVFpuZDNqM2pzQXhTMHd5YjBuQ2JoUmVPVXdadTQtdzhwMjQydEcyQUFDWEI0YXlWajE0TQ?oc=5",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "section": "权重科技",
+   "tags": [
+    "并购"
+   ],
+   "time": "23:49",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-014",
+   "title": "特斯拉年度股东大会本周召开",
+   "title_en": "",
+   "summary": "特斯拉将于本周召开年度股东大会，投资者关注董事会议案与管理层对自动驾驶、机器人业务的最新表态。股东大会正值特斯拉与SpaceX合并传闻发酵之际，相关议题可能成为焦点。会议结果将于会后公布。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/m/f0793fab-875a-3e00-adbf-a45dca936278/tesla%E2%80%99s-annual-meeting-is.html?.tsrc=rss",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "section": "权重科技",
+   "tags": [
+    "突发"
+   ],
+   "time": "03:15",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-015",
+   "title": "微软卷入美军云系统泄露事件质询",
+   "title_en": "",
+   "summary": "微软被卷入围绕美国空军Cloud One云系统数据泄露事件的质询，相关调查正在推进。Cloud One是美军重要的云计算平台，事件涉及敏感数据的访问与防护问题。微软与空军方面尚未公布调查结论。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNemdNSjlnZzNrLVBDNXZ0M190eXl1TXB1akpmYkRRUWwyS3lQb2NzTlNrZG5yNlA2aXpWVkVKdC1hOFZhY1RXSHBHVjFaTmREV2JxbnhVQWc2T1JwcWQyTEpxem11S3lka1Y2VFIwbC1XSXpqZDFxZ3lwZXJWQkZXNjk5Z1lmZjctU3pvMFZiRU11Zw?oc=5",
+   "company": "微软",
+   "company_en": "Microsoft",
+   "ticker": "MSFT",
+   "section": "权重科技",
+   "tags": [
+    "突发"
+   ],
+   "time": "02:06",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-016",
+   "title": "亚马逊2200亿美元云支出计划带火AI基建股",
+   "title_en": "",
+   "summary": "亚马逊公布规模达2200亿美元的云支出计划后，市场开始筛选受益的AI基础设施股票。Alphabet等相关公司的股价表现成为关注焦点，云厂商的资本开支竞赛仍在升级。计划的具体投向与时间表尚未完全披露。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPenNfU3IzcnVxVzZrTGpLNTUxSDV1QmsxdU10cFhsR3h2WENsMldpV2pncHQydlpLOW9sdGFCa29mSmNEbUgyeEU1SDFNbm5pU3J3RU9za2dxWnhWVmJhdVVVZ05mb1BPTzQyTHJEVXp3TXlaUjJUaHdSalB3WkxJaWduSWJHSF9MWWtMMlFMd3I0dXE5U2V4UzJ1Z3J5Qjg?oc=5",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "section": "权重科技",
+   "tags": [
+    "股价异动"
+   ],
+   "time": "14:09",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-017",
+   "title": "知名基金建仓亚马逊13.9亿美元成最大持仓",
+   "title_en": "",
+   "summary": "亿万富翁斯蒂芬·曼德尔旗下的Lone Pine资本新开仓亚马逊13.9亿美元，该仓位已成为其最大持仓。机构大额建仓被视为对亚马逊云计算与AI业务前景的认可。文件未披露具体的建仓时间与成本。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN2NoRjRrTXRhMmNrWG1JV2FaZHMyeTdHOERjdXZCN3NDOERzdWVMTE1GbDB5OUkxVlRuOThhN25OU25rQlJ5OVI4M1RQNmNFSTltMEtCUlI5cFB0NXFfV0VDNmNGV29QN2dPS3pGLXF3WWNRZVlmUFNWSkp4Y2Iyekt0Q1daZUF0QjRSVEdtX01DV0NaRTJINUt3LWM0UXNYdnA0?oc=5",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "section": "权重科技",
+   "tags": [
+    "股价异动"
+   ],
+   "time": "03:18",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-018",
+   "title": "亚马逊11月上涨6%，跑赢纳斯达克",
+   "title_en": "",
+   "summary": "亚马逊11月累计上涨6%，同期纳斯达克下跌5%，跑赢大盘。报道回顾了亚马逊近期的走势，并探讨了历史经验对后市的启示。云计算与AI业务仍是市场关注的重点，投资者关注其云业务在假日季的表现。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOWJUWG9BTHJ1eTEtRzl3N0Z6elNNUDg5YTFOOTJhS3FwN2J0c3hrMmlqS1VneS1kcFZoZVI5Q1doRHdNMkR6QkJKNHNVYklhbHhzeVBIRXJnWkcyVzl1TXpvOENXNHRCQkYxRnRrZEFLU0xDZEt5VkFPXzRRaXFhN2hrdTM3OUVkcElrcHpLSlNZenpvd0RtX0hR?oc=5",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "section": "权重科技",
+   "tags": [
+    "股价异动"
+   ],
+   "time": "17:57",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-019",
+   "title": "本周市场看点：Salesforce财报领衔",
+   "title_en": "",
+   "summary": "本周市场将迎来多项重磅事件，包括Marvell、Okta、MongoDB与Salesforce等公司的财报，以及就业报告。Salesforce作为企业软件与AI应用的风向标，其业绩与指引将检验AI变现的实际进展。投资者还关注其代理式AI产品的订单情况。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-nov-29-2026/cNR5bmkR9n1?.tsrc=rss",
+   "company": "Salesforce",
+   "company_en": "Salesforce",
+   "ticker": "CRM",
+   "section": "软件云AI",
+   "tags": [
+    "财报"
+   ],
+   "time": "16:41",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-020",
+   "title": "荷兰政府力阻美国MATCH法案落地",
+   "title_en": "",
+   "summary": "荷兰政府正设法阻止美国MATCH法案通过，该法案可能影响阿斯麦等欧洲半导体设备商的对华业务。荷兰官员表示，相关立法将冲击跨大西洋半导体供应链的稳定。法案目前仍处于审议阶段，前景未定。",
+   "text_en": "",
+   "outlet": "Reuters",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR2pzRlRWd3NmU2NZYmZNSEFKdUpxRnp5QmtyOHl1OVR3dFVNdThNaTc5bXJEYVVCS2R6NlFpYmtwZlhXRnNOSzNwYlgyZ2ZoODBkdk83eVFzbGxCYTZoYW1YQnBEZzhOZFNQMTM0VDZVQWtfV3dpZURXSEtOak1Yc0Zyd29PLU5ZaW9FTFYyNUVaWlNjRDR1cUkySGgyb0JHeFJzaF9JN1pBXzBiVG1sQkEyX3B2cDg?oc=5",
+   "company": "阿斯麦",
+   "company_en": "ASML Holding",
+   "ticker": "ASML",
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "16:43",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-021",
+   "title": "印度自动下架法令令Meta卷入政治风波",
+   "title_en": "",
+   "summary": "印度莫迪政府的自动下架法令将Meta卷入政治风波，该法要求平台自动删除被标记的内容。批评者认为新规可能被用于压制异见，Meta在印度的合规压力随之上升。印度政府尚未就争议作出让步。",
+   "text_en": "",
+   "outlet": "Reuters",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVTZ2bTRUanBuNS1mNExCQzNNSHlnNmhab0pKZjNQM0JhbS1GUEpnaV80UWVzb0JZMkR1RE0wYk03djRVdmdGY0I1ZkF6S3RBOW53Y0dKNU15b1hXTlQ0SlhKYTE3RzBkUUtVMnR1NEtpRk1UclhZcFpOR1VnX2JCeHFDQ291bnZUaWZoU1BuT3Z1NFFWdTlBVHFZMWRnUmg3aGxFRXVpN0Q3Vnl3Qm1UUFQ3Y25XY3BlRmFtaDM1WF95NEVucWR3N2dyVks?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "01:53",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-022",
+   "title": "亚马逊与Meta商谈解除AI代理Muse封锁",
+   "title_en": "",
+   "summary": "据报道，亚马逊与Meta正就解除对AI代理产品Muse的封锁进行谈判，封锁涉及双方平台间的互操作限制。谈判若达成，将改善两家公司在AI代理生态中的合作。双方均未证实谈判细节。",
+   "text_en": "",
+   "outlet": "TechCrunch",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSHFMME9sY3NJajRoUmFLeXBMMEd5TkZWRkpMTkdKU1c1aUo5RnVxNjBmdHY5VkdQLUVKZDY2cTNqek1HVDVTWkJYSEhmellKWk9fNGQ2SW1OcnYxNWFZaWRxb05qQTJPbFd3WW5sOFFCU3hPaTFlSUJVdWdQWE9ySnQ5a3NfbFZIUVM5UlR2d1R1ZkFOLXNycTVFX3NIa05FaGd0UTZibw?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "section": "权重科技",
+   "tags": [
+    "战略合作"
+   ],
+   "time": "22:10",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-023",
+   "title": "AMD被指2027年挑战英伟达AI王座",
+   "title_en": "",
+   "summary": "分析师贝丝·金迪格认为，AMD正凭借新一代AI芯片在2027年向英伟达的AI市场主导地位发起挑战。AMD近期在推理与训练市场的份额稳步提升，机构对其产品路线图的评价趋于积极。英伟达仍占据高端AI芯片市场的主导位置。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGZNSU9GU1pCRTU4cDBnNDJ0M3R4V3BodlFUbnlEbUhyamlURXp3dVFrZVVWUlhDZTdsYnRHZHlsZXdKSHoxTEpIWEd2MjExVVV1WlBBaENrbkZ0TUVEMTFleEpMLVJReU9uX3YzcDdSZm1UQmxEZFhKR21OZEVlVXJTWWdfUTlCZ1A4U2hOU29BdlVt?oc=5",
+   "company": "超威半导体",
+   "company_en": "Advanced Micro Devices",
+   "ticker": "AMD",
+   "section": "权重科技",
+   "tags": [
+    "AI 模型"
+   ],
+   "time": "15:33",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-024",
+   "title": "Salesforce被指为低估的AI与云计算股",
+   "title_en": "",
+   "summary": "报道认为Salesforce是一只被低估的AI与云计算股票，其云业务与AI产品线的增长尚未充分反映在估值中。分析师看好其代理式AI产品的变现潜力。Salesforce将于本周公布财报，市场关注其业绩指引。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUG03YXVmN3BBTVBKQTd5VXFwb0VjcHRrTzU0S201Z2lhOEs2X0ZmQ0Z0ZXUzZnJXT18wUF9XVmdOWTVMY21FN3ZkeG5hbkplME8zMXhPNUlIRWxtN1hBaVJuUWN6eFVBQl9GQmRLVm53cUxvZmtfdW9mbl9xX213NTVhcElUS3RDcXlxQ3F6ZFhrM2d0VWE4YkUxWEV5ZkU5?oc=5",
+   "company": "Salesforce",
+   "company_en": "Salesforce",
+   "ticker": "CRM",
+   "section": "软件云AI",
+   "tags": [
+    "股价异动"
+   ],
+   "time": "21:16",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-025",
+   "title": "英伟达与440亿美元太空AI建设计划挂钩",
+   "title_en": "",
+   "summary": "报道探讨了英伟达与一项规模达440亿美元的太空AI建设计划之间的关联，太空算力正成为AI基础设施的新前沿。SpaceX等公司推动的轨道数据中心构想，使芯片厂商的订单想象空间进一步扩大。相关计划的落地时间仍不明确。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFgxVXNGN1kydkYwbmVuQTlHV0g1elZKMWNYenhJdjZjUVJLSkM2b1hzZHBCcWEtcWtLR0xraDBmSVJSRDlwWUI1U1JPcDltblNwRnZPOXduYW1pbUk1U3ZkanFfU3BQYjdDY3ZPMHZYZWh1cE44QWVOS04zVFJRSmt3M1pCaVJmZkh2dkZaZ2g?oc=5",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "section": "权重科技",
+   "tags": [
+    "战略合作"
+   ],
+   "time": "22:05",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-026",
+   "title": "黄仁勋参议院听证会看点",
+   "title_en": "",
+   "summary": "报道梳理了投资者在黄仁勋参议院听证会期间应关注的问题，包括芯片出口管制、AI算力分配与公司治理等议题。听证会正值黄仁勋去留风波之后，其表态受到市场密切关注。质询内容可能影响投资者对英伟达监管风险的判断。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ3A3MVl0RnBiRUxWWTlBQWI2eUN6bEkySDNuUHBmenQzalB2T2dNSW5IUHdOajd6STdyXzBTOHgySXlqandFbVJtSC02OC1kOUhvUFFsZ0JaMUJ5WEFRUHlTdEF4WlJULWxsUG1jblpBNTZVdUpmamF0YVEzQkMzNzBLTlZRVS1Menh5ZzBYRFBwc2tZV1pyN3M1VGhwSmhXYnc4?oc=5",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "00:55",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-027",
+   "title": "英伟达是世代性买入机会还是AI交易最大陷阱",
+   "title_en": "",
+   "summary": "报道探讨了英伟达究竟是世代性的买入机会，还是AI交易中最大的陷阱，看多与看空观点分歧明显。支持者看重其在AI算力市场的统治地位，质疑者则担忧估值与竞争加剧。市场等待本周黄仁勋国会作证与后续财报提供更多线索。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQlpLQTVoaWpZMnJRZW9DeXR0eFZxY09DSHpocGlBQ19wcDNkZWZHQ0JjZ2NnQVdiMGVncDhpU1pyLXFhY2wzM01mMWZlTmRQZUt3c3RrUmVRRFk2d0FvbUNPWW9iV0VaekFDQjg1MXJDaEJNM2RjSkhuTVl1NmtsUTBWSmZvN2Y5V3ZmaEJfMzE5dC1UWHpzWmRFN1ZuS3RzQWFNTkVlX1B0VTh3aGxyM2NsQ08zQl95Vmg3Z25oSk4yTHhDWkVMUTFwZ3ZxVHM?oc=5",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "section": "权重科技",
+   "tags": [
+    "股价异动"
+   ],
+   "time": "19:00",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-028",
+   "title": "美光12月17日财报前瞻重于业绩本身",
+   "title_en": "",
+   "summary": "美光将于12月17日公布财报，市场认为下季度业绩指引比当期数字更重要。投资者关注存储价格走势与AI需求对美光订单的拉动，以及管理层对下一财季的展望。分析预计财报日前后存储板块波动可能加大。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWIzRHVjck9nSnNQQVF0am1kT0JOUnN2YVYwb2NWdVJIUUJQYnM0a0xJU1BkRnVCR3dQM1F0NE14emF2Zkl6NGhVY296Y3B3dWdEVmJEaTZqc05YRi1vVVl4NzdZY2M4NnBKcjRreEprQzZmdG5jUV9SY0VXR2RsZVVYaldHV2dab2wyUzJzcEwwbnF1TzcyTldB?oc=5",
+   "company": "美光",
+   "company_en": "Micron Technology",
+   "ticker": "MU",
+   "section": "权重科技",
+   "tags": [
+    "财报"
+   ],
+   "time": "08:57",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-029",
+   "title": "巴西监管机构研讨亚马逊收购iRobot的竞争影响",
+   "title_en": "",
+   "summary": "巴西竞争监管机构CADE将举行研讨会，评估亚马逊拟议收购iRobot对市场竞争的影响。iRobot的扫地机器人业务与亚马逊智能家居生态存在协同可能，交易仍需多国监管批准。研讨会结论可能影响交易的推进节奏。",
+   "text_en": "",
+   "outlet": "www.gov.br",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT1daSXM5ZGFWWEFDLUxGb21sUE1Jc0NxcWdZb2NZcGs5Y0ZGYU9jVXNPU1lBT3ByVjRBYmZFbzNrRzVfUWVKb20xejBFUmtNSVdvb2RlUUVaVEViOWdzSDdoSW41b0hfUTl6TGtETjY5bDdTMlhaWjNvbjVmdDdlRTRnTm43ZjBaRGxQVHdCVmhoTWwxM1ZmNmUtbkdkNnU0WE56SG40QmxqY0M5T1YzaWlrSjRfcWtReXl2QWxDU1BvUEN3YzgwTQ?oc=5",
+   "company": "iRobot",
+   "company_en": "iRobot Corporation",
+   "ticker": "IRBT",
+   "section": "机器人",
+   "tags": [
+    "并购"
+   ],
+   "time": "20:48",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tech-20261130-030",
+   "title": "UiPath现金流价值引市场关注",
+   "title_en": "",
+   "summary": "分析认为，从现金流角度看UiPath股价可能被低估，近期市场对该股的关注度有所上升。UiPath作为机器人流程自动化厂商，正尝试将AI代理能力融入其产品线。公司尚未公布新的业绩指引。",
+   "text_en": "",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQklTdEdkNWJKM2dyMUN3Qk5XSkhSdlJjY3FGRXZJT0FxVjVxdWFzLTlHWFE0Z09yMlNhc0twbHNkMDlUaHJkd2k5SXYxZlB1eWczNUl6RXRWc1Bid2ZzMnJwTTNHTHlYYTZsbzRKWWg4VlV0cVlmd3M4dWY4R0lVWUttbUwtbXd5b0ZoQ19pdkZybDlUNnJJ?oc=5",
+   "company": "UiPath",
+   "company_en": "UiPath Inc",
+   "ticker": "PATH",
+   "section": "机器人",
+   "tags": [
+    "股价异动"
+   ],
+   "time": "02:08",
+   "date": "2026-11-30"
+  }
+ ],
+ "breaking": [],
+ "anchors": [
+  {
+   "date": "2026-12-17",
+   "label": "美光发布财报"
+  }
+ ]
+}
