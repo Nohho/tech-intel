@@ -1,0 +1,580 @@
+{
+ "breaking": [],
+ "company_news": [
+  {
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-011",
+   "outlet": "Yahoo Finance",
+   "section": "权重科技",
+   "summary": "英伟达正扩大其股票回购计划，AI支出增长持续推动公司收入上升。回购加码被视为管理层对现金流与未来增长的信心信号。市场同时关注英伟达在国会作证与董事会改组等治理议题上的进展。",
+   "tags": [
+    "股价异动"
+   ],
+   "text_en": "",
+   "ticker": "NVDA",
+   "time": "05:50",
+   "title": "英伟达扩大股票回购计划",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-expanding-buyback-program-215026906.html?.tsrc=rss"
+  },
+  {
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-012",
+   "outlet": "Yahoo Finance",
+   "section": "权重科技",
+   "summary": "英伟达在国会质询前加强了自身的出口管制措施，以回应外界对其芯片流向的关切。公司正面临立法者对其对华销售与合规体系的密集审视。强化管制被视为英伟达在听证前主动缓和监管压力的举措。",
+   "tags": [
+    "监管政策"
+   ],
+   "text_en": "",
+   "ticker": "NVDA",
+   "time": "05:37",
+   "title": "英伟达在国会质询前强化出口管制",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/m/f77f8177-77d3-3b94-a55a-d9f2695e3282/nvidia-strengthens-export.html?.tsrc=rss"
+  },
+  {
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-013",
+   "outlet": "Techmeme",
+   "section": "权重科技",
+   "summary": "英伟达表示，新设的三个监管岗位将直接向黄仁勋汇报，其中包括合规负责人。这一安排与公司此前所说的向专门委员会汇报有所不同。监管架构的调整正值公司面临国会质询与治理批评之际。",
+   "tags": [
+    "高管变动"
+   ],
+   "text_en": "",
+   "ticker": "NVDA",
+   "time": "02:50",
+   "title": "英伟达新设三个监管岗位直接向黄仁勋汇报",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261130/p38#a261130p38"
+  },
+  {
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-014",
+   "outlet": "Yahoo Finance",
+   "section": "权重科技",
+   "summary": "知名对冲基金Point72对英伟达进行了大手笔押注，认为强劲的AI需求将继续支撑公司业绩。机构资金的持续流入反映出华尔街对英伟达增长前景的分歧正在收窄。英伟达股价近期随AI板块波动，机构动向备受关注。",
+   "tags": [
+    "股价异动"
+   ],
+   "text_en": "",
+   "ticker": "NVDA",
+   "time": "05:47",
+   "title": "Point72重仓英伟达，看好AI需求持续",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/point72-makes-big-bet-nvidia-214729156.html?.tsrc=rss"
+  },
+  {
+   "company": "微芯科技",
+   "company_en": "Microchip Technology",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-015",
+   "outlet": "Yahoo Finance",
+   "section": "芯片半导体",
+   "summary": "微芯科技计划分拆其数据中心解决方案业务，以更聚焦核心业务并释放业务价值。分拆方案的细节与时间表尚未公布。市场关注分拆后的数据中心业务能否借助AI基础设施需求获得独立估值。",
+   "tags": [
+    "并购"
+   ],
+   "text_en": "",
+   "ticker": "MCHP",
+   "time": "05:32",
+   "title": "微芯科技计划分拆数据中心解决方案业务",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/m/d4132d63-7d78-3beb-a7fe-2c536d2851c5/microchip-plans-to-spin-off.html?.tsrc=rss"
+  },
+  {
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-016",
+   "outlet": "Yahoo Finance",
+   "section": "AI前沿",
+   "summary": "Anthropic股价重新站上IPO发行价，显示市场对其AI业务前景的信心有所恢复。公司近期在模型能力与商业化方面的进展受到投资者关注。分析师仍在评估其高估值与盈利路径之间的平衡。",
+   "tags": [
+    "股价异动"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "05:19",
+   "title": "Anthropic股价重回IPO发行价上方",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html?.tsrc=rss"
+  },
+  {
+   "company": "Alphabet",
+   "company_en": "Alphabet",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-017",
+   "outlet": "Yahoo Finance",
+   "section": "权重科技",
+   "summary": "数据显示，谷歌在热门AI模型市场上的支出首次超过Anthropic，成为该平台最大的模型供应商。OpenRouter的数据还显示，11月29日当天用户在谷歌模型上的花费首次超过Anthropic。这一变化反映出Gemini系列模型的采用正在加速。",
+   "tags": [
+    "AI 模型"
+   ],
+   "text_en": "",
+   "ticker": "GOOGL",
+   "time": "04:04",
+   "title": "谷歌AI模型支出首超Anthropic",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/technology/article/google-overtakes-anthropic-in-ai-model-spending-on-popular-ai-model-marketplace-200451906.html?.tsrc=rss"
+  },
+  {
+   "company": "Alphabet",
+   "company_en": "Alphabet",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-018",
+   "outlet": "Yahoo Finance",
+   "section": "权重科技",
+   "summary": "知情人士称，Alphabet支持的云计算公司Crux AI正寻求将一笔220亿美元的贷款扩大至290亿美元，用于购买芯片并出租算力。该公司由黑石与Alphabet共同支持，业务模式是购入芯片后向客户出租算力。贷款扩容反映出AI算力租赁市场的融资需求仍在快速增长。",
+   "tags": [
+    "融资"
+   ],
+   "text_en": "",
+   "ticker": "GOOGL",
+   "time": "03:44",
+   "title": "Alphabet旗下Crux AI拟将220亿美元芯片贷款扩至290亿美元",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/technology/ai/articles/crux-ai-seeks-expand-22b-194400328.html?.tsrc=rss"
+  },
+  {
+   "company": "科磊",
+   "company_en": "KLA Corporation",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-019",
+   "outlet": "Yahoo Finance",
+   "section": "芯片半导体",
+   "summary": "科磊上调了芯片设备市场展望，先进封装业务收入大幅增长。公司认为AI芯片对先进封装的需求正在加速，相关设备订单保持强劲。这一展望为半导体设备板块的复苏提供了新的支撑。",
+   "tags": [
+    "财报"
+   ],
+   "text_en": "",
+   "ticker": "KLAC",
+   "time": "04:46",
+   "title": "科磊上调芯片设备市场展望，先进封装收入激增",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/kla-klac-raises-chip-equipment-204621235.html?.tsrc=rss"
+  },
+  {
+   "company": "帕兰提尔",
+   "company_en": "Palantir Technologies",
+   "date": "2026-11-27",
+   "first_party": false,
+   "id": "tech-20261201-020",
+   "outlet": "Reuters",
+   "section": "软件云AI",
+   "summary": "波兰与帕兰提尔签署了一份价值3亿美元、为期五年的合同。交易显示欧洲国家对美国AI与数据分析平台的需求持续增长。帕兰提尔正加速拓展其政府业务版图，欧洲市场成为重要增长点。",
+   "tags": [
+    "战略合作"
+   ],
+   "text_en": "",
+   "ticker": "PLTR",
+   "time": "22:48",
+   "title": "波兰与帕兰提尔签下五年3亿美元合同",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcE9acGJ4ZnNpRGhDSXVvN1lpUWNyQTlJalVfQ25acTN3Q0JuTW9ydHFPb3paNUx4MEQxQUhpSnVfV0xwaEVvblo3NG8xOGtMZHlLdEs0Qi1iSGVhM1RYcVg4ZlhjU0VfYW9ReFk2cU1DdXVWMzVweElzQjkyN0ZZUFZjTDNaZmk4TF9jTnhGZDVDRnRuVWxaaUhxckxQTEJQYVJmTERxRFlGaFpNSGc?oc=5"
+  },
+  {
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-021",
+   "outlet": "Reuters",
+   "section": "权重科技",
+   "summary": "Meta将简化Facebook与Instagram上的违规内容举报流程，以回应欧盟的调查并避免科技罚款。欧盟此前对Meta的内容审核机制提出质疑。调整显示Meta正通过合规让步缓和与欧盟监管机构的紧张关系。",
+   "tags": [
+    "监管政策"
+   ],
+   "text_en": "",
+   "ticker": "META",
+   "time": "01:50",
+   "title": "Meta简化违规内容举报流程，避开欧盟科技罚款",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNclpaeHhIcGFWS2dKV3J6WW1YT3JVNDR4TjlXam9VN0hIdUdLZWtoVjJLYV9qSWRZbF9hampjSUZVblRRSk9aT045Nzl5UDJ2c19JZ2tCS1Jud0ZKR0NPQm1sUTk4c3o3WWhhSm9HQW10bmxRcUx3bVNuYTNnZ0RNRWxKMy1sWktKZGUwZFFDQ2RSY3g5b2p6WUJxZGxyODBiMHFjM3ZmV0tBV0hC?oc=5"
+  },
+  {
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-022",
+   "outlet": "Reuters",
+   "section": "权重科技",
+   "summary": "知情人士称，亚马逊与微软的云业务将受到欧盟新的大型科技守门人规则约束，合规要求将进一步收紧。欧盟正扩大对云服务市场的监管覆盖，相关规则可能影响两家公司在欧洲的运营方式。正式决定尚未公布。",
+   "tags": [
+    "监管政策"
+   ],
+   "text_en": "",
+   "ticker": "AMZN",
+   "time": "02:01",
+   "title": "亚马逊与微软云业务将受欧盟新大型科技守门人规则约束",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVRoZmNMcVJQSkF3VE1jcVRiRTVjQ2Q5NGhFQTBfVktLeU5iTWJ4WEk3d1d2aS01UXBqbzBKOEZFTExTOTktNmR0amhZR1NfRGFnSndWM3dKVFFZMXFfQVRzZlVOOEMzdGlqVUVUOGdPazlzRXF1a0JhUXJ0TEdVUzdvNEhEQzZEWUZlNDJQVTM5eEV6ak5Yd0ZMMFlmbmRaX1JHc3pwWmktSEdQMzdsX0xDODc5eTBuNlZfdjlZd2NQZUZ2bHFDNE93?oc=5"
+  },
+  {
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "date": "2026-11-30",
+   "first_party": false,
+   "id": "tech-20261201-023",
+   "outlet": "Reuters",
+   "section": "权重科技",
+   "summary": "亚马逊云科技为Quick生产力软件增加了新的AI工具，以在办公软件市场与谷歌和微软竞争。这是亚马逊再次进军生产力软件领域，借助AI助手功能争夺企业用户。新工具的上线正值年末购物季，亚马逊正加大对企业软件市场的投入。",
+   "tags": [
+    "新品发布"
+   ],
+   "text_en": "",
+   "ticker": "AMZN",
+   "time": "16:05",
+   "title": "AWS为Quick生产力软件增加AI工具，对标谷歌与微软",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaTEwUlNhMzc5cXBFWnVXMGROaFE2WFhrUHhreDNuR0hfSnotY05ZUnVjNjh1LU9aWXUycDg1WmpDLS1ZanRHbHFUbDc3T1oyT0ZaeFk5cVdycU5nN281Y09aUkVtdklqMkpXWlBjMjhvZXJrLTJfdWxpaG5ra2RaRW84X0lGODdrTEpoLVg1U3pmT2pBN1cwM0Z6QVA0VEp1dXc4YzFHblRMWnFrR1FJaW0wOXNuN2Q4a0M2YXRnYXNxYXRXUGRYU1BvRENQYlk?oc=5"
+  },
+  {
+   "company": "Alphabet",
+   "company_en": "Alphabet",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-024",
+   "outlet": "Techmeme",
+   "section": "权重科技",
+   "summary": "谷歌调整了其AI训练政策，允许用户更精细地控制搜索历史是否用于AI训练。此前相关政策引发用户对数据使用的担忧。政策回调显示谷歌正回应用户对AI数据隐私的关切。",
+   "tags": [
+    "监管政策"
+   ],
+   "text_en": "",
+   "ticker": "GOOGL",
+   "time": "01:50",
+   "title": "谷歌收回AI训练政策，给用户更细的控制权",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261130/p34#a261130p34"
+  },
+  {
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-025",
+   "outlet": "Yahoo Finance",
+   "section": "权重科技",
+   "summary": "华尔街科技股经历了18年来表现最差的11月，AI板块回调拖累大盘。不过市场在月末出现反弹，科技股正延续复苏势头。投资者关注12月国会听证等事件对科技板块的影响。",
+   "tags": [
+    "股价异动"
+   ],
+   "text_en": "",
+   "ticker": "NVDA",
+   "time": "04:42",
+   "title": "科技股遭遇18年来最惨11月",
+   "title_en": "",
+   "url": "https://uk.finance.yahoo.com/news/wall-street-tech-stocks-suffer-204247617.html?.tsrc=rss"
+  },
+  {
+   "company": "高通",
+   "company_en": "Qualcomm",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-026",
+   "outlet": "Yahoo Finance",
+   "section": "芯片半导体",
+   "summary": "高通的AI芯片业务通过一笔2亿美元融资获得新的合作纽带，相关资金将支持其AI芯片布局。交易显示投资者对AI芯片赛道的热情正从头部厂商向产业链上下游扩散。",
+   "tags": [
+    "融资"
+   ],
+   "text_en": "",
+   "ticker": "QCOM",
+   "time": "03:10",
+   "title": "高通AI芯片业务通过2亿美元融资获得新合作纽带",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-gains-ai-chip-191018837.html?.tsrc=rss"
+  },
+  {
+   "company": "AppLovin",
+   "company_en": "AppLovin",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-027",
+   "outlet": "Yahoo Finance",
+   "section": "软件云AI",
+   "summary": "分析认为，AppLovin的AI广告引擎潜力可能远超其手游业务，成为公司未来增长的核心驱动力。公司正将AI技术应用于广告投放优化，相关业务的增长前景受到市场关注。投资者正重新评估AppLovin的业务结构与估值逻辑。",
+   "tags": [
+    "AI 模型"
+   ],
+   "text_en": "",
+   "ticker": "APP",
+   "time": "04:40",
+   "title": "AppLovin的AI广告引擎潜力或远超手游",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/media-advertising/articles/applovin-app-ai-advertising-engine-204010021.html?.tsrc=rss"
+  },
+  {
+   "company": "xAI",
+   "company_en": "xAI",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-028",
+   "outlet": "Techmeme",
+   "section": "AI前沿",
+   "summary": "SpaceXSI将Cursor桌面应用更名为Grok Build，原Grok Build终端界面则成为其终端配套工具。新品牌整合了Cursor的智能体框架与第三方模型支持。更名显示xAI正统一其开发者工具的产品线。",
+   "tags": [
+    "新品发布"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "04:15",
+   "title": "Grok Build更名：Cursor桌面应用改名，终端版成为配套工具",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261130/p42#a261130p42"
+  },
+  {
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-029",
+   "outlet": "Bloomberg Law News",
+   "section": "权重科技",
+   "summary": "Meta前WhatsApp安全高管针对公司的报复诉讼继续推进，法院已允许相关指控进入下一阶段。诉讼涉及该高管在任期间提出的安全关切与随后的离职处理。案件进展可能使Meta面临新的舆论与合规压力。",
+   "tags": [
+    "诉讼"
+   ],
+   "text_en": "",
+   "ticker": "META",
+   "time": "01:24",
+   "title": "Meta前WhatsApp安全高管报复诉讼继续推进",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYmh0WmF5WTc2cXE4NExSNUY3dGJXZHZkLXZ4cFdsVU9qcmRfNGRNQVhxM1RRbjR4Q0tkSHJiUmpGRk5LWHRRT3R1ZmRQZ2hNTzRKenA3WFZtR2xFUlNyN3pyN0RTVUMxbmpnV1IxdEJjZnhXSk9HVFJfWllXeGNJS3RjQmcybzZXbEwtZjlMd2dza3pBUmlvS2hVbHk2UnZucmU2NktENVRLYzJFY3NaZmJoQQ?oc=5"
+  },
+  {
+   "company": "奈飞",
+   "company_en": "Netflix",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-030",
+   "outlet": "Yahoo Finance",
+   "section": "权重科技",
+   "summary": "报道称奈飞挖来两位明星电影高管，以强化其电影业务布局。奈飞正加大对原创电影的投入，面对流媒体竞争加剧，高管引援被视为提升内容竞争力的重要举措。两人加盟的具体分工尚未公布。",
+   "tags": [
+    "高管变动"
+   ],
+   "text_en": "",
+   "ticker": "NFLX",
+   "time": "04:29",
+   "title": "奈飞挖来两位明星电影高管",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/m/bd46e7e3-f6c3-3ea1-8b3a-db5af7478c34/netflix-nabs-2-star-film.html?.tsrc=rss"
+  }
+ ],
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T06:30:00+08:00",
+ "top10": [
+  {
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "date": "2026-11-30",
+   "first_party": false,
+   "id": "tech-20261201-001",
+   "outlet": "WSJ",
+   "section": "权重科技",
+   "summary": "华尔街日报报道，特斯拉与SpaceX的合并谈判已进入后期阶段，双方正就合并价格展开磋商，交易有望整合马斯克旗下两大旗舰资产。消息推动特斯拉股价走高，市场预测平台显示年底前达成交易的概率已升至55%。合并若成行，将把电动车、机器人与航天业务置于同一上市公司之下，但中国业务敞口与估值分歧仍是关键变数。",
+   "tags": [
+    "并购"
+   ],
+   "text_en": "",
+   "ticker": "TSLA",
+   "time": "16:14",
+   "title": "特斯拉与SpaceX合并谈判进入后期",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5"
+  },
+  {
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-002",
+   "outlet": "Techmeme",
+   "section": "AI前沿",
+   "summary": "消息人士称，Anthropic计划公布一种量子算法，可破解广泛使用的NIST后量子加密标准ML-KEM，即Kyber。若属实，这将对全球密码体系与后量子迁移进程产生重大冲击。Anthropic尚未正式确认，相关细节有待官方发布。",
+   "tags": [
+    "AI 模型",
+    "突发"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "05:15",
+   "title": "Anthropic拟公布可破解后量子加密标准的量子算法",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261130/p45#a261130p45"
+  },
+  {
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-003",
+   "outlet": "Techmeme",
+   "section": "权重科技",
+   "summary": "知情人士称，英伟达正考虑扩大董事会规模或更换部分现任成员，以回应外界对其监督与治理力度不足的批评。相关方案仍在讨论阶段，尚未最终确定。这一动向出现在黄仁勋赴国会闭门作证前夕，英伟达的治理结构正受到前所未有的审视。",
+   "tags": [
+    "高管变动"
+   ],
+   "text_en": "",
+   "ticker": "NVDA",
+   "time": "02:35",
+   "title": "英伟达拟改组董事会以强化监管",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261130/p37#a261130p37"
+  },
+  {
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-004",
+   "outlet": "Techmeme",
+   "section": "权重科技",
+   "summary": "英伟达宣布与Crusoe、Highrise AI、Nebius和SDS AI合作，在以色列建设AI基础设施，计划到2030年部署超过20万枚先进芯片。这是英伟达在中东地区规模最大的算力布局之一，合作方将共同建设数据中心与算力服务。项目被视为英伟达全球算力版图扩张的又一步。",
+   "tags": [
+    "战略合作"
+   ],
+   "text_en": "",
+   "ticker": "NVDA",
+   "time": "02:15",
+   "title": "英伟达宣布在以色列建设AI基础设施，2030年前部署逾20万枚先进芯片",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261130/p36#a261130p36"
+  },
+  {
+   "company": "阿斯麦",
+   "company_en": "ASML Holding",
+   "date": "2026-11-30",
+   "first_party": false,
+   "id": "tech-20261201-005",
+   "outlet": "Bloomberg.com",
+   "section": "权重科技",
+   "summary": "摩根大通警告，美国拟议中的新出口管制措施可能使阿斯麦损失约10%的2028年预期收入。荷兰政府正寻求欧盟支持以应对美方针对阿斯麦的出口限制，荷兰首相计划在G20期间与特朗普讨论此事。相关管制仍在酝酿阶段，落地细节尚未明确。",
+   "tags": [
+    "监管政策"
+   ],
+   "text_en": "",
+   "ticker": "ASML",
+   "time": "20:15",
+   "title": "摩根大通警告：美国新出口管制或令阿斯麦损失10%的2028年收入",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbmpSNjQ3cmpBMXZzMnZETE91cE93TmxvbzBIZ3Atb1hMTHBZOHNHUTB4LURROHItdW1uVmdsQU1CMXA2TjJuM2Vla2VUVE03aW9nSFpacFdNcXJhSzdyVy1FS2Zsd0V0NER6alI1M0NIc2R2TXJ6Qlk1M1ptS2NYZi1NXzFPT2JTWDgwLUxSSWZ0c3QwV0lud3hHdEtNN1hLTlRaMUhqNE50b0VvV2xv?oc=5"
+  },
+  {
+   "company": "博通",
+   "company_en": "Broadcom",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-006",
+   "outlet": "Yahoo Finance",
+   "section": "权重科技",
+   "summary": "摩根士丹利将博通列为首选芯片股，取代英伟达，并认为其股价有61.7%的上行空间。分析师看好博通在定制AI芯片与网络业务上的增长前景。这一调整反映出华尔街对AI芯片竞争格局的重新评估，博通正成为英伟达之外最受关注的AI算力标的。",
+   "tags": [
+    "股价异动"
+   ],
+   "text_en": "",
+   "ticker": "AVGO",
+   "time": "05:32",
+   "title": "博通取代英伟达成为摩根士丹利首选芯片股，目标价隐含61.7%上行空间",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/technology/articles/broadcom-replaces-nvidia-morgan-stanley-213200980.html?.tsrc=rss"
+  },
+  {
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-007",
+   "outlet": "Techmeme",
+   "section": "权重科技",
+   "summary": "知情人士称，GPU服务器厂商正提供更快的交付与折扣，部分多年期英伟达GPU租赁价格已下跌20%以上。美国对中国远程访问算力的限制加剧了供给过剩的担忧。算力租赁市场降温，被视为AI基础设施热潮进入调整期的又一信号。",
+   "tags": [
+    "股价异动"
+   ],
+   "text_en": "",
+   "ticker": "NVDA",
+   "time": "04:40",
+   "title": "GPU租赁价格下滑，服务器厂商降价抢单",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261130/p43#a261130p43"
+  },
+  {
+   "company": "OpenAI",
+   "company_en": "OpenAI",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-008",
+   "outlet": "Techmeme",
+   "section": "AI前沿",
+   "summary": "OpenAI提出一套旨在保持人类对超级智能控制的原则，包括根据AI能力相对人类的演进设定动态限制，并推动共享安全标准。这一框架是OpenAI对其长期安全路线图的最新阐述。业界关注这些原则将如何转化为具体的模型开发与部署约束。",
+   "tags": [
+    "AI 模型"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "03:10",
+   "title": "OpenAI提出超级智能人类控制原则",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261130/p40#a261130p40"
+  },
+  {
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-009",
+   "outlet": "Techmeme",
+   "section": "权重科技",
+   "summary": "知情人士称，众议院共和党人将情报委员会排除在周二黄仁勋闭门简报之外，仅限外交事务委员会与中国问题特别委员会参加。英伟达首席执行官此次赴国会正值美国对华芯片出口管制收紧之际。简报范围的收窄引发外界对听证透明度的关注。",
+   "tags": [
+    "监管政策"
+   ],
+   "text_en": "",
+   "ticker": "NVDA",
+   "time": "04:10",
+   "title": "众议院共和党将情报委员会排除在黄仁勋闭门简报之外",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261130/p41#a261130p41"
+  },
+  {
+   "company": "CoreWeave",
+   "company_en": "CoreWeave",
+   "date": "2026-12-01",
+   "first_party": false,
+   "id": "tech-20261201-010",
+   "outlet": "Bloomberg.com",
+   "section": "软件云AI",
+   "summary": "CoreWeave已启动一笔43亿美元贷款的发售，该贷款与Meta的算力合同挂钩。交易凸显AI算力租赁商正通过大额融资扩张数据中心产能，而Meta等超大规模客户的长期订单是其融资信用的关键支撑。",
+   "tags": [
+    "融资"
+   ],
+   "text_en": "",
+   "ticker": "CRWV",
+   "time": "03:51",
+   "title": "CoreWeave启动43亿美元与Meta合同挂钩的贷款发售",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTUtqQUNmUHVQTjV1VXMweE5WYlM2Si1FOURjdzQzN3ZSWTJFdGYzNlVqOUFmZmZGQTZfb00xUUF2RTdEOTlKTjM3WHhhTDVHeVBSUjBEbnV6Z2tlcU5ielU1bDgyNnNGRC1vSGtSY0Z4SHlxVS0xUkJLSVVRVXctMFhSUFlUY1dxU0NnSk9KcTFXSVVYM0JGNXJOUE9XNndCMnNiVDF3N0t1MTdad3JvcVV4SQ?oc=5"
+  }
+ ]
+}
