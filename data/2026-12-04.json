@@ -1,0 +1,655 @@
+{
+  "breaking": [],
+  "company_news": [
+    {
+      "company": "特斯拉",
+      "company_en": "Tesla",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-011",
+      "outlet": "Seeking Alpha",
+      "section": "权重科技",
+      "summary": "分析机构下调特斯拉评级，认为与SpaceX的合并谈判带来显著不确定性，交易结构与估值细节不明令投资者难以定价。尽管市场对合并前景反应热烈，评级方提醒，整合两家业务的执行风险不容忽视。",
+      "tags": [
+        "股价异动"
+      ],
+      "text_en": "",
+      "ticker": "TSLA",
+      "time": "05:35",
+      "title": "特斯拉评级遭下调：SpaceX合并不确定性拖累",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbjRMS0tDSUNBNVlMUTU5VTUyX0FQenRoR2dkSElfbTZsbkctNncyNTRGV2dORGtwdk1CbjhZTWFXSFBGQlBKQWtHNlRFRHd3TmZ0M2szM0VCeXJITVJGR2dteTdpdGhnQzBXVnZlc0xJLUdHYjhJRUlNa0RxQUhJcm5BX0VmaWt3SFNOdnUxWDFXVkVVaS1QVm9QZHQ?oc=5"
+    },
+    {
+      "company": "英伟达",
+      "company_en": "NVIDIA",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-012",
+      "outlet": "Techmeme",
+      "section": "权重科技",
+      "summary": "黄仁勋在国会听证中表示，英伟达芯片流入中国源于“复杂的供应链”，芯片在“客户的客户的客户”下游出现转移。他承认供应链中存在“渗漏”，但强调公司遵守出口管制规定。",
+      "tags": [
+        "监管政策"
+      ],
+      "text_en": "",
+      "ticker": "NVDA",
+      "time": "02:25",
+      "title": "黄仁勋称芯片流入中国源于“复杂供应链”",
+      "title_en": "",
+      "url": "https://www.techmeme.com/261203/p51#a261203p51"
+    },
+    {
+      "company": "英伟达",
+      "company_en": "NVIDIA",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-013",
+      "outlet": "Yahoo Finance",
+      "section": "权重科技",
+      "summary": "英伟达表示，黄仁勋的证词体现了公司“促进国家安全”的承诺。公司强调将继续配合监管要求，妥善处理芯片出口合规问题，以回应听证会上议员们对芯片流向中国的质疑。外界将密切关注后续进展。",
+      "tags": [
+        "监管政策"
+      ],
+      "text_en": "",
+      "ticker": "NVDA",
+      "time": "05:18",
+      "title": "英伟达：黄仁勋证词体现“促进国家安全”的承诺",
+      "title_en": "",
+      "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html?.tsrc=rss"
+    },
+    {
+      "company": "Meta Platforms",
+      "company_en": "Meta Platforms",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-014",
+      "outlet": "Bloomberg.com",
+      "section": "权重科技",
+      "summary": "Meta计划对Muse Charm进行重新设计，该产品的销量已超出首席技术官的预期。作为Meta AI眼镜生态的配件，Muse Charm的热销显示AI可穿戴设备正获得超出预期的市场接受度。",
+      "tags": [
+        "新品发布"
+      ],
+      "text_en": "",
+      "ticker": "META",
+      "time": "01:08",
+      "title": "Meta拟改款Muse Charm，销量超首席技术官预期",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRzZ5NDAxOUpyMHhnTVdzd2luWnM0bUFmcTFmeWprUUhQVGdwX0p3eC10aFZCVUh2cDRyRFI2WEV5dlUxZWtDWnBMY3J6MDNfVFBld2lvc0ZVMVdQVms1SktSdlA2QXZDeEgwZW5MdEZDcndBZnJSbFljclk1dXB4ZW5qQ0hUb2ptdktLZDJZMHU2eDN1NlJlc1JoU3M3MnNaSTQ3b1A3VXh1M1FEcE9XdFM5bHNhNHhOd1NzOV93?oc=5"
+    },
+    {
+      "company": "Meta Platforms",
+      "company_en": "Meta Platforms",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-015",
+      "outlet": "Bloomberg.com",
+      "section": "权重科技",
+      "summary": "Meta方面表示，与苹果之间长期存在的“单方面竞争”正在缓和，双方在AI挑战面前出现合作空间。这一表态被视为两家巨头关系回暖的信号，也反映出AI竞赛正在重塑硅谷巨头之间的竞合格局。",
+      "tags": [
+        "战略合作"
+      ],
+      "text_en": "",
+      "ticker": "META",
+      "time": "00:25",
+      "title": "Meta称与苹果“单方面竞争”正在缓和",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORURjRmIwZWhpVm9haXBBWU15RTAzTUpZdEtldkpBRlN6VkVnWjBzc3V4clVnQlpFc1VOTWJlSEhCcG5pWkJrTzlGMUJBd2VsRnZoSG55QW8yNnZBWmd6ODhyU2c1NHR6ODZLR0s3WmFKOEcxSldYNGtKODhCSFZTNmFrQ2R1anFleklhZWtXUzB0eEdWSGZsenh6cFc1MFZVR2NzNGxnMUtPR1p2TVIyRlpQd3NXM1QtY09fSWFqZDRMVDFac2xn?oc=5"
+    },
+    {
+      "company": "亚马逊",
+      "company_en": "Amazon",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-016",
+      "outlet": "Reuters",
+      "section": "权重科技",
+      "summary": "亚马逊计划通过发行可转换债券融资130亿美元。市场人士认为，在AI基建投入持续加码的背景下，此次发债将为亚马逊的数据中心与卫星项目提供资金支持，资产负债表仍有空间。",
+      "tags": [
+        "融资"
+      ],
+      "text_en": "",
+      "ticker": "AMZN",
+      "time": "02:26",
+      "title": "亚马逊拟发行130亿美元可转债",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeEtvR2lRYlU0ZVNrUUtlbVBEUXptLUVlRDBhZWVGa3VEOFdVMjQ5LXVoMExfVHpyRm8wN005aC0xb0NKbURvcjVvUGJ5TnNxdUlfeVhyN0QzWkdxM0lqUzg2TVVRNjlTZERGVUVDeDJWV1lwR2VIb0ZYV2UycUpQVWpGOF83emxWM1dLVmNQSkp0OTFpWE1yRkNjMXZaSzJXWFllT3JzeEdyU1l5TmhKQWtqUG1Ndw?oc=5"
+    },
+    {
+      "company": "亚马逊",
+      "company_en": "Amazon",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-017",
+      "outlet": "Reuters",
+      "section": "权重科技",
+      "summary": "亚马逊英国业务负责人约翰·布姆弗里将于明年1月卸任。亚马逊英国是公司在欧洲的重要市场，其负责人更替正值公司加大AI与物流投入之际，继任人选尚未公布。公司未透露继任者的提名时间表。",
+      "tags": [
+        "高管变动"
+      ],
+      "text_en": "",
+      "ticker": "AMZN",
+      "time": "19:58",
+      "title": "亚马逊英国负责人明年1月卸任",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSVRYNkwxTkNmaEtiQjdHdjFieHYzdElTNUlBZS05NzAyaU4yZEN3cll5MjlvMTUzM3g1dWdjSmh1N05KVk5wT3dUenFfazFOYWJKMHJOMEt2LThoT0d1Z21QdU4yd1kxQ0dxODd6UVE3UmVIWkFMUDEzMVdPajU1Ym1EbUFSclZVNWktWEVBTXlKT1lXOTRiU0xXMkJxaVRKaGlEaGJ3aW02UVZLN2c?oc=5"
+    },
+    {
+      "company": "阿斯麦",
+      "company_en": "ASML Holding",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-018",
+      "outlet": "Reuters",
+      "section": "权重科技",
+      "summary": "阿斯麦将在荷兰技术部门裁员441人，远低于此前宣布的1300人。公司表示，裁员规模下调与业务调整进展有关，实际影响范围较最初计划大幅收窄，剩余员工安置方案仍在推进。",
+      "tags": [
+        "突发"
+      ],
+      "text_en": "",
+      "ticker": "ASML",
+      "time": "03:25",
+      "title": "阿斯麦荷兰部门裁员441人，远低于此前宣布的1300人",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSURLQklpTy1EazE1bkF4TmNjU3lzM19RU2JxZEtmMFN1VDRCNktYenpkbWtieHNiZHN1dlJLaFJzLWRaUXVKY0xLbk94VmFwSkJmRUxxajdCUXVQR1BRX2N3UUNRbjFJWWZBRmctM3VlUXpSU1FLVEJKUnhjRGlvSHZRRDRNX3Y2ekdlVE5GdXA3NkxQQktNclZKUE1Qb2pKcUFiYTBVaUJBdzZEdTNVVV9wS3pvZE5iRmpJUTViVE8?oc=5"
+    },
+    {
+      "company": "阿斯麦",
+      "company_en": "ASML Holding",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-019",
+      "outlet": "Bloomberg.com",
+      "section": "权重科技",
+      "summary": "荷兰议员敦促美国停止推进限制阿斯麦对华出口的法案，认为相关措施将损害荷兰半导体产业利益。此前摩根大通估计，若法案通过，阿斯麦2028年销售额可能被削减约一成。荷兰方面希望维护本土产业利益。",
+      "tags": [
+        "监管政策"
+      ],
+      "text_en": "",
+      "ticker": "ASML",
+      "time": "17:52",
+      "title": "荷兰议员敦促美国停止限制阿斯麦对华出口法案",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUFYUWszbXVhbzMxMDk4TzNpQ09ERVROeGIyVDR1TndiYS1nRE5YUDJuUndGZHcwRGR4bjU5THlLSFNkMEVMQ1c4enNmOXJTbmhORzE1YzhEdFp3blMwLWUzZDJnT3V1elZKX1EzdVZmblRjYUp1a3lfVmE5clRjS0NfeWZfUkJMVVptQjd3SkdkS3VDUzNhNlBDRVE4SzQtNWZHLTdtYm9TUDhyXzY2dkxWc2E?oc=5"
+    },
+    {
+      "company": "美满电子",
+      "company_en": "Marvell Technology",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-020",
+      "outlet": "Bloomberg.com",
+      "section": "芯片半导体",
+      "summary": "美满电子给出的销售指引未能达到市场的高预期，引发投资者对AI芯片需求持续性的担忧。尽管公司业绩整体稳健，但市场对AI供应链的预期已被推至高位，任何不及预期的信号都会被放大。",
+      "tags": [
+        "财报"
+      ],
+      "text_en": "",
+      "ticker": "MRVL",
+      "time": "19:24",
+      "title": "美满电子销售指引未达市场高预期",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdlkyeG5wMU5yV1c1dXZ4a0RzdUhhZUVONFFrT1NyVnlEUFRFZEZnNlpEUjhfQlhDOFMwdk84enlkSnVlcVJzSFNub0pLaEh0a3FuTFdYTHRqckhMcG9MakptZzhVMWRWYlBSTm1qTXFOa1E0c3I5SlBRTk1CN2dWNXMtbFJIMUlxMlNMQWVJeG1iV3lxVzRkV3pJdUkxdlRyZU9ZemJvb0FMelBSeThaTFo0bV8zQQ?oc=5"
+    },
+    {
+      "company": "AppLovin",
+      "company_en": "AppLovin",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-021",
+      "outlet": "Reuters",
+      "section": "软件云AI",
+      "summary": "Character.ai将以2470万美元现金出售其应用及持续经营业务。这笔交易规模不大，但标志着AI聊天应用赛道正在进入整合期，头部平台的去留成为业界关注的焦点。",
+      "tags": [
+        "并购"
+      ],
+      "text_en": "",
+      "ticker": "APP",
+      "time": "06:25",
+      "title": "Character.ai以2470万美元现金出售应用及业务",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN1V1aWlOSWE3SjMzbXJsRUotZElKaVo3QjdRMlNJN1RCcjdCaXN3Zm11ZVlDLVVkLVVfRkVpcFBQemdmWU1QNzBNdVdna1VPTU1BanlBMl9jUjJENERYVS1adFBObXlSRUtZRUs5YXNPZHFoMGtha0hYbzlXVmo1eHo1QmZYM001ejVDWmhfVGRMTDRRZmI4RGt5XzZRUWZRMkg2Q21oUU02ZV9xdkY4?oc=5"
+    },
+    {
+      "company": "亚马逊",
+      "company_en": "Amazon",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-022",
+      "outlet": "Techmeme",
+      "section": "权重科技",
+      "summary": "亚马逊旗下直播平台Twitch任命Stephen Gillett为首席执行官，他此前在Verily与谷歌任职，负责健康科技与网络安全业务。Twitch近年高层更迭频繁，此次任命被视为平台寻求稳定的信号。",
+      "tags": [
+        "高管变动"
+      ],
+      "text_en": "",
+      "ticker": "AMZN",
+      "time": "05:30",
+      "title": "Twitch任命Stephen Gillett为新任首席执行官",
+      "title_en": "",
+      "url": "https://www.techmeme.com/261203/p61#a261203p61"
+    },
+    {
+      "company": "CoreWeave",
+      "company_en": "CoreWeave",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-023",
+      "outlet": "Techmeme",
+      "section": "软件云AI",
+      "summary": "知情人士称，CoreWeave正在降低一笔43亿美元、为期六年的投资级贷款的借款成本，该贷款以部署给Meta的AI芯片为抵押。贷款已吸引超过100亿美元的认购，显示市场对AI算力租赁需求的信心。",
+      "tags": [
+        "融资"
+      ],
+      "text_en": "",
+      "ticker": "CRWV",
+      "time": "05:05",
+      "title": "CoreWeave降低43亿美元AI芯片贷款成本",
+      "title_en": "",
+      "url": "https://www.techmeme.com/261203/p60#a261203p60"
+    },
+    {
+      "company": null,
+      "company_en": null,
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-024",
+      "outlet": "Techmeme",
+      "section": "机器人",
+      "summary": "知情人士称，机器人初创公司Foundation首席执行官Sankaet Pathak解雇了联合创始人Mike LeBlanc，起因是后者要求Pathak偿还公司向其提供的460万美元贷款。这起内讧为这家机器人军工初创公司的治理蒙上阴影。",
+      "tags": [
+        "高管变动"
+      ],
+      "text_en": "",
+      "ticker": null,
+      "time": "05:40",
+      "title": "Foundation机器人公司CEO解雇联合创始人",
+      "title_en": "",
+      "url": "https://www.techmeme.com/261203/p62#a261203p62"
+    },
+    {
+      "company": "超威半导体",
+      "company_en": "Advanced Micro Devices",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-025",
+      "outlet": "Ars Technica",
+      "section": "权重科技",
+      "summary": "超威半导体为Ryzen 8000系列推出第二轮产品，新增7款型号，进一步丰富其桌面处理器阵容。此举显示公司正通过细分型号覆盖更多价位段，以应对与英特尔在主流市场的竞争。",
+      "tags": [
+        "新品发布"
+      ],
+      "text_en": "",
+      "ticker": "AMD",
+      "time": "20:15",
+      "title": "超威半导体Ryzen 8000系列新增7款型号",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbWZfVXZraXFmcDQ2YjFQc3Mtc2w0NlpwQ3FqNHFzR1VyR0tWQ0ZkY3hOWEh6UFdWM0Y1dUlidXVwQ1Nxczgzb0YwSkhFaHR0SnlmZnBHdmZIenhFOGNsalVLWFVNbWdxSWN5by1vVWxRbTBsMHlPLVhRdTVxdUZ2alRnOEtFSzZhTjI3ejZJTkRHYlIyTnFxRl9Zdm4wRzMwbVhVQ2RvRjQ?oc=5"
+    },
+    {
+      "company": "微软",
+      "company_en": "Microsoft",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-026",
+      "outlet": "Bloomberg.com",
+      "section": "权重科技",
+      "summary": "挪威主权财富基金表示，将在微软股东大会上支持有关AI与气候议题的股东提案。作为全球最大的主权基金之一，其投票立场可能影响其他机构投资者对科技巨头治理议题的态度。",
+      "tags": [
+        "监管政策"
+      ],
+      "text_en": "",
+      "ticker": "MSFT",
+      "time": "16:23",
+      "title": "挪威主权基金支持微软AI与气候股东提案",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDFfeWUxVHBRWHlnSzkxc0lFY3VDVXdSUjQ1VzBMaElseTQ3XzE3NlVOdklGYS13YjhWd1RqakFESEVtN3J1TS1Ja2pKRjYyby1Jd2ZBV1NJS2pvZHZXMV9QTThBTU8wY25hNlN4a1JwQUNabHUweXRJQVQxbEhWZjlaM3dHXzVlTGRmYW1RczNWUExNbjc4dVo4OTQyVFFmc0RyTTh2VHpGeWkwQ2c1U2Zoa2lyUTI5U2NlMkdLZ3VBelU?oc=5"
+    },
+    {
+      "company": "Alphabet",
+      "company_en": "Alphabet",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-027",
+      "outlet": "TechCrunch",
+      "section": "权重科技",
+      "summary": "谷歌推出名为Pillowfort的协作游戏搭建应用，用户可共同创作与游玩小游戏。这是谷歌近期在社交与游戏交叉领域的新尝试，瞄准年轻用户的协同创作需求，意在拓展新的用户场景。",
+      "tags": [
+        "新品发布"
+      ],
+      "text_en": "",
+      "ticker": "GOOGL",
+      "time": "02:00",
+      "title": "谷歌推出协作游戏搭建应用Pillowfort",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3ZtVEhXak1lR3JFVGFySGkxOG03a19qMWFBcTRvay1tYWFYQU12NXhuVUJHSnNvSVZNQnJyYlgzQ04yVWZoeC1wNUh3LV9VTzJzQmw0dzhFaUdrM3Rud2FkMjR2M1JWM01yTW9MUDJGV2xvV0VqS2I0bW9GNktQTHBxTC1YaWh4Nk96bDhneTJIQlMtbUtET1U0Mm8?oc=5"
+    },
+    {
+      "company": "英特尔",
+      "company_en": "Intel",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-028",
+      "outlet": "Yahoo Finance",
+      "section": "芯片半导体",
+      "summary": "市场分析认为，英特尔在代工备份谈判之后，其股价可能继续折价交易。投资者对英特尔代工业务的扭亏前景仍存疑虑，代工订单的落地节奏将成为股价能否修复的关键变量。市场仍在等待更明确的订单信号。",
+      "tags": [
+        "股价异动"
+      ],
+      "text_en": "",
+      "ticker": "INTC",
+      "time": "04:14",
+      "title": "英特尔代工备份谈判后股价或折价交易",
+      "title_en": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-may-trade-201405793.html?.tsrc=rss"
+    },
+    {
+      "company": "泰瑞达",
+      "company_en": "Teradyne",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-029",
+      "outlet": "Yahoo Finance",
+      "section": "芯片半导体",
+      "summary": "泰瑞达表示，AI相关需求推动其订单积压创下纪录，半导体测试设备需求持续旺盛。分析认为，随着AI芯片出货放量，测试环节的景气度有望延续，相关厂商将持续受益。行业景气度仍是机构关注的焦点。",
+      "tags": [
+        "财报"
+      ],
+      "text_en": "",
+      "ticker": "TER",
+      "time": "05:10",
+      "title": "泰瑞达：AI需求推动订单积压创纪录",
+      "title_en": "",
+      "url": "https://finance.yahoo.com/technology/ai/articles/teradyne-ter-sees-ai-demand-211049615.html?.tsrc=rss"
+    },
+    {
+      "company": null,
+      "company_en": null,
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-030",
+      "outlet": "Reuters",
+      "section": "AI前沿",
+      "summary": "欧洲多国领导人在巴黎科技峰会上表态支持工业AI项目，承诺为本土AI基础设施与应用落地提供政策支持。此举被视为欧洲追赶中美AI竞赛、强化产业竞争力的重要信号。欧洲AI战略的落地节奏值得关注。",
+      "tags": [
+        "战略合作"
+      ],
+      "text_en": "",
+      "ticker": null,
+      "time": "04:43",
+      "title": "欧洲领导人在巴黎科技峰会支持工业AI项目",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR3VGOHo5V0lRNmkxRTFEbUZ5ZkpnclBDc2lQZVBtRTdvZlpDM3BFRmVJdGctM2JoY2RidEFyX1piRUF0YTlJQXZMa2JUZVc0R0F0MmU4RjlFSmpYX3pTbThXS3BqelltdGNFaWJCdGdTUjlSLW1fU0NwUm1EZzluTlpWZnFGazJkQTN2VnN6ZExYbFh1SHI3cENSQlljR0dXclVoYzFob3NXM1pvdzRsam9IVllmT2JrM0llWDB6Z3lYWjQ?oc=5"
+    },
+    {
+      "company": "亚马逊",
+      "company_en": "Amazon",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-031",
+      "outlet": "Yahoo Finance",
+      "section": "权重科技",
+      "summary": "3M宣布扩大与亚马逊云科技的合作，以规模化部署企业级AI应用。此次合作将3M的工业数据与AWS的AI工具结合，瞄准制造业智能化升级的需求，落地场景覆盖多条产线。",
+      "tags": [
+        "战略合作"
+      ],
+      "text_en": "",
+      "ticker": "AMZN",
+      "time": "05:15",
+      "title": "3M扩大与AWS合作以规模化企业AI",
+      "title_en": "",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3m-expands-collaboration-aws-scale-211500570.html?.tsrc=rss"
+    },
+    {
+      "company": "博通",
+      "company_en": "Broadcom",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-032",
+      "outlet": "Yahoo Finance",
+      "section": "权重科技",
+      "summary": "分析认为，博通的AI业务增长在财报前被市场低估，其定制芯片与网络业务有望继续受益于超大规模云厂商的资本开支。投资者正等待财报验证AI订单的持续性。财报季的指引将成为关键变量。",
+      "tags": [
+        "财报"
+      ],
+      "text_en": "",
+      "ticker": "AVGO",
+      "time": "05:42",
+      "title": "博通财报前AI增长被低估",
+      "title_en": "",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html?.tsrc=rss"
+    },
+    {
+      "company": "特斯拉",
+      "company_en": "Tesla",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-033",
+      "outlet": "Stocktwits",
+      "section": "权重科技",
+      "summary": "报道称，特斯拉正在改造部分服务中心，为无人驾驶出租车Cybercab的量产与投放做准备。服务网络的调整显示，特斯拉正从销售与售后体系上为Robotaxi业务落地铺路。",
+      "tags": [
+        "新品发布"
+      ],
+      "text_en": "",
+      "ticker": "TSLA",
+      "time": "04:42",
+      "title": "特斯拉为Cybercab量产改造服务中心",
+      "title_en": "",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-is-ripping-up-service-centers-to-make-way-for-the-cybercab-report/cN5dbZNR9An?.tsrc=rss"
+    },
+    {
+      "company": "英伟达",
+      "company_en": "NVIDIA",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-034",
+      "outlet": "Yahoo Finance",
+      "section": "权重科技",
+      "summary": "分析师警告，参议院听证会后，英伟达可能面临10-Q文件披露方面的复杂问题。听证中涉及的芯片流向与销售陈述细节，可能成为监管机构与投资者追问的焦点。相关披露细节有待财报进一步确认。",
+      "tags": [
+        "财报"
+      ],
+      "text_en": "",
+      "ticker": "NVDA",
+      "time": "05:15",
+      "title": "英伟达：分析师警告听证会后10-Q文件或生变数",
+      "title_en": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-warns-nvidia-could-face-211532827.html?.tsrc=rss"
+    }
+  ],
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T06:35:00+08:00",
+  "top10": [
+    {
+      "company": "特斯拉",
+      "company_en": "Tesla",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-001",
+      "outlet": "Yahoo Finance",
+      "section": "权重科技",
+      "summary": "特斯拉董事长表示，公司与SpaceX的合并谈判仍在进行，双方尚未达成协议。她同时回应了外界对交易结构与估值的关切，称董事会将以股东利益为先。消息传出后，市场对这笔可能改写马斯克商业版图的合并保持高度关注。",
+      "tags": [
+        "并购"
+      ],
+      "text_en": "",
+      "ticker": "TSLA",
+      "time": "05:23",
+      "title": "特斯拉与SpaceX合并谈判：董事长称尚未达成协议",
+      "title_en": "",
+      "url": "https://finance.yahoo.com/video/tesla-chair-on-spacex-merger-talks-we-have-not-yet-reached-agreement-212350338.html?.tsrc=rss"
+    },
+    {
+      "company": "英伟达",
+      "company_en": "NVIDIA",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-002",
+      "outlet": "Bloomberg.com",
+      "section": "权重科技",
+      "summary": "英伟达首席执行官黄仁勋出席参议院公开听证会，就芯片对华流向等问题接受质询。听证结束后，多名参议员表示后续还会有进一步行动，监管压力并未解除。这场听证已成为近期AI芯片出口管制争论的焦点。",
+      "tags": [
+        "监管政策"
+      ],
+      "text_en": "",
+      "ticker": "NVDA",
+      "time": "04:29",
+      "title": "黄仁勋参议院听证会落幕，议员警告后续还有动作",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTEdaZ3pIaERIVklGZUJ3X3RNa21HOFMyN01WWWMyN2lxOEN4Z2F4NEtYelRMVmJGV0x0VmVvS0xyYTJUWkRNbTc3eHBzRk9OeW53YTJkS1d4a3VGNEVUYUdETXFPeU01R2huYVN1d1VZc2QwcXAxLXBrWlM2VE5vWUlackZ2Nlo1ZXZKNGtIRXRMMTB1dGxYaS0tWmZLWmlyUk15VDRUdTBqck1lNndKeGlR?oc=5"
+    },
+    {
+      "company": "Anthropic",
+      "company_en": "Anthropic",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-003",
+      "outlet": "Techmeme",
+      "section": "AI前沿",
+      "summary": "知情人士透露，美国国家安全局近期要求OpenAI与Anthropic暂停密码学相关研究，并将后续工作限制在与该机构密切协调的小团队内。此举凸显前沿AI模型在密码学领域的能力已引起美国情报机构的高度警惕。",
+      "tags": [
+        "监管政策"
+      ],
+      "text_en": "",
+      "ticker": null,
+      "time": "03:50",
+      "title": "美国家安全局要求OpenAI与Anthropic暂停密码学研究",
+      "title_en": "",
+      "url": "https://www.techmeme.com/261203/p57#a261203p57"
+    },
+    {
+      "company": "门达",
+      "company_en": "DoorDash",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-004",
+      "outlet": "Yahoo Finance",
+      "section": "软件云AI",
+      "summary": "外卖平台DoorDash宣布以170亿美元收购生鲜杂货配送平台Instacart，交易将整合两家公司的配送网络与商户资源。分析认为，这笔交易将重塑美国本地配送市场的竞争格局，配送员收入与消费者价格成为外界关注的焦点。",
+      "tags": [
+        "并购"
+      ],
+      "text_en": "",
+      "ticker": "DASH",
+      "time": "21:14",
+      "title": "DoorDash以170亿美元收购Instacart",
+      "title_en": "",
+      "url": "https://finance.yahoo.com/markets/article/what-doordashs-17-billion-acquisition-of-instacart-means-for-delivery-workers-and-customers-131439908.html?.tsrc=rss"
+    },
+    {
+      "company": null,
+      "company_en": null,
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-005",
+      "outlet": "Techmeme",
+      "section": "AI前沿",
+      "summary": "AI编程公司Cognition完成逾30亿美元新一轮融资，估值从5月的260亿美元、9月的480亿美元一路升至780亿美元。公司称其收入年化规模已从9月的9亿美元跃升至14亿美元以上，显示AI编程工具的商业化正在加速。",
+      "tags": [
+        "融资"
+      ],
+      "text_en": "",
+      "ticker": null,
+      "time": "03:00",
+      "title": "Cognition融资逾30亿美元，估值升至780亿美元",
+      "title_en": "",
+      "url": "https://www.techmeme.com/261203/p54#a261203p54"
+    },
+    {
+      "company": "Meta Platforms",
+      "company_en": "Meta Platforms",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-006",
+      "outlet": "WSJ",
+      "section": "权重科技",
+      "summary": "欧盟警告Meta，脸书与Instagram平台上出现大量利用AI生成的诈骗广告，要求公司采取更严格的治理措施。欧盟方面表示，若整改不到位，可能依据数字服务法案进一步采取执法行动。Meta在欧洲的合规压力持续升级。",
+      "tags": [
+        "监管政策"
+      ],
+      "text_en": "",
+      "ticker": "META",
+      "time": "01:34",
+      "title": "欧盟警告Meta：脸书与Instagram涉AI诈骗广告",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdjdORU1hRzhwcUN5Tmlla1FzbDBTVktVdzZDMUd2RXg2T1ZHNXg0QnhESGIxVElTcGZENGhaRjdoVjJjSk41b2dRSjZFbXE3QV9uT0ZLYmt5NnRzdV9QXzYyQ0s4N1Q3Z0kzZXl1Z0MzNnI1WTQyTTJiLW1RNG9kWk93Y0JyUlBjQWhpU1Q1NmZRc0lmOXg2V1BYbks5MzlTNDBNdHFvQ20?oc=5"
+    },
+    {
+      "company": "Alphabet",
+      "company_en": "Alphabet",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-007",
+      "outlet": "Techmeme",
+      "section": "权重科技",
+      "summary": "谷歌发布面向医疗AI开发者的开源模型MedGemma 2，基于Gemma 4打造，支持原生医疗工具调用与检索增强，推出260亿参数混合专家版与高效小尺寸版。该模型旨在帮助开发者构建更可靠的医疗AI应用。",
+      "tags": [
+        "AI 模型"
+      ],
+      "text_en": "",
+      "ticker": "GOOGL",
+      "time": "02:45",
+      "title": "谷歌发布医疗AI开源模型MedGemma 2",
+      "title_en": "",
+      "url": "https://www.techmeme.com/261203/p53#a261203p53"
+    },
+    {
+      "company": "Alphabet",
+      "company_en": "Alphabet",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-008",
+      "outlet": "Techmeme",
+      "section": "权重科技",
+      "summary": "备案文件显示，YouTube将以4.15亿美元获得2029至2033年奥斯卡颁奖典礼转播权，相当于每年约8300万美元，低于迪士尼2028年约1.49亿美元的出价。YouTube可销售广告，但不得销售赞助权益。",
+      "tags": [
+        "战略合作"
+      ],
+      "text_en": "",
+      "ticker": "GOOGL",
+      "time": "03:20",
+      "title": "YouTube以4.15亿美元拿下2029至2033年奥斯卡转播权",
+      "title_en": "",
+      "url": "https://www.techmeme.com/261203/p55#a261203p55"
+    },
+    {
+      "company": "亚马逊",
+      "company_en": "Amazon",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-009",
+      "outlet": "Reuters",
+      "section": "权重科技",
+      "summary": "亚马逊将向蓝色起源购买120次火箭发射，用于部署升级版互联网卫星，创下该公司历史上最大的发射合同纪录。这笔交易将加速亚马逊与星链在卫星互联网市场的正面竞争，卫星宽带格局或将生变。",
+      "tags": [
+        "战略合作"
+      ],
+      "text_en": "",
+      "ticker": "AMZN",
+      "time": "18:37",
+      "title": "亚马逊向蓝色起源购买120次火箭发射",
+      "title_en": "",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONzh0cTRZMjJBazBHYjFadzk5Uzh1dS1VcHM4bVhUVmw0MVdDSTFhdElkWHpwYUpQWkhGY2ZCOFdoMEkxbUlHb0dUVS14ZFNDSGZtQ21MUTRRM0J2WEZKMmJZSFBuYTJIdXY5X0lOMkhSMFFkdWhwRGNFdDJ2bFdiRERNOEFhV2JHLUlwQjdjX04xek1KVDg4VV9hMi0tWGpsSGVaUXdaX0FDZ2kzdzhtelpPNzlYZUFFTHp3RF9ON1NXWUVwSkJkNlpwMUpWRzg?oc=5"
+    },
+    {
+      "company": "Meta Platforms",
+      "company_en": "Meta Platforms",
+      "date": "2026-12-04",
+      "first_party": false,
+      "id": "tech-20261204-010",
+      "outlet": "Techmeme",
+      "section": "权重科技",
+      "summary": "Meta首席技术官表示，公司正围绕AI助手Muse推进硬件全面改造，设想由多款设备组成的“星座”产品线，并对开发手机类设备持开放态度。这一表态显示Meta正把AI硬件视为与社交业务并列的战略方向。",
+      "tags": [
+        "新品发布"
+      ],
+      "text_en": "",
+      "ticker": "META",
+      "time": "01:40",
+      "title": "Meta硬件“星座”计划：围绕Muse，不排除手机类设备",
+      "title_en": "",
+      "url": "https://www.techmeme.com/261203/p50#a261203p50"
+    }
+  ]
+}
