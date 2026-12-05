@@ -1,0 +1,756 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T06:40:00+08:00",
+ "top10": [
+  {
+   "id": "tech-20261206-001",
+   "date": "2026-12-06",
+   "title": "英伟达推迟发布季报：内控被指存在重大缺陷",
+   "summary": "英伟达推迟发布季度报告，称公司内部控制存在重大缺陷，此前签署的内控有效性结论也不再可靠。消息传出后，市场对这家AI龙头公司的治理与财务透明度产生疑虑，股价承压。",
+   "outlet": "WSJ",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY0N3N25hVnk0SS1iNnNvYWdCbkdYeTRDTmt2M2Ewd1hOV1poXzNxcXdCU1NsQXRxTVdIQkJ6cm8xcVdMVl9WTjI4d2Q1dk0xQnFuRmc5dzM5ODgyZ1JlMi0zSU1aLXgzbkU4b2o4WTY5T055ay1TeVRIaW04WjVCMlZnQ2JSSlY0bW9mRm1MemE3SndkRG1KbUZrczhEQUlFeVNMMmFuTWpzR2FSSHBPQmlsaTFQODhaTVBtTkZ6NXZkZkww?oc=5",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "section": "权重科技",
+   "tags": [
+    "财报",
+    "突发"
+   ],
+   "time": "09:19",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-002",
+   "date": "2026-12-06",
+   "title": "特斯拉与SpaceX合并谈判仍在进行，董事会称尚未达成协议",
+   "summary": "特斯拉董事会主席表示，公司与SpaceX的合并谈判仍在进行中，目前尚未达成任何协议。尽管市场对两家马斯克旗下公司的合并充满猜测，但官方表态显示交易远未落定，投资者仍需等待进一步消息。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX2JUMXhuVE5kOURMUEstRHNOZzJCSkk5alFaUlloZ3hENTNKUGdxWl9PV19hMGFVdGxyUnMydWRqbmdWd2gyY0NOZ2xTRmZXNTJUckNPYWFKSGp1WXY3cDNaeDZ0SmJsTThwdVZpcnEwU2VPWERNdjY1SEtyRVQ3SWdPSGFKaHFIZ3FNZzhYdGJocndo?oc=5",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "section": "权重科技",
+   "tags": [
+    "并购",
+    "突发"
+   ],
+   "time": "06:04",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-003",
+   "date": "2026-12-06",
+   "title": "黄仁勋听证会披露：特朗普曾要求对华芯片销售抽成50%",
+   "summary": "黄仁勋在听证会上透露，特朗普最初要求美国政府从英伟达对华芯片销售中抽成50%，经他提议15%后，双方最终定为25%。这一披露首次公开了芯片出口抽成谈判的细节，也让英伟达的对华业务再度受到审视。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261205/p1#a261205p1",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "14:10",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-004",
+   "date": "2026-12-06",
+   "title": "甲骨文债市拉响警报：五年期CDS升至新高",
+   "summary": "甲骨文五年期信用违约互换利差扩大至历史新高，债券收益率也创下纪录，显示债市对其巨额AI基建投入带来的债务负担日益担忧。华尔街日报同日亦警告，甲骨文债务出现了新的危险信号。",
+   "outlet": "Reuters",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbzdNcFBMNno0ZmI5OU5lWXNKNm5ZeTRMZjFfbWRsM2h0UWpFeW9wZ25kUzlFdmwyTzU0Y0hFQUZTLUpaY0dGNFNocWtQcmVBNXNIMVhtanJYcDlEa0VvdHI5WEJXeVVBRXp1UXBiVnZDQlZiX2twUXNfMzRJeDV0dEs5Ti1iM2dxZEtDbkVBbTBFTXJXZndRVmJlN05tT1AtZmJDc2tRUTM2YXlkU0pr?oc=5",
+   "company": "甲骨文",
+   "company_en": "Oracle Corporation",
+   "ticker": "ORCL",
+   "section": "软件云AI",
+   "tags": [
+    "融资",
+    "股价异动"
+   ],
+   "time": "00:21",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-005",
+   "date": "2026-12-06",
+   "title": "OpenAI广告业务年化收入达30亿美元",
+   "summary": "OpenAI首席财务官表示，公司广告业务在网络星期一之后年化收入已达30亿美元，距离突破20亿美元还不到一个月。不过她同时承认，广告收入要达到稳定状态还需要一段时间。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261205/p11#a261205p11",
+   "company": "OpenAI",
+   "company_en": "OpenAI",
+   "ticker": null,
+   "section": "AI前沿",
+   "tags": [
+    "财报"
+   ],
+   "time": "00:45",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-006",
+   "date": "2026-12-06",
+   "title": "Anthropic与OpenAI确认发现部分互联网加密算法弱点",
+   "summary": "Anthropic与OpenAI确认，两家公司的研究人员发现了保护互联网的部分密码学算法存在弱点，但研究结果不影响美国国家标准与技术研究院的后量子密码标准。这一发现仍引发市场对AI破解加密能力的担忧。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261205/p12#a261205p12",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "section": "AI前沿",
+   "tags": [
+    "AI 模型",
+    "突发"
+   ],
+   "time": "01:35",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-007",
+   "date": "2026-12-06",
+   "title": "Salesforce业绩指引不及预期，增长乏力担忧升温",
+   "summary": "Salesforce发布的业绩展望不及市场预期，引发投资者对这家软件巨头增长动能的担忧。消息公布后公司股价承压，市场开始重新评估其在AI时代的增长前景，软件股的估值压力随之加大。",
+   "outlet": "Bloomberg.com",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUNHYTRDeHlxOGRYWUlpRHdUY2swREFSQXlBLTZ2czZGeDFsOTdUZXk5eURZX3d4cndmekFvUUlJdU9kbGluZXVBUUwzY0FubUZRRDRsRG5adHBCVW10cU84ZXRFT1lleDZtbDVLVnB0T01GRGFUUkRadGlRZFdXTXVLcUhQQVFDX0FZOXJJa05SYjM0RFVIZlphUlAzdnlqVzRHMjFtWUkzWFlRa3Rxd1dlYw?oc=5",
+   "company": "Salesforce",
+   "company_en": "Salesforce",
+   "ticker": "CRM",
+   "section": "软件云AI",
+   "tags": [
+    "财报",
+    "股价异动"
+   ],
+   "time": "05:06",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-008",
+   "date": "2026-12-06",
+   "title": "亚马逊发布新一代自研芯片，准备对外销售",
+   "summary": "亚马逊在Re:Invent大会上发布了Trainium4、Trn3SR和Graviton5等新一代硬件，并准备开始对外销售自研芯片。这一举措标志着亚马逊正从自用芯片走向与英伟达等厂商的直接竞争。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261205/p6#a261205p6",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "section": "权重科技",
+   "tags": [
+    "新品发布"
+   ],
+   "time": "15:35",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-009",
+   "date": "2026-12-06",
+   "title": "比特币跌至近三年低点，加密算法担忧引发抛售",
+   "summary": "比特币跌至近三年低点，市场将抛售与AI及量子计算可能威胁加密安全的警告联系起来。Anthropic与OpenAI同日确认发现部分加密算法存在弱点，加剧了投资者对数字资产安全性的担忧。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/m/a5ec9f55-807b-33f6-b28e-b0ffd51f2c63/bitcoin-plunges-to-nearly.html?.tsrc=rss",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "section": "权重科技",
+   "tags": [
+    "股价异动",
+    "突发"
+   ],
+   "time": "00:29",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-010",
+   "date": "2026-12-06",
+   "title": "软银年内收购又剥离数据中心公司SkyVault美国业务",
+   "summary": "知情人士透露，软银今年收购了数据中心公司SkyVault AI的美国业务，但随后因对其与Megaspeed公司关系的担忧加剧而将其剥离。这笔短暂的持有一度引发市场对软银数据中心布局的猜测。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261205/p14#a261205p14",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "section": "权重科技",
+   "tags": [
+    "并购"
+   ],
+   "time": "05:30",
+   "title_en": "",
+   "text_en": ""
+  }
+ ],
+ "company_news": [
+  {
+   "id": "tech-20261206-011",
+   "date": "2026-12-06",
+   "title": "黄仁勋称曾把载有英伟达非公开信息的设备留在上海",
+   "summary": "听证会记录显示，黄仁勋承认曾把载有英伟达非公开信息的设备留在一间上海的房间内无人看管，而相关人士可以进入该房间，时间可能在2024年。这一细节让英伟达的信息管控问题进一步发酵。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261205/p2#a261205p2",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "14:20",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-012",
+   "date": "2026-12-06",
+   "title": "英伟达重新评估部分台湾产品出货的合规性",
+   "summary": "监管文件显示，英伟达正在重新评估部分台湾产品出货是否符合美国法律，背景是外界对最先进AI芯片如何流入中国的审查日益收紧。合规压力已成为英伟达对华业务的新变量，投资者正密切关注后续进展。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261205/p7#a261205p7",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "16:05",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-013",
+   "date": "2026-12-06",
+   "title": "黄仁勋听证会结束，参议员警告后续还会有更多动作",
+   "summary": "黄仁勋出席参议院听证会后，议员们警告针对英伟达的审查还会有后续，听证会并未给这场风波画上句号。英伟达的对华芯片销售、内部管控与高管言行正同时接受国会审视，压力短期内难以缓解。",
+   "outlet": "Bloomberg.com",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTEdaZ3pIaERIVklGZUJ3X3RNa21HOFMyN01WWWMyN2lxOEN4Z2F4NEtYelRMVmJGV0x0VmVvS0xyYTJUWkRNbTc3eHBzRk9OeW53YTJkS1d4a3VGNEVUYUdETXFPeU01R2huYVN1d1VZc2QwcXAxLXBrWlM2VE5vWUlackZ2Nlo1ZXZKNGtIRXRMMTB1dGxYaS0tWmZLWmlyUk15VDRUdTBqck1lNndKeGlR?oc=5",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "20:54",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-014",
+   "date": "2026-12-06",
+   "title": "黄仁勋证词被视为投资者诉讼的利好",
+   "summary": "法律界人士认为，黄仁勋在听证会上的证词将有利于已在进行的投资者诉讼，相关诉讼还伴随着针对英伟达高管与董事的派生诉讼。法律风险正成为英伟达股价的新压制因素，诉讼走向值得持续跟踪。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261205/p13#a261205p13",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "section": "权重科技",
+   "tags": [
+    "诉讼"
+   ],
+   "time": "03:55",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-015",
+   "date": "2026-12-06",
+   "title": "英伟达供应商Ibiden拟投125亿美元新建四座工厂",
+   "summary": "日本芯片基板制造商、英伟达供应商Ibiden计划新建四座工厂，预计从2030年开始投产，总投资约125亿美元。扩产计划反映出AI芯片供应链对高端基板产能的长期需求依然强劲。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261205/p4#a261205p4",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "section": "权重科技",
+   "tags": [
+    "战略合作"
+   ],
+   "time": "14:50",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-016",
+   "date": "2026-12-06",
+   "title": "Meta的Muse Charm AI设备正式开售",
+   "summary": "Meta的Muse Charm AI设备正式开始销售，标志着公司消费级AI硬件战略进入落地阶段。设备主打AI助手功能，Meta正试图把AI能力从软件延伸到随身硬件。",
+   "outlet": "TechCrunch",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yemh2WGNqZl9WR3NpaEVteDl6ZVNKT3BCdDhmaEJhaXhacFBPMjRSaFlIcmJtVWFnQnAteUx5Z2JGRGFqQmZvaS1sMHZXNVgtQmpBc1Zuc1FreDhRR1lzeUNmR0RnWktfSHkyVTBDV2gyRzE0YndWYkxKcTZ3UQ?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "section": "权重科技",
+   "tags": [
+    "新品发布"
+   ],
+   "time": "04:11",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-017",
+   "date": "2026-12-06",
+   "title": "Meta计划推出重新设计的Muse Charm，销量超首席技术官预期",
+   "summary": "Meta计划推出重新设计的Muse Charm设备，销量已超过首席技术官的预期。硬件业务的超预期表现显示，市场对Meta的AI随身设备接受度高于公司内部判断，消费级AI硬件或成新的增长点。",
+   "outlet": "Bloomberg.com",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRzZ5NDAxOUpyMHhnTVdzd2luWnM0bUFmcTFmeWprUUhQVGdwX0p3eC10aFZCVUh2cDRyRFI2WEV5dlUxZWtDWnBMY3J6MDNfVFBld2lvc0ZVMVdQVms1SktSdlA2QXZDeEgwZW5MdEZDcndBZnJSbFljclk1dXB4ZW5qQ0hUb2ptdktLZDJZMHU2eDN1NlJlc1JoU3M3MnNaSTQ3b1A3VXh1M1FEcE9XdFM5bHNhNHhOd1NzOV93?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "section": "权重科技",
+   "tags": [
+    "新品发布"
+   ],
+   "time": "01:08",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-018",
+   "date": "2026-12-06",
+   "title": "Meta考虑推出以Muse为核心的手机形态设备",
+   "summary": "Meta正在考虑推出一款手机形态的设备，作为围绕AI助手Muse打造的硬件星座的一部分。这款设备若落地，将是Meta在AI硬件领域迄今最大胆的尝试，也意味着公司正把AI助手推向更核心的入口。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHN2XzVXa21HakxBTjFHd0R2MVJMWWgzYWVjcS1SNjNVNkRGd0ZQYkxBSlhTY1ZFRWVwSGtUMWNNSmpEYW84WDAwU3NFWE1sOV96UU5zRTN6VXBJbHZpbjduUFRibHV5ZnlaV0J0TkdsZHlMbGFhcGhwbDllWUNPal9xcjk2WkRKaHUtTHQ4a1lEeWJMTVZkNWZvZHA2MlU3SHQ0NkVWZEhEMU1BWkRYakNjc3NzNW9waGFtaldEbWQzc3N6UXc?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "section": "权重科技",
+   "tags": [
+    "新品发布"
+   ],
+   "time": "23:33",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-019",
+   "date": "2026-12-06",
+   "title": "Meta的Muse让英国银行业对AI智能体发起反击",
+   "summary": "彭博社报道称，Meta的AI助手Muse正促使英国银行业对AI智能体采取反击行动。银行担心AI智能体改变客户交互方式，正在重新评估与科技公司的竞合关系，金融与科技的边界之争正在升级。",
+   "outlet": "Bloomberg.com",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcUlHZ21HcUhfSlhGV0tsRGJPZ2VwQU9LTWlaZ3Z6TWxWbllfMnZOelNtc3NMeDZlc05vSzBQVUhtMVc4dnRIV29MSG1Kc1ZROF9MbVd2bnNsS2t1UlEtZkdhNnBZcXpxXzVRS1NObHJoNjgyRWgteWpqWVpTMlc2LVRHeWxzYlZ4QmZ2Q21ET2tFR1d3ZklfZ214NGZYU2xhUkQyQ0VibG9pTnJLZUxHSDByd2twUQ?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "20:15",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-020",
+   "date": "2026-12-06",
+   "title": "Meta称与苹果单方面竞争正在缓和",
+   "summary": "Meta表示，公司与苹果之间长期存在的单方面竞争正在缓和，背景是两家公司都面临AI带来的挑战。竞争格局的变化可能重塑两家巨头在硬件与生态上的互动方式，合作空间或随之打开。",
+   "outlet": "Bloomberg.com",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORURjRmIwZWhpVm9haXBBWU15RTAzTUpZdEtldkpBRlN6VkVnWjBzc3V4clVnQlpFc1VOTWJlSEhCcG5pWkJrTzlGMUJBd2VsRnZoSG55QW8yNnZBWmd6ODhyU2c1NHR6ODZLR0s3WmFKOEcxSldYNGtKODhCSFZTNmFrQ2R1anFleklhZWtXUzB0eEdWSGZsenh6cFc1MFZVR2NzNGxnMUtPR1p2TVIyRlpQd3NXM1QtY09fSWFqZDRMVDFac2xn?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "section": "权重科技",
+   "tags": [
+    "战略合作"
+   ],
+   "time": "00:25",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-021",
+   "date": "2026-12-06",
+   "title": "Meta推出新社交应用IRL，鼓励用户走出线上",
+   "summary": "Meta推出新的社交应用IRL，设计理念是鼓励用户走出线上、回归线下社交。这款应用与Meta主打沉浸式体验的产品路线形成反差，瞄准了人们对真实社交的需求，定位颇为独特。",
+   "outlet": "TechCrunch",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYzlhVFFRNlZxcDVRZG5waVE4clhxTHN6SG1KVnQ0a205bGF3aGs4SXVXS3IxMzBZTW5VS21YeHcySWliNXV2YjkwOG85eDhEYnM1TkRJX0JBZFJFMFNOV0NKbjRic3hqWmFYemt0aUpFWmsxNTJtVXJ0RTRkSkEtWE4xYVNLWjNmYTFOMWZzeWh6aGNPa0FaQWZn?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "section": "权重科技",
+   "tags": [
+    "新品发布"
+   ],
+   "time": "01:15",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-022",
+   "date": "2026-12-06",
+   "title": "CoreWeave获得Meta支持的贷款，投资者质疑股价已透支",
+   "summary": "CoreWeave获得一笔由Meta支持的贷款，但投资者开始质疑其股价是否已经透支。AI算力租赁商的融资能力与估值水平，正成为市场检验AI基建热潮的新指标，资金链健康度备受关注。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-lands-meta-backed-102055197.html?.tsrc=rss",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "section": "权重科技",
+   "tags": [
+    "融资"
+   ],
+   "time": "18:20",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-023",
+   "date": "2026-12-06",
+   "title": "Energy Transfer敦促美国批准甲骨文AI天然气管道",
+   "summary": "Energy Transfer敦促美国政府批准一条为甲骨文AI项目供气的天然气管道。AI数据中心的能源需求正把甲骨文的基建布局与美国天然气管网审批绑在一起，能源成为AI竞赛的新瓶颈。",
+   "outlet": "Bloomberg.com",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcy1LQnRZbGhYZF9VLXEyNVQ5QklqVlZQcUJkV2c5bS1LdmRERTh2UExodjhYR1hDRldHd2RLQTQ2WnhackJKWU9tdFR0U1Mwa3pQZ1ktMkRBcDFBdVBQMHlvTHdkQldGRmhaQ2tUSUtZM2Z0VDNfbGpNZkZ4MHJGTjVFcjZkTGZmTDRROWpjdEQxQ0hpTUdvQW9SelZfTURXNERvMXoybHRyb2kxeVE?oc=5",
+   "company": "甲骨文",
+   "company_en": "Oracle Corporation",
+   "ticker": "ORCL",
+   "section": "软件云AI",
+   "tags": [
+    "战略合作"
+   ],
+   "time": "05:49",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-024",
+   "date": "2026-12-06",
+   "title": "微软宣布多年期Azure合作承诺，深化AI布局",
+   "summary": "微软宣布一项多年期Azure合作承诺，进一步深化其AI业务布局。云业务仍是微软AI战略的核心载体，长期合作协议有助于锁定算力需求，也显示客户对Azure的AI能力持续加码。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-deepens-ai-tie-210829951.html?.tsrc=rss",
+   "company": "微软",
+   "company_en": "Microsoft",
+   "ticker": "MSFT",
+   "section": "权重科技",
+   "tags": [
+    "战略合作"
+   ],
+   "time": "05:08",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-025",
+   "date": "2026-12-06",
+   "title": "挪威主权基金支持微软股东就AI与气候议题投票",
+   "summary": "挪威主权财富基金表示支持微软股东就AI与气候议题进行的投票，显示大型机构投资者正把AI治理与气候责任纳入对科技巨头的考核。这一表态可能影响微软股东大会的相关议案走向。",
+   "outlet": "Bloomberg.com",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDFfeWUxVHBRWHlnSzkxc0lFY3VDVXdSUjQ1VzBMaElseTQ3XzE3NlVOdklGYS13YjhWd1RqakFESEVtN3J1TS1Ja2pKRjYyby1Jd2ZBV1NJS2pvZHZXMV9QTThBTU8wY25hNlN4a1JwQUNabHUweXRJQVQxbEhWZjlaM3dHXzVlTGRmYW1RczNWUExNbjc4dVo4OTQyVFFmc0RyTTh2VHpGeWkwQ2c1U2Zoa2lyUTI5U2NlMkdLZ3VBelU?oc=5",
+   "company": "微软",
+   "company_en": "Microsoft",
+   "ticker": "MSFT",
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "16:23",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-026",
+   "date": "2026-12-06",
+   "title": "Waymo选用AMD芯片驱动自动驾驶系统",
+   "summary": "Waymo将采用AMD芯片为其自动驾驶系统提供算力，这是AMD在自动驾驶领域拿下的重要客户。合作显示AMD正把AI芯片版图从数据中心延伸到车端计算，自动驾驶成为其新的增量市场。",
+   "outlet": "Bloomberg.com",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX09iUUdEV256cl9FRndXZjlsZzk4UGxQRWpSU3BjYkUybC16R1JxYVhVQVZMM0NmR2JhWVhYWHhQblNlaDBmcGE5dHFlY240UFhlZGQtZjRUOTFmZ1FrcTgxeUljdFhBdkNQdENiS3BhTFNvRndTWUZIZzRreko5dnFWZ1lzenRaWHU5QWxiWnVlYkRyaGItbXVfLU91NXBaNDBaZ0NrRE14bnUyakJz?oc=5",
+   "company": "超威半导体",
+   "company_en": "Advanced Micro Devices",
+   "ticker": "AMD",
+   "section": "权重科技",
+   "tags": [
+    "战略合作"
+   ],
+   "time": "00:31",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-027",
+   "date": "2026-12-06",
+   "title": "AMD为锐龙8000系列推出7款新变体",
+   "summary": "AMD为锐龙8000系列处理器推出7款新变体，让这条产品线再度焕发活力。新品面向主流消费市场，显示AMD仍在通过细分型号挖掘桌面处理器的增长空间，竞争策略更趋精细。",
+   "outlet": "Ars Technica",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbWZfVXZraXFmcDQ2YjFQc3Mtc2w0NlpwQ3FqNHFzR1VyR0tWQ0ZkY3hOWEh6UFdWM0Y1dUlidXVwQ1Nxczgzb0YwSkhFaHR0SnlmZnBHdmZIenhFOGNsalVLWFVNbWdxSWN5by1vVWxRbTBsMHlPLVhRdTVxdUZ2alRnOEtFSzZhTjI3ejZJTkRHYlIyTnFxRl9Zdm4wRzMwbVhVQ2RvRjQ?oc=5",
+   "company": "超威半导体",
+   "company_en": "Advanced Micro Devices",
+   "ticker": "AMD",
+   "section": "权重科技",
+   "tags": [
+    "新品发布"
+   ],
+   "time": "20:15",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-028",
+   "date": "2026-12-06",
+   "title": "大客户订单不及预期两成，AMD面临AI需求质疑",
+   "summary": "一家重要客户的订单比预期低20%，让AMD面临AI需求是否如预期强劲的质疑。尽管AI芯片整体需求旺盛，但单一大客户的波动仍足以扰动市场对AMD的预期，股价随之承压。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUUctR1N2dVk0QVNSWE02dE1OQzFMSWFDNVItVVg0Vm1paUFxSjBPLVJyeVZjakJSVlI1Vzh3VmFzZFBfZ3owZVJJVi1oeHhxQ29vNFMwTFA5MHFiVVY0bTM4TFB3ZUw3cVpqMy13VHJkaE1ydTZjZlJzWGhGLUU5Q1VwNTIzMWIxYUEzMA?oc=5",
+   "company": "超威半导体",
+   "company_en": "Advanced Micro Devices",
+   "ticker": "AMD",
+   "section": "权重科技",
+   "tags": [
+    "股价异动"
+   ],
+   "time": "02:08",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-029",
+   "date": "2026-12-06",
+   "title": "高盛将美光上调至买入，目标价1100美元",
+   "summary": "高盛将美光评级上调至买入，目标价定为1100美元，尽管公司股价一个月内已下跌11%。投行认为存储芯片的供需格局正在改善，美光有望收复800美元关口，市场分歧正在加大。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPalljQVdMU3h2djBmejVqcF9XRlJ2bzVUR2w2VlBDMkRSSHBMX3NDM2ZmT2U3YzktU05rZ1pMU0Q4eHNYZGM5MjRtQWJ1Q0w4ZEV0OTBmci1tRkFGbWRCWElqMndYZzJubFNvMC1yY3hveHZDZUNpMTJ3NWJTX2d6Uy1TUE52N0JMZFdtLWFaMEtkWUY3eUg0Yg?oc=5",
+   "company": "美光",
+   "company_en": "Micron Technology",
+   "ticker": "MU",
+   "section": "权重科技",
+   "tags": [
+    "股价异动"
+   ],
+   "time": "22:42",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-030",
+   "date": "2026-12-06",
+   "title": "阿斯麦荷兰裁员441人，远低于此前宣布的1300人",
+   "summary": "阿斯麦宣布将在荷兰技术部门裁员441人，远低于此前宣布的1300人。裁员规模缩水显示公司在调整人力结构的同时，仍希望保留关键技术岗位，光刻机巨头的人力调整趋于温和。",
+   "outlet": "Reuters",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSURLQklpTy1EazE1bkF4TmNjU3lzM19RU2JxZEtmMFN1VDRCNktYenpkbWtieHNiZHN1dlJLaFJzLWRaUXVKY0xLbk94VmFwSkJmRUxxajdCUXVQR1BRX2N3UUNRbjFJWWZBRmctM3VlUXpSU1FLVEJKUnhjRGlvSHZRRDRNX3Y2ekdlVE5GdXA3NkxQQktNclZKUE1Qb2pKcUFiYTBVaUJBdzZEdTNVVV9wS3pvZE5iRmpJUTViVE8?oc=5",
+   "company": "阿斯麦",
+   "company_en": "ASML Holding",
+   "ticker": "ASML",
+   "section": "权重科技",
+   "tags": [
+    "突发"
+   ],
+   "time": "03:25",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-031",
+   "date": "2026-12-06",
+   "title": "荷兰议员敦促美国停止限制阿斯麦对华出口的法案",
+   "summary": "荷兰议员敦促美国停止推进一项限制阿斯麦对华出口的法案，认为相关措施将损害荷兰企业的利益。光刻机出口管制再度成为美欧之间的摩擦点，荷兰方面希望华盛顿重新考虑这一立场，法案走向仍不明朗。",
+   "outlet": "Bloomberg.com",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUFYUWszbXVhbzMxMDk4TzNpQ09ERVROeGIyVDR1TndiYS1nRE5YUDJuUndGZHcwRGR4bjU5THlLSFNkMEVMQ1c4enNmOXJTbmhORzE1YzhEdFp3blMwLWUzZDJnT3V1elZKX1EzdVZmblRjYUp1a3lfVmE5clRjS0NfeWZfUkJMVVptQjd3SkdkS3VDUzNhNlBDRVE4SzQtNWZHLTdtYm9TUDhyXzY2dkxWc2E?oc=5",
+   "company": "阿斯麦",
+   "company_en": "ASML Holding",
+   "ticker": "ASML",
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "17:52",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-032",
+   "date": "2026-12-06",
+   "title": "ServiceNow CEO畅谈万亿美元市值之路与AI智能体未来",
+   "summary": "ServiceNow首席执行官比尔·麦克德莫特谈到公司迈向万亿美元市值的路径，以及AI智能体技术的未来。企业软件巨头正把AI智能体视为下一阶段增长的核心引擎，华尔街正重新评估其估值空间。",
+   "outlet": "WSJ",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOdUhhdzc2THRmSWR6RmszcXFMeWh5ZmNiTGlHenl4OEtLVktsa1JaTXZMOHFOelhTX09PYjZneHlUekktWUo4bnZCTjZtWVYzUWJVRkdDSnJEa0NLZlBGZEV0NDNmZUlZY0NCZWtRS3B4MTJKV2I5aW9IbmxUbFFJUkZGeUUxWG5OTzdXNk91Q0ZmYXNiWXozRW5zd0tnNmdEVXNUcldQQWlmOWRyU1ZVbzRweFNieHVRZVl3dVE3MlVRclN3YkR5QWxTb2dOeUZYN2hyenJTc0dpaWExcThtVEpvSHA1YVRFVjllblAtWkVYdTNCdDFfSUVvQmVDeUxJQnROUDE2dlVBVDVvSzZiR0xSVzg?oc=5",
+   "company": "ServiceNow",
+   "company_en": "ServiceNow",
+   "ticker": "NOW",
+   "section": "软件云AI",
+   "tags": [
+    "战略合作"
+   ],
+   "time": "16:24",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-033",
+   "date": "2026-12-06",
+   "title": "马斯克正成为AI行业的房东，月租金近10亿美元",
+   "summary": "马斯克旗下的数据中心资产正让他成为AI行业的房东，相关租金收入接近每月10亿美元。AI算力竞赛催生的基础设施红利，正在向掌握土地与能源的玩家集中，资产价值水涨船高。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-becoming-landlord-ai-140000756.html?.tsrc=rss",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "section": "权重科技",
+   "tags": [
+    "战略合作"
+   ],
+   "time": "22:00",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-034",
+   "date": "2026-12-06",
+   "title": "英国军情六处负责人呼吁中西就AI建立危机热线",
+   "summary": "英国军情六处负责人呼吁西方与中国就AI建立危机热线，并称世界应为一段广泛而复杂的网络动荡时期做好准备。AI安全议题正从技术讨论上升为大国安全对话，沟通机制成为新的焦点。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261205/p10#a261205p10",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "00:01",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-035",
+   "date": "2026-12-06",
+   "title": "八家美国银行被指向第三方广告商分享用户社保号",
+   "summary": "网络流量分析发现，八家美国银行在用户申请过程中向Reddit和X等第三方广告商分享用户的社保号码。这一发现让金融数据隐私问题再度成为焦点，相关银行可能面临监管调查。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261204/p49#a261204p49",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "section": "网络安全",
+   "tags": [
+    "突发"
+   ],
+   "time": "10:40",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-036",
+   "date": "2026-12-06",
+   "title": "欧洲领导人在巴黎科技峰会支持工业AI项目",
+   "summary": "欧洲领导人在巴黎科技峰会上表态支持工业AI项目，显示欧洲正试图在AI竞赛中强化本土产业能力。政策支持能否转化为实际投资与产能，仍有待观察，欧洲的追赶之路才刚刚开始。",
+   "outlet": "Reuters",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR3VGOHo5V0lRNmkxRTFEbUZ5ZkpnclBDc2lQZVBtRTdvZlpDM3BFRmVJdGctM2JoY2RidEFyX1piRUF0YTlJQXZMa2JUZVc0R0F0MmU4RjlFSmpYX3pTbThXS3BqelltdGNFaWJCdGdTUjlSLW1fU0NwUm1EZzluTlpWZnFGazJkQTN2VnN6ZExYbFh1SHI3cENSQlljR0dXclVoYzFob3NXM1pvdzRsam9IVllmT2JrM0llWDB6Z3lYWjQ?oc=5",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "04:43",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-037",
+   "date": "2026-12-06",
+   "title": "X用户使用时长今年以来激增约40%，其他平台基本持平",
+   "summary": "Sensor Tower数据显示，X的平均用户使用时长今年以来激增约40%，而Instagram、YouTube和TikTok基本持平，Reddit则有所下滑。数据反映出社交平台的用户注意力正在重新分配，X的用户黏性显著提升。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261205/p5#a261205p5",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "section": "权重科技",
+   "tags": [
+    "突发"
+   ],
+   "time": "15:05",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-038",
+   "date": "2026-12-06",
+   "title": "美中AI领先优势扩大，世界其他地区被甩在身后",
+   "summary": "纽约时报指出，美国与中国今年进一步扩大了在AI领域的领先优势，重塑全球经济秩序，而世界其他大部分地区则被甩在身后，并在不同阵营之间分化。AI竞赛的地缘格局正在加速成形。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261205/p9#a261205p9",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "section": "权重科技",
+   "tags": [
+    "监管政策"
+   ],
+   "time": "23:30",
+   "title_en": "",
+   "text_en": ""
+  },
+  {
+   "id": "tech-20261206-039",
+   "date": "2026-12-06",
+   "title": "AI何时攻破当今加密技术？分析师给出预测",
+   "summary": "分析师就AI何时能够攻破当今加密技术给出预测，背景是Anthropic与OpenAI确认发现部分加密算法存在弱点。加密安全的时间表正成为AI能力评估的新维度，也关系到全球数据基础设施的未来。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/ai-break-today-encryption-analyst-124446975.html?.tsrc=rss",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "section": "网络安全",
+   "tags": [
+    "AI 模型"
+   ],
+   "time": "20:44",
+   "title_en": "",
+   "text_en": ""
+  }
+ ],
+ "breaking": []
+}
