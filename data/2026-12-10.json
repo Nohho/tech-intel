@@ -1,0 +1,606 @@
+{
+ "breaking": [],
+ "company_news": [
+  {
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-011",
+   "outlet": "Reuters",
+   "section": "权重科技",
+   "summary": "Meta在针对欧盟定向广告禁令的诉讼中败诉，法院裁定禁令维持有效。这一裁决强化了欧盟对大型平台广告数据使用的限制，Meta在欧洲的广告业务模式面临持续的合规压力。",
+   "tags": [
+    "诉讼",
+    "监管政策"
+   ],
+   "text_en": "",
+   "ticker": "META",
+   "time": "00:49",
+   "title": "Meta在欧盟法院败诉，定向广告禁令维持有效",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObkNUalkyRDRzSmlQdHZHSU1CT3VfZ0dSY0wtbjdSSVRPRkd1eTVsaVVDbWh0a1ZVTWd3czhoUWMtS001QTVDQ2pBZ2V3MTI1SkF3LVR5VGY1dFdqOEJkNk1yWFJBRmRtTnc1VG8zMERTTDdFdHVQQ016R05kZlZqaDlESVdXS0hhWTdtanlqbEJ6el8yVzFQWS1PaXJZd0dvYXd2YlBIV2RIVEd2RW14WDNZRmx5Ni1NZG1HVTVXSk5LT1BkV3ZV?oc=5"
+  },
+  {
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-012",
+   "outlet": "TechCrunch",
+   "section": "权重科技",
+   "summary": "随着谷歌推出AI智能体minis，Meta的AI助手Muse也登陆Messenger。两大平台同时加码消息应用内的AI智能体，聊天入口正成为AI助手争夺用户的新战场。",
+   "tags": [
+    "新品发布",
+    "AI 模型"
+   ],
+   "text_en": "",
+   "ticker": "META",
+   "time": "01:50",
+   "title": "谷歌推AI智能体minis之际，Meta的Muse登陆Messenger",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOS1BQ0pBbFFJb04zckdMMk9TeWxjbkJpUUhGbkFCQlhsYUFUVUk1R3hLY2gySGhJSkdKR2FiczRTQjBnTE0xaFM2NUlkSDNMQ3NOZWNVWkdXVGtZY0wzWHBPNXEtTnVnM2ljam9YYWtYYnBUNTJ2Z0pTaURoRWcyd0NtbGtiMkdQaGpObWhnYkhXUVExN3RZd3NuLThNam9OcGkwdw?oc=5"
+  },
+  {
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-013",
+   "outlet": "Yahoo Finance",
+   "section": "权重科技",
+   "summary": "Meta正深入布局AI编程工具，扩大其在开发者市场的存在。AI辅助编程已成为大模型厂商争夺企业客户的重要场景，Meta希望借助工具链优势抢占开发者生态。随着AI编程助手逐渐成为开发者的日常工具，这一赛道的竞争正在升温。",
+   "tags": [
+    "新品发布",
+    "AI 模型"
+   ],
+   "text_en": "",
+   "ticker": "META",
+   "time": "05:13",
+   "title": "Meta加码AI编程工具，深入布局开发者市场",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-moves-deeper-211330219.html?.tsrc=rss"
+  },
+  {
+   "company": "阿斯麦",
+   "company_en": "ASML Holding",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-014",
+   "outlet": "Reuters",
+   "section": "权重科技",
+   "summary": "荷兰贸易大臣赴美游说，反对美国国会针对阿斯麦的MATCH法案。该法案若通过，将进一步收紧对华芯片设备出口。荷兰政府的介入显示，出口管制已从产业议题升级为外交议题。",
+   "tags": [
+    "监管政策"
+   ],
+   "text_en": "",
+   "ticker": "ASML",
+   "time": "20:43",
+   "title": "荷兰贸易大臣赴美游说，反对针对阿斯麦的出口管制法案",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWJoUTVMZmhUckY0VnAyWGxGRUlBeE9Qb044NUI1eHYwczF0QWtvcXRhejE0X1A0ZVlxX3RhVWRYdVdFamp4RG42WnY1MmE5V0dicThKMnVFT1RWN2lKQy01OXk2S3lxSGRHZnZveWNEUUQwczNMMUNUUmlHZWw4QXZYNVJMQnFhdHFnelQ2dVFxd25EaE1HY084TG5YZlpyOVk3RU85M3J5NkxfS2NUTU9YdlV0bnN3WDNUMnhWbHJpV3BqemtrbEFYS1c?oc=5"
+  },
+  {
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-015",
+   "outlet": "Yahoo Finance",
+   "section": "权重科技",
+   "summary": "有分析指出OpenAI的增长可能正在放缓，但AI芯片的租赁价格仍在持续攀升。算力需求的旺盛与头部模型厂商的增长节奏出现分化，芯片租赁市场成为观察AI基础设施景气度的新窗口。",
+   "tags": [
+    "AI 模型"
+   ],
+   "text_en": "",
+   "ticker": "NVDA",
+   "time": "05:43",
+   "title": "OpenAI增长或放缓，但AI芯片租赁价格持续攀升",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/video/openais-growth-may-be-stalling-but-ai-chip-rental-prices-keep-climbing-214342929.html?.tsrc=rss"
+  },
+  {
+   "company": "超威半导体",
+   "company_en": "Advanced Micro Devices",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-016",
+   "outlet": "Yahoo Finance",
+   "section": "权重科技",
+   "summary": "Cathie Wood旗下ARK Invest减持英伟达股份，同时买入超威半导体等股票。这一调仓被视为对AI芯片竞争格局变化的押注，超威半导体正试图在英伟达主导的市场中争夺更大份额。",
+   "tags": [
+    "股价异动"
+   ],
+   "text_en": "",
+   "ticker": "AMD",
+   "time": "04:42",
+   "title": "Cathie Wood调仓：减持英伟达，加仓超威半导体",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/technology/articles/cathie-wood-makes-surprising-shift-204239804.html?.tsrc=rss"
+  },
+  {
+   "company": "苹果",
+   "company_en": "Apple",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-017",
+   "outlet": "Techmeme",
+   "section": "权重科技",
+   "summary": "苹果表示，ChatGPT连续第二年成为美国iPhone上下载量最高的免费应用，其后依次为Gemini、TikTok、WhatsApp、谷歌和Threads。AI应用已稳居手机下载榜前列，成为移动端最主要的新流量入口。",
+   "tags": [
+    "AI 模型"
+   ],
+   "text_en": "",
+   "ticker": "AAPL",
+   "time": "05:20",
+   "title": "ChatGPT连续第二年成为美国iPhone最受欢迎免费应用",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261209/p45#a261209p45"
+  },
+  {
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-018",
+   "outlet": "WIRED",
+   "section": "权重科技",
+   "summary": "亚马逊推出Bee Eclipse，搅动AI会议记录市场。随着AI助手向办公场景渗透，会议记录与摘要成为各家争夺的入口，亚马逊正借助其硬件与云能力切入这一赛道。Bee的会议记录功能，有望成为亚马逊硬件生态的新卖点。",
+   "tags": [
+    "新品发布",
+    "AI 模型"
+   ],
+   "text_en": "",
+   "ticker": "AMZN",
+   "time": "22:00",
+   "title": "亚马逊推出Bee Eclipse，进军AI会议记录市场",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12dWw3dWktVlhpRm1CdURJeTZPazI4MmtnRFcxbnVRUzhYNFRRVktzckFYVGdZU3ZOckw2cm5ldWlyY09pdVV2RkwxdjFjeXZvSWRqX0lJdENpeURP?oc=5"
+  },
+  {
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-019",
+   "outlet": "WSJ",
+   "section": "权重科技",
+   "summary": "纽约市长与亚马逊之间围绕配送问题的对峙进入白热化阶段。地方政府对大型电商平台配送体系的监管压力正在上升，最后一公里的合规成本可能成为平台新的经营变量。双方的博弈结果，或将影响其他城市对电商配送的监管取向。",
+   "tags": [
+    "监管政策"
+   ],
+   "text_en": "",
+   "ticker": "AMZN",
+   "time": "01:37",
+   "title": "纽约市长与亚马逊的配送之争进入白热化",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWkwNDA4NWlNUmNBYmVGTkV2ODZ3X2JNMW9WR1NvX3NJN1RXQVJSdVlFU1lqajhaSGNCc1B0MkgyNURnWnNGYVRzU1Y3S0NjYm1TX3FZMHNWWUtDQjJqRmVSRUFYNkZvOGJZQzhpclRxZUVJM2R4UENRTG5DN0ZZS1BkS0padmU2RkVxT0RQeG9yLVhSeDR1eU1ocFZ3a0ZsRjZhbjFhaGo?oc=5"
+  },
+  {
+   "company": "微软",
+   "company_en": "Microsoft",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-020",
+   "outlet": "Ars Technica",
+   "section": "权重科技",
+   "summary": "微软总裁表示，AI模型之间以一种人类无法理解的“语言”进行交流。这一表态引发对模型内部机制可解释性的讨论，随着模型能力增强，如何理解与约束其内部行为正成为行业关注的焦点。",
+   "tags": [
+    "AI 模型"
+   ],
+   "text_en": "",
+   "ticker": "MSFT",
+   "time": "03:44",
+   "title": "微软总裁：AI模型用人类听不懂的“语言”交流",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM2RzUXNyU2xxelhuWFpPMnNJMVJWYW1hWnIxZmM2blMzcnZWcU5CSXNQQkpWWXlaT2dIYzlyZzhyMmxpWVo0ZU1aX0EzOVQ1N2I5V0VlblluWXUwenNaWlJqelV1WUZoUUYxeEpaS3dWRU44ZHgyVlhzYjRQcGp6S0JhaVZQWFZyTU9yXzNldjdoY0dfWVdkaDY3RVN0elc4cjFPOXUwTnJ5TjlEeFlpQjRVdUQ4S2x6U0E?oc=5"
+  },
+  {
+   "company": "思科",
+   "company_en": "Cisco Systems",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-021",
+   "outlet": "Reuters",
+   "section": "权重科技",
+   "summary": "美国法官驳回了在针对思科与飞塔的专利诉讼中审查AI源代码的请求。这一裁决明确了AI相关专利诉讼中源代码披露的边界，相关案件将继续按既定程序推进，也为同类诉讼的证据规则提供了参考。",
+   "tags": [
+    "诉讼"
+   ],
+   "text_en": "",
+   "ticker": "CSCO",
+   "time": "05:13",
+   "title": "法官驳回AI源代码审查请求，思科与飞塔专利诉讼继续",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZVVSakFGdHc5S2tFZEhnY3NyTXhGTi1nbExRSzcwZ2VDSXE4R3lJeUo4ZnVtWFpfblhZT2tkOGg3OVp6Y1NTcGVWcnoxSTVLRmRvbWE2WGF4UFVJdTQtMmpxc042VEZjWHJBRVR4cGtacC1fNVBLWU9yTTVLaXNHcWVJN3VCMDVwUHI5Z2I4QmRPWl9VRjdWRy1BUVpNTl96ZEtsM25icWlEeWFPaUNZdkpjV1JPUjdYRmJnX21RWDBUSDhLMzV2bQ?oc=5"
+  },
+  {
+   "company": "美满电子",
+   "company_en": "Marvell Technology",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-022",
+   "outlet": "Yahoo Finance",
+   "section": "芯片半导体",
+   "summary": "Marvell首席执行官押注1150亿美元的Lumentum超级交易，目标是实现每股收益40美元。这笔交易将重塑光通信产业链格局，也显示出AI基础设施需求正推动芯片厂商加速整合。",
+   "tags": [
+    "并购"
+   ],
+   "text_en": "",
+   "ticker": "MRVL",
+   "time": "04:41",
+   "title": "Marvell CEO押注1150亿美元Lumentum大交易，目标40美元每股收益",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-bets-40-eps-204150853.html?.tsrc=rss"
+  },
+  {
+   "company": "甲骨文",
+   "company_en": "Oracle Corporation",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-023",
+   "outlet": "Yahoo Finance",
+   "section": "软件云AI",
+   "summary": "花旗给出甲骨文270美元的目标价，超出市场预期。甲骨文股价近期波动较大，分析师对其云业务与AI基础设施订单的兑现节奏存在分歧，目标价的上调反映了对其增长前景的乐观判断。",
+   "tags": [
+    "股价异动"
+   ],
+   "text_en": "",
+   "ticker": "ORCL",
+   "time": "04:41",
+   "title": "花旗给出甲骨文270美元目标价，超出市场预期",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-makes-surprising-270-call-204150631.html?.tsrc=rss"
+  },
+  {
+   "company": null,
+   "company_en": null,
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-024",
+   "outlet": "Techmeme",
+   "section": "AI前沿",
+   "summary": "为保险、房地产与政府机构提供AI落地方案的Brain Co完成1.5亿美元B轮融资，由Kleiner Perkins领投，估值达到10亿美元。企业级AI应用的融资热度仍在升温，垂直场景的落地能力成为资本关注的重点。",
+   "tags": [
+    "融资"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "01:30",
+   "title": "Brain Co完成1.5亿美元B轮融资，估值10亿美元",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261209/p38#a261209p38"
+  },
+  {
+   "company": null,
+   "company_en": null,
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-025",
+   "outlet": "Techmeme",
+   "section": "AI前沿",
+   "summary": "利用AI智能体加速临床试验与监管审批的Valkai获得2.5亿美元融资，由红杉、a16z与Index领投，估值达到15亿美元。AI向生命科学场景的渗透正在加速，临床研发的效率提升成为资本下注的方向。",
+   "tags": [
+    "融资"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "00:45",
+   "title": "AI临床试验公司Valkai获2.5亿美元融资，估值15亿美元",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261209/p34#a261209p34"
+  },
+  {
+   "company": null,
+   "company_en": null,
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-026",
+   "outlet": "Techmeme",
+   "section": "AI前沿",
+   "summary": "让用户用自然语言提示词创作游戏的Astrocade完成6000万美元B-1轮融资，累计融资达1.28亿美元，月活跃用户超过1500万。AI生成式游戏正在从概念走向规模化用户产品。",
+   "tags": [
+    "融资"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "01:25",
+   "title": "AI游戏创作平台Astrocade再获6000万美元融资，月活超1500万",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261209/p37#a261209p37"
+  },
+  {
+   "company": null,
+   "company_en": null,
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-027",
+   "outlet": "Techmeme",
+   "section": "软件云AI",
+   "summary": "比利时开源企业资源规划软件开发商Odoo在完成3亿欧元二次售股后，估值达到100亿欧元。企业软件赛道的资本热度持续，成熟SaaS公司的二级市场交易活跃，显示出投资者对盈利稳定的企业软件资产的青睐。",
+   "tags": [
+    "融资"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "01:20",
+   "title": "企业软件公司Odoo估值达100亿欧元，完成3亿欧元二次售股",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261209/p36#a261209p36"
+  },
+  {
+   "company": null,
+   "company_en": null,
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-028",
+   "outlet": "Techmeme",
+   "section": "软件云AI",
+   "summary": "Polymarket起诉犹他州，认为禁止预测市场违反第一修正案，因为预测市场是思想市场，平台扮演出版者角色。预测市场的合法地位之争正在美国各州蔓延，监管边界仍未明确。",
+   "tags": [
+    "诉讼"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "01:40",
+   "title": "预测市场Polymarket起诉犹他州，称禁令违反第一修正案",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261209/p39#a261209p39"
+  },
+  {
+   "company": null,
+   "company_en": null,
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-029",
+   "outlet": "Techmeme",
+   "section": "软件云AI",
+   "summary": "为在美拥有资产的外国人提供美国信用卡的Karta完成5000万美元B轮融资，由Norwest领投。跨境金融服务的需求正在增长，面向流动人群的信用卡产品受到资本关注。",
+   "tags": [
+    "融资"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "01:10",
+   "title": "为在美外国人发信用卡的Karta获5000万美元B轮融资",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261209/p35#a261209p35"
+  },
+  {
+   "company": null,
+   "company_en": null,
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-030",
+   "outlet": "Techmeme",
+   "section": "硬件存储",
+   "summary": "柯达表示将复产用于档案保存的缩微胶片，称网络攻击导致的数据丢失是推动这一决定的关键因素。在数字化档案面临安全威胁的背景下，物理介质的长期保存价值正被重新认识，缩微胶片有望在档案机构中重新获得市场。",
+   "tags": [
+    "新品发布"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "00:30",
+   "title": "柯达将复产缩微胶片，称网络攻击导致数据丢失是主因",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261209/p33#a261209p33"
+  },
+  {
+   "company": null,
+   "company_en": null,
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-031",
+   "outlet": "Techmeme",
+   "section": "软件云AI",
+   "summary": "帮助企业用AI创建CRM、ERP与供应链管理应用的Hercules完成4100万美元A轮融资，由General Catalyst领投。企业内部系统的AI化改造正在提速，低代码智能体开发受到资本青睐。",
+   "tags": [
+    "融资"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "01:50",
+   "title": "企业AI应用开发商Hercules获4100万美元A轮融资",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261209/p40#a261209p40"
+  }
+ ],
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T06:30:00+08:00",
+ "top10": [
+  {
+   "company": "博通",
+   "company_en": "Broadcom",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-001",
+   "outlet": "Techmeme",
+   "section": "权重科技",
+   "summary": "博通第四财季营收同比增长97%至354亿美元，高于市场预期的349亿美元；AI芯片收入同比飙升245%至223亿美元，同样高于预期的213亿美元。公司对下一财季营收的指引也高于市场预期，AI需求的强劲势头仍在延续。",
+   "tags": [
+    "财报",
+    "AI 模型"
+   ],
+   "text_en": "",
+   "ticker": "AVGO",
+   "time": "05:45",
+   "title": "博通四季度营收同比大增97%，AI芯片收入飙升245%",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261209/p46#a261209p46"
+  },
+  {
+   "company": null,
+   "company_en": null,
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-002",
+   "outlet": "Yahoo Finance",
+   "section": "权重科技",
+   "summary": "美联储宣布加息25个基点，美股市场走势分化，纳指在盘中触及低点后反弹收高。美联储主席表示，人工智能带来的生产率提升不会阻止未来进一步加息，市场正重新评估明年利率路径对AI股估值的影响。",
+   "tags": [
+    "监管政策",
+    "股价异动"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "05:35",
+   "title": "美联储加息25个基点并暗示明年继续收紧，纳指先跌后涨",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-mixed-federal-213541390.html?.tsrc=rss"
+  },
+  {
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-003",
+   "outlet": "Yahoo Finance",
+   "section": "权重科技",
+   "summary": "特斯拉股价下跌1.28%，此前与SpaceX的合并谈判因估值分歧破裂。与此同时，SpaceX约1050亿美元股份临近解锁，投资者关注马斯克的持股动向，市场对这场合并告吹的后续影响仍在消化中。",
+   "tags": [
+    "并购",
+    "股价异动"
+   ],
+   "text_en": "",
+   "ticker": "TSLA",
+   "time": "02:12",
+   "title": "特斯拉跌1.28%，SpaceX合并谈判破裂后千亿美元股份临近解锁",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-fall-1-28-181208745.html?.tsrc=rss"
+  },
+  {
+   "company": "奥多比",
+   "company_en": "Adobe",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-004",
+   "outlet": "Yahoo Finance",
+   "section": "软件云AI",
+   "summary": "奥多比第四财季营收超出目标，但经常性收入增长放缓，2027财年营收指引令市场失望，股价应声下跌。公司以创纪录的营收和经营现金流收官2026财年，但AI冲击下软件股的增长前景仍受质疑。",
+   "tags": [
+    "财报",
+    "股价异动"
+   ],
+   "text_en": "",
+   "ticker": "ADBE",
+   "time": "05:43",
+   "title": "奥多比四季度超预期但2027财年指引失望，股价下跌",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-shares-fall-q4-beat-214330708.html?.tsrc=rss"
+  },
+  {
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-005",
+   "outlet": "Techmeme",
+   "section": "权重科技",
+   "summary": "英国竞争与市场管理局对Meta展开调查，指其在WhatsApp上限制第三方AI智能体涉嫌滥用市场支配地位，并提议发布临时命令，要求恢复对手智能体的接入。监管机构正收紧对大型平台AI入口控制权的审查，Meta的AI分发策略面临新的合规压力。",
+   "tags": [
+    "监管政策"
+   ],
+   "text_en": "",
+   "ticker": "META",
+   "time": "03:15",
+   "title": "英国对Meta展开反垄断调查，涉WhatsApp限制对手AI智能体",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261209/p42#a261209p42"
+  },
+  {
+   "company": "阿斯麦",
+   "company_en": "ASML Holding",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-006",
+   "outlet": "Bloomberg",
+   "section": "权重科技",
+   "summary": "美国针对英伟达芯片和阿斯麦光刻设备的出口管制措施即将获得国会通过。阿斯麦警告称，管制将对整个芯片行业产生连锁反应。荷兰贸易大臣已赴美游说，反对针对阿斯麦的相关法案，管制升级正引发产业链连锁担忧。",
+   "tags": [
+    "监管政策"
+   ],
+   "text_en": "",
+   "ticker": "ASML",
+   "time": "02:47",
+   "title": "美国针对英伟达芯片与阿斯麦设备的出口管制将获国会通过",
+   "title_en": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5"
+  },
+  {
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-007",
+   "outlet": "Techmeme",
+   "section": "AI前沿",
+   "summary": "据纽约时报报道，Anthropic在12月2日的简报会上表示，破解椭圆曲线加密的成本高达数亿至数十亿美元，而中国可能已接近发现椭圆曲线加密的弱点。这一警告凸显量子计算与AI能力对现有加密体系构成的潜在威胁。",
+   "tags": [
+    "AI 模型"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "04:50",
+   "title": "Anthropic警告：破解椭圆曲线加密或耗资数亿至数十亿美元",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261209/p44#a261209p44"
+  },
+  {
+   "company": "腾讯",
+   "company_en": "Tencent",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-008",
+   "outlet": "Techmeme",
+   "section": "AI前沿",
+   "summary": "腾讯将向育碧投资4.48亿欧元，主要投向旗下Vantage Studios，该工作室投前估值为38亿欧元。育碧须在2027年11月前向债权人偿还6.75亿欧元，此次引资有助于缓解其债务压力。",
+   "tags": [
+    "战略合作"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "03:25",
+   "title": "腾讯4.48亿欧元入股育碧，Vantage工作室估值38亿欧元",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261209/p43#a261209p43"
+  },
+  {
+   "company": null,
+   "company_en": null,
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-009",
+   "outlet": "Techmeme",
+   "section": "机器人",
+   "summary": "据金融时报报道，Anduril中标为英国陆军阿帕奇直升机打造自主无人僚机项目，击败了BAE系统等欧洲竞争对手。防务科技公司正成为军用无人机赛道的重要力量，自主协同作战能力受到各国军方重视。",
+   "tags": [
+    "战略合作"
+   ],
+   "text_en": "",
+   "ticker": null,
+   "time": "03:00",
+   "title": "Anduril中标英军无人僚机项目，击败BAE等欧洲对手",
+   "title_en": "",
+   "url": "https://www.techmeme.com/261209/p41#a261209p41"
+  },
+  {
+   "company": "Alphabet",
+   "company_en": "Alphabet",
+   "date": "2026-12-10",
+   "first_party": false,
+   "id": "tech-20261210-010",
+   "outlet": "Yahoo Finance",
+   "section": "权重科技",
+   "summary": "谷歌最新的量子计算研究引发市场对比特币加密安全性的担忧。分析认为，量子计算的进展可能挑战现有加密体系，加密资产的安全基础正受到重新审视，相关担忧也在数字资产市场扩散。",
+   "tags": [
+    "AI 模型"
+   ],
+   "text_en": "",
+   "ticker": "GOOGL",
+   "time": "05:54",
+   "title": "谷歌量子研究引发比特币加密安全性担忧",
+   "title_en": "",
+   "url": "https://finance.yahoo.com/video/googles-new-quantum-research-looks-very-bad-for-bitcoin-heres-why-215439309.html?.tsrc=rss"
+  }
+ ]
+}
