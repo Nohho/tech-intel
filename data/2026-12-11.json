@@ -1,0 +1,649 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T06:30:00+08:00",
+  "top10": [
+    {
+      "id": "tech-20261211-001",
+      "title": "道指暴跌约1500点，通胀担忧叠加AI疑虑引发美股大跌",
+      "summary": "美股周四大幅下挫，道指暴跌约1500点。高于预期的通胀数据令加息担忧升温，同时市场对人工智能投入回报与融资可持续性的疑虑加剧，英伟达、卡特彼勒等权重股领跌，抛售蔓延至多个板块。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-tanks.html?.tsrc=rss",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "股价异动",
+        "监管政策"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-11",
+      "time": "05:45",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-002",
+      "title": "特斯拉反弹3.15%，StoneX重申买入评级",
+      "summary": "特斯拉股价上涨3.15%，StoneX在SpaceX合并谈判破裂后重申买入评级。合并告吹曾令特斯拉股价单日重挫约10%，但分析师认为交易终止消除了估值不确定性，市场焦点重新回到电动车业务基本面。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-climb-3-15-193453641.html?.tsrc=rss",
+      "company": "特斯拉",
+      "company_en": "Tesla",
+      "ticker": "TSLA",
+      "tags": [
+        "并购",
+        "股价异动"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-11",
+      "time": "03:34",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-003",
+      "title": "黄仁勋国会作证：英伟达拟保留区域云芯片所有权",
+      "summary": "英伟达首席执行官黄仁勋在国会作证时表示，公司计划保留供应给区域云服务商的系统所有权，而非直接出售，以此掌握芯片的实际用途与流向。这一表态正值美国加强人工智能芯片出口管制的背景下，引发市场对英伟达商业模式与合规成本的关注。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261210/p40#a261210p40",
+      "company": "英伟达",
+      "company_en": "NVIDIA",
+      "ticker": "NVDA",
+      "tags": [
+        "监管政策"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-11",
+      "time": "03:05",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-004",
+      "title": "Nscale因资金紧张暂停Anthropic数据中心建设",
+      "summary": "据路透社报道，英伟达支持的数据中心开发商Nscale因资金紧张暂停了为Anthropic建设数据中心的工程，并正紧急寻求融资，甚至考虑出售其西弗吉尼亚旗舰站点，公司原定350亿美元的IPO也被推迟。",
+      "outlet": "Reuters",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+      "company": "Anthropic",
+      "company_en": "Anthropic",
+      "ticker": null,
+      "tags": [
+        "突发",
+        "融资"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-11",
+      "time": "04:10",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-005",
+      "title": "DeepSeek考虑以2500亿美元估值IPO，最早明年2月初交表",
+      "summary": "据路透社援引知情人士的独家报道，DeepSeek正考虑以2500亿美元估值进行首次公开募股，计划最早于明年2月初提交上市申请。作为中国最受关注的大模型公司之一，其上市动向受到资本市场高度关注。",
+      "outlet": "Reuters",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5",
+      "company": "DeepSeek",
+      "company_en": "DeepSeek",
+      "ticker": null,
+      "tags": [
+        "融资",
+        "突发"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-11",
+      "time": "22:34",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-006",
+      "title": "台积电11月营收同比大增63.5%，AI需求持续强劲",
+      "summary": "台积电11月营收同比增长63.5%，主要受人工智能芯片需求的强劲拉动。不过营收环比10月有所回落，股价当日走低，市场在强劲增长与短期波动之间权衡，投资者仍紧盯AI订单的持续性。",
+      "outlet": "Reuters",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9SaTlucmtqb203V0lfXzJDXzRPVVR0bTVpZHBzcUl3ZVNfZHFjQkF2a2Y0MjVzUHZubUNBb2RwYUVadnJ3eTNEQmt6RWMweFI2TTNRLTM1UHNCRFVpcGp5eWRWcUZTZUQ1bkg0am5VWWk0LUpBcTRXWThXYmdCeTgyMjhnaVBTWmJNRklGUXN3RDdYYTZKcw?oc=5",
+      "company": "台积电",
+      "company_en": "TSMC",
+      "ticker": "TSM",
+      "tags": [
+        "财报"
+      ],
+      "section": "芯片半导体",
+      "date": "2026-12-11",
+      "time": "13:57",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-007",
+      "title": "Anthropic CEO阿莫代伊当选《时代》年度人物",
+      "summary": "Anthropic首席执行官达里奥·阿莫代伊被《时代》杂志评为2026年度人物，以表彰其在人工智能安全与大模型发展中的影响力。这一荣誉正值Anthropic业务快速扩张之际，也折射出人工智能领军人物在全球舆论场中的分量上升。",
+      "outlet": "Reuters",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
+      "company": "Anthropic",
+      "company_en": "Anthropic",
+      "ticker": null,
+      "tags": [
+        "突发"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-11",
+      "time": "22:24",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-008",
+      "title": "谷歌新款智能眼镜获好评，被视为Meta Ray-Ban有力对手",
+      "summary": "据彭博社报道，谷歌新推出的智能眼镜在体验上可与Meta的Ray-Ban智能眼镜一较高下，获得积极评价。谷歌正借人工智能眼镜重返可穿戴市场，与Meta在下一代计算入口展开正面竞争，智能眼镜赛道的热度持续升温。",
+      "outlet": "Bloomberg",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWGk4dk42LWREMW1vcnpDTnQ1RkNzYk5MZVdpb0NjZHhuNElQeXNORENvZTVCQ3F4VWsxNEFKMk5kMzFqWXRzLWgzWUN6VHpNVHY4cVFxa1g4YjBzYUFmV3NJeTRjUXBxNkNPVFBTRTdaS2ctQ3dlX25NXzhvU0RScHJjNFlVOUJ5U1QzamxreHlUZmVuY1F1Mng2Y2NDdEVEbU5jV2w0NGdjOVdFZ2s4bzJteEk5cnpmVUJVSFhOc09HRzhXdS1N?oc=5",
+      "company": "Alphabet",
+      "company_en": "Alphabet",
+      "ticker": "GOOGL",
+      "tags": [
+        "新品发布"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-11",
+      "time": "22:00",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-009",
+      "title": "OpenAI回应ChatGPT能耗水耗质疑：单次回答消耗因请求而异",
+      "summary": "OpenAI回应了外界对ChatGPT能耗与水耗的关注，表示单次回答的能源与水资源消耗因请求类型而异，难以用单一数字概括。公司同时披露，3000万次查询的用水量约相当于一次淋浴，试图以更直观的方式回应外界对人工智能环境成本的质疑。",
+      "outlet": "ABC News - Breaking News, Latest News and Videos",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb0d6M1gyeGFLYnB5X0hhUEduWjBOSVNlV2ozRXNUeEJTSzhCMEJqaDRDOFdfTzJXcFhPSzd5UGZEM1Q3cUVNVHY2X2tPRVZQcWhBQnRFT2w2NU5RWXVjUDNlYkZzNG9VLXhPUFY2TUI4cTFROHVFNFl3bDd5SDV4Y3JKMUNXM1pMUVJsWFpabkl3VmVnMUVDVFdLRWdQMEVqOUpNM0I3blVUNWZJ0gGyAUFVX3lxTE9mZ1pkWDBaV05MSUg0N0JqbFlrVzN2YkVNT3hZNVdLRGY2ZnNNRUpUMElwZk5vTi1BNnl5SzhsZzJNaU5QTjc4NUZPSGt5V0owTzFCaWtXdzBkNjIta2tJeGlwMWV1TWVJSmdLdFVid0VpZzhrOExTcnBmT2tRMlpOZ04zRzdvaG1WQm1kZkV4NDBZMFVmR0t3cFY0VDVQQ1ZvZ0wxLVJzZHQ4Z2lfT2JLNXc?oc=5",
+      "company": "OpenAI",
+      "company_en": "OpenAI",
+      "ticker": null,
+      "tags": [
+        "AI 模型"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-11",
+      "time": "04:27",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-010",
+      "title": "纳斯达克拟2027年二季度推出代币化股票交易场所",
+      "summary": "纳斯达克计划于2027年第二季度推出名为Latitude ATS的交易场所，支持代币化股票交易；芝加哥期权交易所也在探索将其上市的ETF与股票上链，与Ondo合作推进。传统交易所正加速布局代币化证券，华尔街资产上链进程提速。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261210/p48#a261210p48",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "新品发布",
+        "战略合作"
+      ],
+      "section": "软件云AI",
+      "date": "2026-12-11",
+      "time": "04:45",
+      "text_en": "",
+      "title_en": ""
+    }
+  ],
+  "company_news": [
+    {
+      "id": "tech-20261211-011",
+      "title": "AI智能体Instinct推出独立应用并登陆安卓",
+      "summary": "人工智能智能体应用Instinct推出独立应用并扩展至安卓平台，首席执行官表示随着成本下降，应用将保持免费。公司还透露，其交易分成比例最高可达每笔交易的20%至30%，智能体应用的商业化路径受到关注。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261210/p49#a261210p49",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "新品发布"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-11",
+      "time": "04:55",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-012",
+      "title": "苹果发布HomeView 27.3，支持第三方对话式应用",
+      "summary": "苹果发布HomeView 27.3，新增对第三方对话式应用的支持，ChatGPT、Claude与Gemini等人工智能聊天应用均可接入。苹果正加速把对话式人工智能引入家庭场景，智能家居入口之争进一步升温。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261210/p47#a261210p47",
+      "company": "苹果",
+      "company_en": "Apple",
+      "ticker": "AAPL",
+      "tags": [
+        "新品发布",
+        "AI 模型"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-11",
+      "time": "04:35",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-013",
+      "title": "CoreWeave等新云厂商股价下跌，英伟达警示融资风险",
+      "summary": "CoreWeave、Nebius与Iren等新兴云计算厂商股价下跌，此前英伟达提示了新云厂商的融资风险。市场担忧人工智能基础设施的杠杆融资模式，英伟达的表态令依赖外部融资扩张的新云厂商承压。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-nebius-iren-shares-fall-203527234.html?.tsrc=rss",
+      "company": "CoreWeave",
+      "company_en": "CoreWeave",
+      "ticker": "CRWV",
+      "tags": [
+        "股价异动"
+      ],
+      "section": "软件云AI",
+      "date": "2026-12-11",
+      "time": "04:35",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-014",
+      "title": "西部数据遭分析师下调目标价，公允价值预期被削",
+      "summary": "西部数据股价承压，多位分析师下调其目标价与公允价值预期。存储板块在人工智能融资担忧与宏观逆风下面临估值压力，分析师对存储股的短期前景趋于谨慎，市场观望情绪浓厚。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-stock-gets-211122177.html?.tsrc=rss",
+      "company": "闪迪",
+      "company_en": "SanDisk",
+      "ticker": "SNDK",
+      "tags": [
+        "股价异动"
+      ],
+      "section": "硬件存储",
+      "date": "2026-12-11",
+      "time": "05:11",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-015",
+      "title": "机器人传感公司ZaiNar获1.9亿美元融资，估值35亿美元",
+      "summary": "将无线网络变为机器人三维空间传感器的ZaiNar完成1.9亿美元A2轮融资，投后估值35亿美元，较今年2月的10亿多美元大幅上升。机器人感知技术的资本热度持续，空间智能成为新的融资热点。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261210/p46#a261210p46",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "融资"
+      ],
+      "section": "机器人",
+      "date": "2026-12-11",
+      "time": "04:25",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-016",
+      "title": "英伟达股价再度下跌，风险披露引发市场担忧",
+      "summary": "英伟达股价再度下跌，此前公司披露了新的风险因素。在美股大跌的背景下，英伟达作为人工智能龙头持续承压，投资者对芯片需求前景与估值的担忧升温，抛售压力未见缓解，短期走势仍不明朗。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/m/1f3f78c1-bbcf-3b99-ae32-5090e5dbe508/nvidia-stock-falls-anew-after.html?.tsrc=rss",
+      "company": "英伟达",
+      "company_en": "NVIDIA",
+      "ticker": "NVDA",
+      "tags": [
+        "股价异动"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-11",
+      "time": "05:22",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-017",
+      "title": "美光涨4%，351.6亿美元回购授权开始生效",
+      "summary": "美光股价上涨4%，公司351.6亿美元的股票回购授权开始生效。在大市走弱的背景下，回购授权的落地为股价提供了支撑，存储龙头正借回购向市场传递信心，提振投资者情绪。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-climb-4-35-200834201.html?.tsrc=rss",
+      "company": "美光",
+      "company_en": "Micron Technology",
+      "ticker": "MU",
+      "tags": [
+        "股价异动"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-11",
+      "time": "04:08",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-018",
+      "title": "亚马逊2027年起推出移动AI设备，押注智能体硬件",
+      "summary": "亚马逊计划自2027年起推出一系列移动人工智能设备，公司高管称消费者对此有明确需求。亚马逊正把Alexa智能体从音箱推向随身设备，移动AI硬件成为巨头争夺的新战场。",
+      "outlet": "Ars Technica",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRl9IbkNlSkVHNEp6S1MwNmw1ZkxfQVIzN2pIQVlNbXRDVVJ1TEUxNWE5NnUxR1dFTzJlQzlUbU5tMF9wczduYmhhYjRWUW1ZVU4wQVpiQ1UyUXAzQVFoNWN0ZURmUGw2SzZGc3JoaGNlT2VjTXplR3FIcVNsc0t3aUVLbjU1ZHRoT3d1ZWJndDFnZkVQMWh3aXdGd3VLcDZZRGd5VllyenBTTkRvdU5tOHpyNUJ5QQ?oc=5",
+      "company": "亚马逊",
+      "company_en": "Amazon",
+      "ticker": "AMZN",
+      "tags": [
+        "新品发布",
+        "AI 模型"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-11",
+      "time": "03:48",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-019",
+      "title": "AI智能体监控工具Runlayer获9000万美元B轮融资",
+      "summary": "为人工智能智能体提供监控工具的Runlayer完成9000万美元B轮融资，由Iconiq领投，投后估值8.5亿美元，累计融资超过1.32亿美元。随着智能体加速落地，其运行监控与可观测性工具受到资本青睐。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261210/p44#a261210p44",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "融资"
+      ],
+      "section": "软件云AI",
+      "date": "2026-12-11",
+      "time": "03:45",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-020",
+      "title": "Affirm获批设立工业银行，计划2027年7月开业",
+      "summary": "Affirm获得美国联邦存款保险公司批准，将设立一家工业银行以吸收存款并发放贷款，计划于2027年7月开业。Klarna与Block等竞争对手已拥有银行牌照，先买后付平台正加速向持牌银行转型。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261210/p43#a261210p43",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "监管政策"
+      ],
+      "section": "软件云AI",
+      "date": "2026-12-11",
+      "time": "03:35",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-021",
+      "title": "Anthropic智能体Claude Duet结束预览，全面开放",
+      "summary": "Anthropic的智能体产品Claude Duet结束研究预览，现已在150多个国家向Pro、Max、Ultra与Team订阅用户全面开放，无需等待名单。智能体从试验走向规模化交付，Anthropic正加速争夺企业级AI助手市场。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261210/p42#a261210p42",
+      "company": "Anthropic",
+      "company_en": "Anthropic",
+      "ticker": null,
+      "tags": [
+        "新品发布",
+        "AI 模型"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-11",
+      "time": "03:20",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-022",
+      "title": "纽约市长与市议会达成协议，推进亚马逊配送监管法案",
+      "summary": "纽约市长与市议会达成协议，推进针对亚马逊配送业务的监管法案。法案若通过，将对亚马逊在纽约的配送运营提出新的合规要求，市长与议会的共识令法案落地的可能性明显上升。",
+      "outlet": "ABC News - Breaking News, Latest News and Videos",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVUFycGIyTmFrUmlIaWU2WnlaTmlZQkhrUW1oVGRjSDVNS0pKMGpKSWdGOVZ3ZVhlVTBCU1hMYlVCcTZGbkNEanVYOHZVMDV6RGxWS1NaMnZkS293dGpleU1IcjNVRzRlaldQLTIzdTlnVW83ZllHbnFUdEJlQXlhV3hHVG1BcTFIMmlpQUxhbXhObXc3MGfSAZsBQVVfeXFMUEJ5MVU2YWtGcUhtbU5jQUxvWkhRRFpCeWVwMkRDcFRWMUdNSS16M3BYOWxDRmVYbXhJQ3B1aGtlei1zZG5Sd0ctY05VbnU5RjBEYWEzd2xBM29jaUlicDdJOHBhRG9ZSU5ZeTRCVGI0cnl2VTl3TnMtRDVMZTBpYzlUamVrS0xQMFJmeDNubnFQcU5iT2NFMndhRnM?oc=5",
+      "company": "亚马逊",
+      "company_en": "Amazon",
+      "ticker": "AMZN",
+      "tags": [
+        "监管政策"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-11",
+      "time": "03:09",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-023",
+      "title": "美空军限制访问软件交付平台，涉中国产代码争议",
+      "summary": "据路透社报道，美国空军已限制访问其软件交付平台，此前人工智能初创公司American Intelligence称该平台使用了中国产代码。军方软件供应链的安全审查趋严，开源与外包代码的来源问题受到高度关注。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261210/p39#a261210p39",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "突发",
+        "监管政策"
+      ],
+      "section": "网络安全",
+      "date": "2026-12-11",
+      "time": "02:50",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-024",
+      "title": "谷歌推出Gemini转录模型，支持约1000个自定义术语",
+      "summary": "谷歌推出Gemini Transcribe 1与Transcribe Live 1，采用新的Gemini音频命名体系，转录准确率进一步提升，并支持约1000个自定义术语。谷歌正持续强化Gemini在语音与音频场景的能力，争夺企业级转录市场。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261210/p38#a261210p38",
+      "company": "Alphabet",
+      "company_en": "Alphabet",
+      "ticker": "GOOGL",
+      "tags": [
+        "新品发布",
+        "AI 模型"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-11",
+      "time": "02:25",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-025",
+      "title": "特朗普称美国将从TikTok投资者处获得约100亿美元费用",
+      "summary": "特朗普表示，美国将从TikTok的美国投资者处获得约100亿美元费用，作为美国促成这笔交易的回报；知情人士称目前仅支付了25亿美元。TikTok美国业务交易的费用安排仍存变数，交易落地的细节持续受到关注。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261210/p37#a261210p37",
+      "company": "字节跳动",
+      "company_en": "ByteDance",
+      "ticker": null,
+      "tags": [
+        "并购",
+        "监管政策"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-11",
+      "time": "01:46",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-026",
+      "title": "苹果在南非率先推出分期购机，逾期将限制应用",
+      "summary": "苹果在南非率先推出分期购机服务Managed Financing，用户可分期购买iPhone；若逾期未付款，设备将进入限制模式，屏蔽大部分应用。苹果正以金融服务拓展新兴市场，购机门槛的降低与风控手段同步受到关注。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261210/p36#a261210p36",
+      "company": "苹果",
+      "company_en": "Apple",
+      "ticker": "AAPL",
+      "tags": [
+        "新品发布"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-11",
+      "time": "01:20",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-027",
+      "title": "美网络司令部两套内部网络据报遭外国对手入侵",
+      "summary": "据美国全国广播公司报道，美国网络司令部的两套内部网络近日遭外国对手入侵，国防部已将全部软件开发工作下线。事件凸显美军网络基础设施面临的安全压力，相关调查与处置仍在进行中。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261210/p35#a261210p35",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "突发"
+      ],
+      "section": "网络安全",
+      "date": "2026-12-11",
+      "time": "01:05",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-028",
+      "title": "荷兰联合欧洲盟友，反对美国涉阿斯麦立法",
+      "summary": "荷兰正联合欧洲盟友，反对美国一项涉及阿斯麦的立法。荷兰此前已派贸易大臣赴美游说，此次争取欧洲盟友共同发声，显示光刻设备出口管制已成为跨大西洋贸易摩擦的新焦点，各方博弈仍在继续。",
+      "outlet": "Bloomberg",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcndHNE51Ynp4X0g2WjZxSV9mRkpwZUFOSUdEa1hJVGRlb1VSM2JVNTVOYmtCckpFYmtZMHRZVGJQeGpFM2N2cXkxb040ZGNCbDZsMHVlSWp5Q1c1cy1BT0pUS0ZRYjNtSXU1WjU0QTROWGN1ckpEV2RoalBpZGhXQWJGR3o1MjAyZldkcnR4b3pOU0hKSlNnUkl4UE1VU3VQWnUtWUZwSFN4NG41NHc?oc=5",
+      "company": "阿斯麦",
+      "company_en": "ASML Holding",
+      "ticker": "ASML",
+      "tags": [
+        "监管政策"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-11",
+      "time": "00:46",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-029",
+      "title": "Meta为Edits推出付费计划，提高存储与AI额度",
+      "summary": "Meta为视频编辑应用Edits推出付费计划，提供更多存储空间与更高的AI使用额度。Meta正加速将AI创作工具变现，付费订阅成为其应用生态新的收入来源，创作者工具的商业化提速。",
+      "outlet": "TechCrunch",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaVlZOWxCV1Zna2ZWaThJd1ZUc29oNFdKVUp2VHYzUmpMVXVwbDltSmQzbEo1bE8xN3ZLRnVvZzNoTzNSdjZ4TlhXV2NNRV9IMWtkTExxczQ0TjMzU1U1OU9vREwybDQtcGVoak5wck1KclBwNDd3bWZVY3BJY2E0ZWhrbEtnLUhXNXkwMzBhU1NDOVhZRVZ0Tkt5ZUQ0Zy16RTJ0MA?oc=5",
+      "company": "Meta Platforms",
+      "company_en": "Meta Platforms",
+      "ticker": "META",
+      "tags": [
+        "新品发布"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-11",
+      "time": "00:00",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-030",
+      "title": "OpenAI称ChatGPT新增暴力风险对话干预机制",
+      "summary": "OpenAI表示，ChatGPT已新增针对涉及他人暴力风险对话的干预机制。在相关对话出现风险信号时，系统将采取干预措施。人工智能安全机制的完善正成为头部模型厂商的重点工作。",
+      "outlet": "The Verge",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWGdER01mUzVwMzFoOEdZRDFIZ1lWUlBsWGI5ZDl5V1pvRExmQlJrRGR5OGZRTjhiVkpiM1hGWk03MXd2aUZ6T2RjOXF4S2U2TGU3MFlBUlp4NkQ1RkluUkE2bUE3ZDItUHJYdUNVUUFKZzRYb3ZyQWxqR3pKZlkteDRndmtUMzMxdWhlempFb1REV3NHUWQ4YnlnZkI?oc=5",
+      "company": "OpenAI",
+      "company_en": "OpenAI",
+      "ticker": null,
+      "tags": [
+        "AI 模型",
+        "监管政策"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-11",
+      "time": "07:19",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-031",
+      "title": "英伟达将黄仁勋年薪降至1美元，2028年前无新股权奖励",
+      "summary": "据彭博社报道，英伟达将首席执行官黄仁勋的年薪降至1美元，且2028年前不再授予新的股权奖励。这一薪酬安排正值黄仁勋面临国会质询之际，引发市场对公司治理与高管激励的关注。",
+      "outlet": "Bloomberg",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEhfQXRuMkxFTnpsVUcwd1ZtVDBuSllLbFZKZmprY2luRm5seTZidzVUVVFCbklwNDJXbTZmZWN1cGlTamx3WTR3d0Z0ejdMYklGRGwwNDUxeXlYOUlTSDJlaVJ1SHgwajI1b2JDRmx5NFRjU3p0Mzh3S3pPcGZ3WmQ2aU9KS293em1fWVNPcFQzRi1ha3FmdG93blJSWEFhZUJXQ0oxVGk2YWtlanVz?oc=5",
+      "company": "英伟达",
+      "company_en": "NVIDIA",
+      "ticker": "NVDA",
+      "tags": [
+        "高管变动"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-11",
+      "time": "06:31",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-032",
+      "title": "黄仁勋向国会承认：婚外情与设备处理反映安全判断失误",
+      "summary": "据美国消费者新闻与商业频道报道，黄仁勋向国会情报委员会表示，其婚外情与设备处理方式反映了在安全问题上的判断失误，并承认自己曾持有安全许可。黄仁勋的国会作证持续引发关注，芯片出口管制与个人操守问题交织。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261210/p41#a261210p41",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "高管变动",
+        "突发"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-11",
+      "time": "03:15",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261211-033",
+      "title": "华尔街日报：廉价中国模型引发迁移潮，威胁OpenAI与Anthropic",
+      "summary": "据华尔街日报报道，用户正大规模转向廉价的中国人工智能模型，对OpenAI与Anthropic构成威胁。开源与低价模型的快速追赶正在改写大模型市场的竞争格局，头部厂商的定价与护城河面临考验。",
+      "outlet": "WSJ",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
+      "company": "OpenAI",
+      "company_en": "OpenAI",
+      "ticker": null,
+      "tags": [
+        "AI 模型"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-11",
+      "time": "10:00",
+      "text_en": "",
+      "title_en": ""
+    }
+  ],
+  "breaking": []
+}
