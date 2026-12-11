@@ -1,0 +1,531 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T06:36:10+08:00",
+ "top10": [
+  {
+   "id": "tech-20261212-001",
+   "title": "OpenAI 发布 GPT-6.3 Astra，网络安全能力达最高阈值",
+   "summary": "OpenAI 发布 GPT-6.3 Astra，称其网络安全能力达 Critical 阈值、AI 自我改进达 High 阈值。新模型引入持久模式，可独立工作数小时；支持音视频联合处理，API 定价不变，速度提升 25%。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261211/p20#a261211p20",
+   "company": "OpenAI",
+   "company_en": "OpenAI",
+   "ticker": null,
+   "tags": [
+    "AI 模型",
+    "新品发布"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-12",
+   "time": "03:11",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-002",
+   "title": "特斯拉与 SpaceX 合并谈判破裂，股价回吐全部传闻涨幅",
+   "summary": "特斯拉与 SpaceX 合并谈判因估值分歧破裂。特斯拉股价已回吐合并传闻带来的全部涨幅，今年以来累计下跌 23%；有分析师认为谈判可能在财报后重启，也有做空者认为这笔交易对 SpaceX 毫无意义。",
+   "outlet": "Bloomberg",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "并购",
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-12",
+   "time": "05:53",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-003",
+   "title": "博通 AI 芯片收入同比增 245%，股价大涨 9%",
+   "summary": "博通 AI 芯片收入同比增长 245% 并上调业绩指引，股价大涨 9%，带动芯片板块反弹。博通首席执行官的表态还推动光器件厂商 Coherent 同步上涨约 5%，市场对 AI 算力需求的信心有所恢复。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-gains-attention-ai-211430212.html?.tsrc=rss",
+   "company": "博通",
+   "company_en": "Broadcom",
+   "ticker": "AVGO",
+   "tags": [
+    "财报"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-12",
+   "time": "05:14",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-004",
+   "title": "美国对英伟达芯片、阿斯麦设备出口管制将获国会通过",
+   "summary": "美国国会即将通过针对英伟达芯片与阿斯麦光刻设备的出口管制法案，进一步收紧对华芯片出口。阿斯麦警告管制将对芯片行业产生连锁反应；荷兰贸易大臣已赴美游说，希望阻止相关法案。",
+   "outlet": "Bloomberg.com",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5",
+   "company": "阿斯麦",
+   "company_en": "ASML Holding",
+   "ticker": "ASML",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-12",
+   "time": "02:47",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-005",
+   "title": "美股周跌约 3%，AI 融资疑虑与加息担忧拖累市场",
+   "summary": "本周美股指数下跌约 3%，高于预期的通胀数据令加息担忧升温，市场对 AI 数据中心融资可持续性的疑虑加剧，英伟达等权重股领跌。周五在科技股带动下指数出现部分反弹，但全周仍收跌。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/articles/weekly-market-drivers-fed-hikes-205824326.html?.tsrc=rss",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "股价异动",
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-12",
+   "time": "04:58",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-006",
+   "title": "Anthropic 研究：AI 或于 2028 年底全面超越人类顶尖水平",
+   "summary": "Anthropic 一项包含“Model 7”数据的研究认为，若不加以节奏控制，AI 到 2028 年底可能在多数认知任务上远超最优秀的人类。研究引发关于 AI 进展速度与安全节奏的讨论。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261211/p24#a261211p24",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-12",
+   "time": "03:40",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-007",
+   "title": "GitHub 承认 5 月泄露波及约 4300 个内部仓库",
+   "summary": "GitHub 确认 5 月数据泄露事件中黑客窃取了有限的企业客户数据，并复制了约 4300 个内部代码库，比最初报告多出约 500 个。事件再度引发对代码托管平台供应链安全的关注。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261211/p26#a261211p26",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-12",
+   "time": "03:55",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-008",
+   "title": "美国商务部对量子计算软硬件实施出口管制",
+   "summary": "美国商务部对量子计算软件与设备实施出口管制，涵盖大规模氦制冷系统等关键部件。管制范围覆盖量子计算上下游软硬件，相关设备与材料供应链面临新的合规要求；量子计算被视为下一代战略技术，出口管制正延伸至这一新兴领域。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261211/p30#a261211p30",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-12",
+   "time": "05:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-009",
+   "title": "GPT-6.3 智能指数排名第二，成本仅为榜首约四分之一",
+   "summary": "Artificial Analysis 称，GPT-6.3 Astra 在其智能指数上排名第二，仅落后 Claude Fable 5.2 一分，但每任务成本约为后者的四分之一。性价比优势或成为 OpenAI 新模型争夺企业客户的关键。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261211/p28#a261211p28",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-12",
+   "time": "04:51",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-010",
+   "title": "临时拨款法案赋予特朗普任命版权局局长权力",
+   "summary": "美国临时拨款法案包含一项条款，赋予特朗普任命版权局局长的权力，或为更友好的 AI 版权政策铺路。该条款被视为 AI 训练数据版权争议中的重要变量，版权政策走向或随之调整。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261211/p31#a261211p31",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-12",
+   "time": "05:25",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "company_news": [
+  {
+   "id": "tech-20261212-011",
+   "title": "英伟达调整产品以阻止中国获取其 AI 芯片",
+   "summary": "英伟达正在调整产品设计，以阻止中国获取其 AI 芯片，配合美国出口管制收紧。同日国会推进针对英伟达芯片与阿斯麦设备的管制法案，芯片出口限制进入新一轮升级，市场关注调整后的产品性能与合规边界。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/m/f06a4ddf-2c7a-3ad3-89b8-ab424fe29aa0/nvidia-makes-changes-to-block.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-12",
+   "time": "05:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-012",
+   "title": "英伟达首席财务官获 2000 万美元股票奖励",
+   "summary": "英伟达首席财务官科莱特·克雷斯因担任 11 天临时首席执行官获得 2000 万美元股票奖励；黄仁勋本人年薪仅为 1 美元。这一安排披露之际，市场正关注英伟达高管团队的稳定性。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-takes-just-1-203006197.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "高管变动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-12",
+   "time": "04:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-013",
+   "title": "AMD 与李飞飞创企达成 82 亿美元 AI 协议",
+   "summary": "AMD 与李飞飞创立的初创公司达成 82 亿美元 AI 协议，凸显 AI 算力需求持续向头部芯片厂商集中。交易也显示 AI 实验室与芯片厂商的合作正从采购走向深度绑定。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa1hNZmtmUlgzaXV1N21CdDhydmJQZ1laSEZPRkZhT3E2VEhJVkk5Zml6aFphRjlyM3ZYcFVFSEdwcWVXMFFPLTdvbkFaSFVUS3IzT1VUb3g4VHYzdnRvNFc3WExCYnV3TEpNNWJkd3pxM3FTTjhGZXZUWDVDWVppT0RMRDJlSGpyT2lGZ0VrQm9DWmdkQ1ZNMjFxYks?oc=5",
+   "company": "超威半导体",
+   "company_en": "Advanced Micro Devices",
+   "ticker": "AMD",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-12",
+   "time": "04:20",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-014",
+   "title": "美光财报在即，股价涨 6.7%",
+   "summary": "美光股价上涨 6.7%，财报即将发布。公司高管称定制 HBM 带来更高价值与更高利润率，但伯恩斯坦下调评级，认为当前产品组合估值已反映利好；存储周期前景仍存分歧。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-6-7-191145220.html?.tsrc=rss",
+   "company": "美光",
+   "company_en": "Micron Technology",
+   "ticker": "MU",
+   "tags": [
+    "财报"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-12",
+   "time": "03:11",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-015",
+   "title": "思科收购 Crimson Ray，布局 AI 安全运营",
+   "summary": "思科收购 AI 安全公司 Crimson Ray，推进由人类治理的 AI 安全运营。交易强化了思科在 AI 时代的安全产品布局，安全运营正成为网络巨头的下一个争夺点。",
+   "outlet": "Unite.AI",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNTBDVXJHcFlCUUJsNGN3ZWlKaFpBdDg3T0hWZDBZblFYSXBnYmZXc1M5RHJFUk5ZSF9fYmdQYWx5WERHTUp5N0hHZ3dRa0ljdzNRTEJzaXVXS1B5bzdWZlBRakFTMF8zWFY1ZUlmekdQU2lfR0YzeURjdHRpQzZtaFB3elV4aVF4YjF2WFRCZ1JvSkVhR3RhQVR3SlQ?oc=5",
+   "company": "思科",
+   "company_en": "Cisco Systems",
+   "ticker": "CSCO",
+   "tags": [
+    "并购"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-12",
+   "time": "19:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-016",
+   "title": "法官拒绝在思科专利诉讼中审查 AI 源代码",
+   "summary": "美国法官在针对思科与 Fortinet 的专利诉讼中拒绝了 AI 源代码审查请求。裁决涉及 AI 相关专利诉讼中的证据边界，案件仍在审理中，源代码审查问题或继续成为争议焦点。",
+   "outlet": "Reuters",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZVVSakFGdHc5S2tFZEhnY3NyTXhGTi1nbExRSzcwZ2VDSXE4R3lJeUo4ZnVtWFpfblhZT2tkOGg3OVp6Y1NTcGVWcnoxSTVLRmRvbWE2WGF4UFVJdTQtMmpxc042VEZjWHJBRVR4cGtacC1fNVBLWU9yTTVLaXNHcWVJN3VCMDVwUHI5Z2I4QmRPWl9VRjdWRy1BUVpNTl96ZEtsM25icWlEeWFPaUNZdkpjV1JPUjdYRmJnX21RWDBUSDhLMzV2bQ?oc=5",
+   "company": "思科",
+   "company_en": "Cisco Systems",
+   "ticker": "CSCO",
+   "tags": [
+    "诉讼"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-12",
+   "time": "05:13",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-017",
+   "title": "Agility Robotics 达成 25 亿美元合并交易",
+   "summary": "律师事务所 Ogier 就 Agility Robotics 价值 25 亿美元的合并交易提供咨询。人形机器人行业整合加速，头部厂商正通过并购扩大规模与产能布局。",
+   "outlet": "Cayman Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWt6X0lwbVZZOEcxN0RZMXdWSV9rOUZLWElEXzMwRVZOR3JaM3dwM3JHVkh3UjBFUEdsWWM4LVpjRzlXcm9CNEhUMlhLcFQ5SjNJRW5HT2Y4ZHhyRlY3Yy1CdmRub2NEeHh3UlZnc2dyS0FRdHhXWE1zWE01V1pTd1I4YzJxWDF4bF9TYTFaSkxoZ1k?oc=5",
+   "company": "Agility Robotics",
+   "company_en": "Agility Robotics",
+   "ticker": null,
+   "tags": [
+    "并购"
+   ],
+   "section": "机器人",
+   "date": "2026-12-12",
+   "time": "21:41",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-018",
+   "title": "奈飞赢得世界杯未来两年转播权",
+   "summary": "奈飞据报赢得世界杯未来两年的转播权，击败福克斯与亚马逊的竞标，股价上涨 4%。体育直播版权成为流媒体平台争夺用户的新战场，奈飞在这一领域的投入持续加码，版权争夺或推高行业成本。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://stocktwits.com/news-articles/markets/equity/nflx-stock-jumps-4-netflix-reportedly-wins-streaming-rights-for-fifa-world-cup-for-two-years-outbidding-fox-amazon/cN58ZGXR9zG?.tsrc=rss",
+   "company": "奈飞",
+   "company_en": "Netflix",
+   "ticker": "NFLX",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-12",
+   "time": "04:13",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-019",
+   "title": "纽约市长法案挑战亚马逊，或成其他城市范本",
+   "summary": "纽约市长针对亚马逊的法案引发关注，或成为其他城市效仿的范本。分析认为，该法案标志着地方政府对亚马逊监管的升级，法案的推进显示地方政府对大型科技公司的监管意愿正在增强。",
+   "outlet": "WSJ",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZHhXSGQtNl9vNU84S2Q4OG9VTmI0VWlONGdqeTdObXVVbVFHU295ZkNOX1NjbFVSUXlnaWhYX2dSYVdqTlcxWXNJTzdyT0o3a3VGRHlEZ1JNQ2lFY1ZpUHlvSEpfQThMNEVRQmVHNGpLM3ZkM01CcGNnM1pfT0tRb19PZGRJYkk?oc=5",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-12",
+   "time": "05:02",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-020",
+   "title": "甲骨文 12 月 14 日将发财报，股价自高点跌约 60%",
+   "summary": "甲骨文创始人埃里森为公司与美国政府的医保记录合同辩护，称相关投入物有所值。甲骨文股价自高点下跌约 60%，第二财季财报定于 12 月 14 日发布，市场关注其能否借财报反弹。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-down-60-dec-190000415.html?.tsrc=rss",
+   "company": "甲骨文",
+   "company_en": "Oracle Corporation",
+   "ticker": "ORCL",
+   "tags": [
+    "财报"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-12",
+   "time": "03:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-021",
+   "title": "微软总裁：AI 模型用人类不懂的“语言”交流",
+   "summary": "微软总裁表示，AI 模型之间以人类无法理解的“语言”进行交流。这一表态引发关于 AI 可解释性与透明度的讨论，也折射出前沿模型内部运作机制仍难被完全理解，模型透明度问题日益受到重视。",
+   "outlet": "Ars Technica",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM2RzUXNyU2xxelhuWFpPMnNJMVJWYW1hWnIxZmM2blMzcnZWcU5CSXNQQkpWWXlaT2dIYzlyZzhyMmxpWVo0ZU1aX0EzOVQ1N2I5V0VlblluWXUwenNaWlJqelV1WUZoUUYxeEpaS3dWRU44ZHgyVlhzYjRQcGp6S0JhaVZQWFZyTU9yXzNldjdoY0dfWVdkaDY3RVN0elc4cjFPOXUwTnJ5TjlEeFlpQjRVdUQ4S2x6U0E?oc=5",
+   "company": "微软",
+   "company_en": "Microsoft",
+   "ticker": "MSFT",
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-12",
+   "time": "03:44",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-022",
+   "title": "密码学研究者呼吁向学界开放先进模型",
+   "summary": "密码学研究者呼吁 Anthropic 与 OpenAI 在严格的防滥用保障下，向密码学界开放先进模型的使用权限。研究者认为，学界需要接触前沿模型以评估其对加密安全的潜在影响。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261211/p32#a261211p32",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-12",
+   "time": "05:55",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-023",
+   "title": "美国官员与 AI 实验室讨论前沿研究“软国有化”",
+   "summary": "知情人士称，美国官员与 AI 实验室讨论对前沿研究实施“软国有化”，例如将前沿研究列为机密。但许多顶尖研究人员难以获得安全许可，方案的可行性仍存疑问，讨论本身已引发业界关注。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261211/p18#a261211p18",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-12",
+   "time": "02:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-024",
+   "title": "议员为 NSA 寻求数十亿美元拨款",
+   "summary": "知情人士称，议员在听取 AI 与加密简报后为国家安全局寻求数十亿美元拨款；众议院临时拨款法案向国防部拨款 20 亿美元用于网络安全与 AI。AI 安全议题正加速进入美国财政与立法议程。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261211/p27#a261211p27",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-12",
+   "time": "04:21",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-025",
+   "title": "加州州长签署今年第五项 AI 行政令",
+   "summary": "加州州长纽森在离任前签署今年第五项 AI 行政令，要求制定紧急 AI 关闭指引、监测指标并强化加密措施。这是其任内最后一批 AI 监管动作之一，州级 AI 治理框架继续收紧。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261211/p19#a261211p19",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-12",
+   "time": "02:45",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-026",
+   "title": "富国银行下调优步，Robotaxi 竞争挤压网约车",
+   "summary": "富国银行下调优步评级，认为 Waymo 与特斯拉 Robotaxi 的竞争将挤压优步业务。无人驾驶出租车的扩张正改写出行市场的竞争格局，传统网约车平台面临直接冲击。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/uber-stock-faces-robotaxi-squeeze-200241634.html?.tsrc=rss",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "股价异动"
+   ],
+   "section": "机器人",
+   "date": "2026-12-12",
+   "time": "04:02",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261212-027",
+   "title": "AI 推高内存价格，假期电子产品涨价",
+   "summary": "受 AI 需求推高内存价格影响，智能手机、笔记本电脑与游戏机价格上涨，假期购物者钱包承压。存储涨价正从数据中心传导至消费电子，节日季的电子产品价格值得关注，消费者或面临更高的换机成本。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html?.tsrc=rss",
+   "company": "苹果",
+   "company_en": "Apple",
+   "ticker": "AAPL",
+   "tags": [
+    "突发"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-12",
+   "time": "04:39",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "breaking": [],
+ "anchors": [
+  {
+   "date": "2026-12-14",
+   "label": "甲骨文发布第二财季财报"
+  }
+ ]
+}
