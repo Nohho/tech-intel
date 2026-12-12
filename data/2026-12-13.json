@@ -1,0 +1,591 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T06:35:00+08:00",
+  "top10": [
+    {
+      "id": "tech-20261213-001",
+      "title": "Anthropic 将加入纳斯达克 100 指数，CoreWeave 被剔除",
+      "summary": "Anthropic 将加入纳斯达克 100 指数，CoreWeave 则被移出该指数。指数成分调整通常会影响跟踪资金的配置方向，也反映市场对头部 AI 公司权重变化的重新定价，后续关注调整生效前后的资金流向。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/m/7207d154-0ddf-3959-baa3-05c9b36198dc/anthropic-is-joining-the.html?.tsrc=rss",
+      "company": "Anthropic",
+      "company_en": "Anthropic",
+      "ticker": null,
+      "tags": [
+        "股价异动"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-13",
+      "time": "00:18",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-002",
+      "title": "得州电网：429 个数据中心并网项目中 286 个尚无客户",
+      "summary": "得州电网运营商称，429 个申请并网的数据中心项目中，有 286 个至今尚无客户；运营商正推迟 18 个项目，涉及需求合计 11 吉瓦。数据中心用电申请与真实需求之间的落差，成为 AI 基础设施扩张的新变量。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261212/p10#a261212p10",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "监管政策"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-13",
+      "time": "15:50",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-003",
+      "title": "Character.AI 被指收集 1.9 亿用户数据，过半或未满 18 岁",
+      "summary": "据破产法院任命的隐私监督方披露，Character.AI 自 2021 年以来收集了 1.9 亿用户的数据，其中超过 1 亿人可能未满 18 岁。未成年用户数据与 AI 陪伴产品的隐私合规，再度成为监管与诉讼关注的焦点。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261212/p17#a261212p17",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "诉讼",
+        "监管政策"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-13",
+      "time": "03:00",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-004",
+      "title": "MATCH 法案纳入国防法案，外国政府担忧美国管辖过度扩张",
+      "summary": "MATCH 法案被纳入美国国防法案，引发外国政府对美国管辖范围过度扩张的担忧。该法案与芯片及半导体设备出口管制相关，英伟达、阿斯麦等厂商的海外业务与供应链安排可能受其后续执行影响。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/markets/article/match-acts-inclusion-in-defense-bill-disquiets-foreign-governments-worried-about-us-oversteps-200543729.html?.tsrc=rss",
+      "company": "英伟达",
+      "company_en": "NVIDIA",
+      "ticker": "NVDA",
+      "tags": [
+        "监管政策"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-13",
+      "time": "04:05",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-005",
+      "title": "消息称谷歌暂停与 Mercor 的合作",
+      "summary": "消息人士称，谷歌已暂停与 Mercor 的合作，谷歌是 Mercor 最大的客户之一；另一名消息人士表示，这一决定与 Mercor 的中国业务无关。AI 数据服务商与大客户之间的合作稳定性，受到市场进一步关注。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261212/p5#a261212p5",
+      "company": "Alphabet",
+      "company_en": "Alphabet",
+      "ticker": "GOOGL",
+      "tags": [
+        "战略合作",
+        "突发"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-13",
+      "time": "14:40",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-006",
+      "title": "海思全球智能手机芯片份额同比翻倍至 6%",
+      "summary": "Counterpoint 数据显示，华为海思第三季度全球智能手机芯片组份额同比翻倍至 6%，主要由麒麟 9050 Pro 驱动的 Mate 90 等旗舰机型带动。份额回升显示其高端芯片出货正在恢复。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261212/p6#a261212p6",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "新品发布"
+      ],
+      "section": "芯片半导体",
+      "date": "2026-12-13",
+      "time": "14:50",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-007",
+      "title": "AI 债务融资热潮降温，加息背景下信贷风险担忧升温",
+      "summary": "在美联储加息背景下，AI 热潮带来的债务融资盛宴正在干涸，市场对信贷泡沫破裂及风险蔓延的担忧升温。数据中心与算力扩张的融资成本和可持续性，成为权重科技股估值的新考验。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-boom-debt-bonanza-drying-164900853.html?.tsrc=rss",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "融资",
+        "股价异动"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-13",
+      "time": "00:49",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-008",
+      "title": "博通首席执行官：2028 年仅按 60% 的 AI 数据中心投运做规划",
+      "summary": "博通首席执行官陈福阳表示，公司仅按 2028 年 60% 的 AI 数据中心能够投运来做规划，AI 需求或迎来一次“理发式”下修。这一表态为此前火热的算力资本开支预期降温，市场关注订单能见度变化。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-hock-tan-only-193006065.html?.tsrc=rss",
+      "company": "博通",
+      "company_en": "Broadcom",
+      "ticker": "AVGO",
+      "tags": [
+        "财报"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-13",
+      "time": "03:30",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-009",
+      "title": "支付处理商遭入侵，多家航司客户数据受影响",
+      "summary": "维珍航空、瑞安航空与 Jet2 表示，支付处理商 Apexx 遭入侵后，其客户数据受到影响；瑞安航空称约 50 万名客户的资料被窃取。第三方支付环节再次成为航空业数据安全的薄弱点。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261212/p14#a261212p14",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "突发"
+      ],
+      "section": "网络安全",
+      "date": "2026-12-13",
+      "time": "23:45",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-010",
+      "title": "脑机接口初创 Kaon 融资 2.65 亿美元",
+      "summary": "脑图谱初创公司 Kaon 完成 2.65 亿美元融资，由 Andreessen Horowitz 与 UC Investments 领投。Kaon 旨在开发能够解码人类大脑活动的 AI 模型，脑机接口与神经科学方向的资本热度持续升温。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261212/p12#a261212p12",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "融资",
+        "AI 模型"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-13",
+      "time": "22:55",
+      "text_en": "",
+      "title_en": ""
+    }
+  ],
+  "company_news": [
+    {
+      "id": "tech-20261213-011",
+      "title": "Zeta Global 以 5.25 亿美元完成收购 Tealium",
+      "summary": "Zeta Global 以 5.25 亿美元完成对企业客户数据平台 Tealium 的收购，另有约 2 亿美元与 Tealium 在 2027 至 2029 年的财务表现挂钩。客户数据平台整合成为营销软件厂商补强数据能力的重要路径。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261212/p9#a261212p9",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "并购"
+      ],
+      "section": "软件云AI",
+      "date": "2026-12-13",
+      "time": "15:40",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-012",
+      "title": "台湾批准高通约 7800 万美元收购 Ganzin Technology",
+      "summary": "台湾批准高通以约 7800 万美元收购位于新北的 Ganzin Technology，该公司开发用于可穿戴设备的眼动追踪模块与软件。收购有助于高通补强可穿戴与扩展现实设备的人机交互能力。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261212/p7#a261212p7",
+      "company": "高通",
+      "company_en": "Qualcomm",
+      "ticker": "QCOM",
+      "tags": [
+        "并购",
+        "监管政策"
+      ],
+      "section": "芯片半导体",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-013",
+      "title": "分析师此前给 SpaceX 与特斯拉合并概率 80% 至 90%",
+      "summary": "分析师 Dan Ives 此前曾将 SpaceX 与特斯拉合并的概率定在 80% 至 90%，最新分析讨论其预测为何仍可能成真。合并谈判破裂后，特斯拉股价与估值逻辑仍受这一传闻的后续演变牵动。",
+      "outlet": "Nasdaq",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSzZLY2oxNW5QbU9jaEh0Tm1QM2x4UHpCTElxMExkTUZQeWo2VjRHZTBvY01YdXozZzFMbm9iZ3pvSk15VHBYYTY3ZE5fOG40cmRRejVsYml1clZFVGQxSndwOTRSRFVWVWNpcTdoTUkwNWtab3VmODR1QkRETERFVUhvREh2b0ZhYjdhbUhpU3BzenV6d0FUR1BTbmZRM3c4bllDRW5fWDRyQW02NmtMZGdtbVl4ekVndDZvWg?oc=5",
+      "company": "特斯拉",
+      "company_en": "Tesla",
+      "ticker": "TSLA",
+      "tags": [
+        "并购",
+        "股价异动"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-13",
+      "time": "04:20",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-014",
+      "title": "老年陪伴机器人市场预计 2034 年增至 167 亿美元",
+      "summary": "老年陪伴机器人市场预计到 2034 年规模扩大至原来的三倍、达到 167 亿美元，Groove X 的 Lovot、夏普的 Poketomo 等产品是较受欢迎的卖家。老龄化需求正推动陪伴型机器人从小众走向规模化。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261212/p18#a261212p18",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "新品发布"
+      ],
+      "section": "机器人",
+      "date": "2026-12-13",
+      "time": "04:26",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-015",
+      "title": "生物医药物流 AI 智能体 Zoomlogi 完成两轮融资",
+      "summary": "开发用于管理生物医药物流的 AI 智能体的 Zoomlogi，完成 2300 万美元 A 轮与 500 万美元种子轮融资，分别由 Flare Capital Partners 与 General Catalyst 领投。垂直行业智能体继续获资本青睐。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261212/p16#a261212p16",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "融资",
+        "AI 模型"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-13",
+      "time": "01:56",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-016",
+      "title": "美国农民寻求 AI 与机器人出路，仅 14% 已在工作中使用 AI",
+      "summary": "一些美国农民将 AI 工具与机器人视为摆脱债务危机的出路；农业软件公司 Bushel 称，目前仅 14% 的农民在工作中使用 AI。农业场景的 AI 渗透率仍低，落地空间与成本门槛并存。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261212/p15#a261212p15",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "AI 模型"
+      ],
+      "section": "机器人",
+      "date": "2026-12-13",
+      "time": "01:05",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-017",
+      "title": "英国原子能管理局遭网络事件，称已得到控制",
+      "summary": "英国原子能管理局表示，其在周三遭到一次网络事件，目前已得到控制，运营场所“保持安全可靠”。关键基础设施的网络安全事件再度引发对能源与科研机构防护能力、以及第三方系统暴露面的关注。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261212/p13#a261212p13",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "突发"
+      ],
+      "section": "网络安全",
+      "date": "2026-12-13",
+      "time": "23:10",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-018",
+      "title": "Anthropic 首席科学家谈生物医学研究重点",
+      "summary": "Anthropic 首席科学家 Jared Kaplan 在访谈中谈及公司对生物医学研究的关注，以及如何选择要攻克的科学问题。头部 AI 实验室正把模型能力更多投向生命科学等高价值科研场景。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261212/p11#a261212p11",
+      "company": "Anthropic",
+      "company_en": "Anthropic",
+      "ticker": null,
+      "tags": [
+        "AI 模型"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-13",
+      "time": "20:50",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-019",
+      "title": "消息称 Chainalysis 以约 1 亿美元股票收购 Gen Labs",
+      "summary": "Chainalysis 收购了以色列的 Gen Labs，该公司由 a16z 支持、专注于 AI 智能体支付的区块链基础设施；消息人士称交易对价约为 1 亿美元股票。AI 智能体支付成为加密基础设施的新竞争点。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261212/p8#a261212p8",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "并购"
+      ],
+      "section": "软件云AI",
+      "date": "2026-12-13",
+      "time": "15:15",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-020",
+      "title": "Meta 在欧盟数据纠纷中败诉，法院确认欧盟监管权力",
+      "summary": "Meta 在与欧盟的数据纠纷中败诉，法院确认了欧盟的监管权力。这一裁决强化了欧盟对大型科技平台数据处理行为的执法依据，Meta 后续的合规安排与业务调整受到市场关注。",
+      "outlet": "Reuters",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXc5OFV5THlKSnU4N1hoSGlOSDc2d0xKWmdKLXBKRmVLaE1CdjZKdURkOXhWM1RGRUduT2dDazBSWjBLSFR1X2ZraEpyY01tLTU5Z3BHRDZUVmhjQklEcWVOZXZhSHlUNzZ0X3Y0SFhRNThXbS12X3UtTC0tc3RBaHZlZ0lpTFFMSXYzTGhrWFJCaEdMbVlYZ1RiWDRzVVJoekROOVZB?oc=5",
+      "company": "Meta Platforms",
+      "company_en": "Meta Platforms",
+      "ticker": "META",
+      "tags": [
+        "诉讼",
+        "监管政策"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-13",
+      "time": "18:43",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-021",
+      "title": "Meta 监督委员会介入智能眼镜隐私争议",
+      "summary": "Meta 监督委员会介入智能眼镜隐私争议，此前一名创作者用智能眼镜拍摄自己骚扰他人的过程。可穿戴拍摄设备的隐私边界、被拍摄者权益与平台治理责任，再次成为讨论焦点。",
+      "outlet": "Engadget",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTEg0RWVwdms4NXZmVTcwLTZmU2RRTXVGOExKN2dwRFB1bXVPTkJIbE4xZjlLZEVFaG41ckc0NDA2NVFwdkFDcUtnTUc1QUdSUFQ3OVEtNmFUM09YR3JpdXcwekhCV3ZrYkJVcENuQXRacTJvVWlCOFNrbkhtcThBNC1mTXR3c1FsdUFLVzdmbHIxemJyTkRRcERQbjlSSUplVnBtNDR3MFQzLUJmS3JET3VfakVxSVhPQndoOTVlVGs2d0h1dTEwSWN5VQ?oc=5",
+      "company": "Meta Platforms",
+      "company_en": "Meta Platforms",
+      "ticker": "META",
+      "tags": [
+        "监管政策"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-13",
+      "time": "05:50",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-022",
+      "title": "消息称 Meta 在多国 WhatsApp 上封禁一款 Muse 竞品",
+      "summary": "一款 Muse 竞品的创始人表示，Meta 正在美国及大多数其他国家的 WhatsApp 上封禁其产品。AI 助手进入即时通讯渠道的竞争加剧，平台规则成为第三方产品存续的关键变量。",
+      "outlet": "Engadget",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcU5ibEx2OENGdEQ5QVdkQWVDZE1kUmhHaFBrZlViSlhhVWI1c01VVEE0b1BVN1UwX2RES0tCNGhGUlYwMm45cC1sVTA1RFRUeDdkY05OUUhVc05GYWtJc0FmbjUwalQwTXAxSW5LTktwaHVxQ0VFZ3R3Zy1Sazk0RlJvRXRZckhOdzNhNlFNZEhRNDIxMl9nNHF4UnhzOWFxa1pQUDF3MFV1YUEtckdGSFotN1RfZGpVSDdpdg?oc=5",
+      "company": "Meta Platforms",
+      "company_en": "Meta Platforms",
+      "ticker": "META",
+      "tags": [
+        "突发",
+        "AI 模型"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-13",
+      "time": "06:50",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-023",
+      "title": "谷歌推出 AI 智能体 minis，Meta 的 Muse 登陆 Messenger",
+      "summary": "谷歌推出 AI 智能体“minis”的同时，Meta 的 Muse 也登陆 Messenger。两家公司把 AI 助手嵌入既有社交与通讯入口，争夺用户日常交互的默认位置。",
+      "outlet": "TechCrunch",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOS1BQ0pBbFFJb04zckdMMk9TeWxjbkJpUUhGbkFCQlhsYUFUVUk1R3hLY2gySGhJSkdKR2FiczRTQjBnTE0xaFM2NUlkSDNMQ3NOZWNVWkdXVGtZY0wzWHBPNXEtTnVnM2ljam9YYWtYYnBUNTJ2Z0pTaURoRWcyd0NtbGtiMkdQaGpObWhnYkhXUVExN3RZd3NuLThNam9OcGkwdw?oc=5",
+      "company": "Meta Platforms",
+      "company_en": "Meta Platforms",
+      "ticker": "META",
+      "tags": [
+        "AI 模型",
+        "新品发布"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-13",
+      "time": "01:50",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-024",
+      "title": "奥多比与两家 AI 软件厂商被指推动生产率增长",
+      "summary": "奥多比与另外两家 AI 软件厂商被视为推动生产率增长的代表，AI 功能在创意与企业软件中的渗透继续加深。软件厂商能否把 AI 能力转化为收入增长，仍是市场检验的重点。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/technology/ai/articles/adobe-stock-2-ai-software-211344973.html?.tsrc=rss",
+      "company": "奥多比",
+      "company_en": "Adobe",
+      "ticker": "ADBE",
+      "tags": [
+        "AI 模型"
+      ],
+      "section": "软件云AI",
+      "date": "2026-12-13",
+      "time": "05:13",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-025",
+      "title": "道指期货承压，甲骨文与美光财报在即",
+      "summary": "道琼斯指数期货显示市场承压，甲骨文与美光财报发布在即，Anthropic 与 Meta 被列入 7 只强势股。财报季临近之际，AI 与存储链业绩成为决定板块方向的关键变量。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
+      "company": "美光",
+      "company_en": "Micron Technology",
+      "ticker": "MU",
+      "tags": [
+        "财报",
+        "股价异动"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-13",
+      "time": "02:34",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-026",
+      "title": "苹果深化在爱尔兰的业务布局",
+      "summary": "苹果正在深化其在爱尔兰的业务布局。欧洲运营据点的扩张关系到苹果的供应链、税务与区域业务安排，市场关注其后续投资规模、人员配置、业务分工与时间表的进一步披露。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/technology/articles/apple-aapl-deepens-ireland-footprint-171702889.html?.tsrc=rss",
+      "company": "苹果",
+      "company_en": "Apple",
+      "ticker": "AAPL",
+      "tags": [
+        "战略合作"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-13",
+      "time": "01:17",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-027",
+      "title": "特斯拉是否在得州建 100 亿美元太阳能与 AI 中枢引关注",
+      "summary": "市场关注特斯拉是否正在得州建设一个 100 亿美元规模的太阳能与 AI 中枢。能源与算力基础设施的结合，被视为特斯拉业务版图扩张的又一观察点，具体计划仍待公司确认。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/energy/articles/tesla-tsla-building-10-billion-171702154.html?.tsrc=rss",
+      "company": "特斯拉",
+      "company_en": "Tesla",
+      "ticker": "TSLA",
+      "tags": [
+        "战略合作"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-13",
+      "time": "01:17",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-028",
+      "title": "奥多比收入创新高，但 2027 年 AI 逆风或压平云业务增长",
+      "summary": "奥多比收入创下纪录，但 2027 年的“AI 逆风”可能使 Creative Cloud 增长趋平。生成式 AI 对创意软件定价与用户增长的双重影响，成为其估值讨论的核心。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUUlKSUQ1djNaVzluMTVxS0lQOGNTLTFoR09JVEV5enU4VWFJbER4clZOU2tGVXJZdTZNZ2JSRzg0Q1FMVjl1VzY2R25sOWRxc29Tck1qbE9XUUFtODI0dWJOM2xGT0IzaTNmXzF0dWVYYV82X0EySjVjZi1XTjZpOHpjZjl1OHR1b05GeTVrdHBORTJLaTdrcEFGbEQ?oc=5",
+      "company": "奥多比",
+      "company_en": "Adobe",
+      "ticker": "ADBE",
+      "tags": [
+        "财报"
+      ],
+      "section": "软件云AI",
+      "date": "2026-12-13",
+      "time": "00:20",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-029",
+      "title": "奈飞拿下 35 亿美元美国世界杯转播权",
+      "summary": "奈飞拿下价值 35 亿美元的美国世界杯转播权交易。体育直播版权继续向流媒体平台集中，奈飞以重金补强其现场内容版图，后续用户增长、留存与广告变现成为主要看点。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdVREYUEyRmNjUlFlX09hcWdLdU1BekVGRGhFVDR2MHlCUVIwb0RxMF8xcXQwMVRKeUFRSGhqcmpjNUZvWmZmT29vTmlCVHN3dVZoUTZfeUZ1MFBRX1hfNk04NTVGdmNCYWlvV0I5TTBITlF4ZVN1MjNfR0ZMWl9TZWQ2Y3dvMUhqZFFaalFRMnRGMGdG?oc=5",
+      "company": "奈飞",
+      "company_en": "Netflix",
+      "ticker": "NFLX",
+      "tags": [
+        "战略合作"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-13",
+      "time": "00:07",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261213-030",
+      "title": "假日销售激增或改变 Shopify 股票的投资逻辑",
+      "summary": "假日销售激增可能改变市场对 Shopify 股票的看法。电商旺季表现是检验其商户增长、支付业务韧性与商家生态健康度的窗口，投资者关注旺季数据对全年业绩指引的影响。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-surge-could-change-151050345.html?.tsrc=rss",
+      "company": "Shopify",
+      "company_en": "Shopify",
+      "ticker": "SHOP",
+      "tags": [
+        "财报",
+        "股价异动"
+      ],
+      "section": "软件云AI",
+      "date": "2026-12-13",
+      "time": "23:10",
+      "text_en": "",
+      "title_en": ""
+    }
+  ],
+  "breaking": []
+}
