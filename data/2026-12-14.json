@@ -1,0 +1,672 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T06:31:38+08:00",
+  "top10": [
+    {
+      "id": "tech-20261214-001",
+      "title": "消息称三星拟向韩国 AI 芯片初创 Rebellions 投资约 2.26 亿美元",
+      "summary": "据报道，三星正考虑通过其美国子公司向韩国 AI 芯片初创公司 Rebellions 投资约 2.26 亿美元，预计将其估值推升至约 38 亿美元。传统存储与芯片巨头加码本土 AI 芯片初创，显示 AI 加速器赛道的资本竞争仍在升温。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261213/p19#a261213p19",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "融资",
+        "战略合作"
+      ],
+      "section": "芯片半导体",
+      "date": "2026-12-14",
+      "time": "05:50",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-002",
+      "title": "低价中国模型大规模转移，OpenAI 与 Anthropic 面临压力",
+      "summary": "《华尔街日报》报道称，用户向低价中国模型的大规模转移，正对 OpenAI 与 Anthropic 构成威胁。价格竞争正在重塑大模型市场格局，头部厂商的定价能力与收入增长预期成为市场重新评估的焦点。",
+      "outlet": "WSJ",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
+      "company": "OpenAI",
+      "company_en": "OpenAI",
+      "ticker": null,
+      "tags": [
+        "AI 模型",
+        "股价异动"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-14",
+      "time": "02:24",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-003",
+      "title": "中国领导层警告 AI 泡沫风险，闲置数据中心引关注",
+      "summary": "据报道，包括习近平在内的中国领导人警告 AI 泡沫风险，担忧包括美国泡沫破裂冲击中国出口，以及地方政府支持的数据中心闲置。AI 基础设施投入与真实需求之间的匹配度，成为中美两地共同的政策议题。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261213/p17#a261213p17",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "监管政策"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-14",
+      "time": "02:56",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-004",
+      "title": "消息称中美 AI 对话计划停滞，北京质疑其价值",
+      "summary": "据报道，原计划在迈阿密 G20 期间举行的中美 AI 对话陷入停滞，北京质疑其价值，原因是美国出台新的远程芯片访问规则前未向中方通报。芯片出口管制与 AI 治理对话之间的联动，再次成为双边关系变量。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261213/p16#a261213p16",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "监管政策"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-14",
+      "time": "01:30",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-005",
+      "title": "苹果 2027 年产品路线图曝光：新品数量创新高，Siri AI 扩张",
+      "summary": "报道梳理了苹果 2027 年路线图，称其新品数量将创纪录，Siri AI 功能将扩张，Watch 与 watchOS 将迎来重大重新设计，iOS 28 也将重新思考多任务处理。硬件节奏与 AI 功能的结合成为观察苹果下一阶段的关键。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261213/p15#a261213p15",
+      "company": "苹果",
+      "company_en": "Apple",
+      "ticker": "AAPL",
+      "tags": [
+        "新品发布",
+        "AI 模型"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-14",
+      "time": "00:20",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-006",
+      "title": "网络安全股指数年内涨 50%，三家公司股价均涨逾一倍",
+      "summary": "据报道，一只纳斯达克网络安全股票指数年内已上涨 50%，AI 威胁担忧升温是重要背景；Palo Alto Networks、CrowdStrike 与 Fortinet 位列标普 500 涨幅前十，各自涨幅均超过 100%。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261213/p11#a261213p11",
+      "company": "CrowdStrike",
+      "company_en": "CrowdStrike",
+      "ticker": "CRWD",
+      "tags": [
+        "股价异动"
+      ],
+      "section": "网络安全",
+      "date": "2026-12-14",
+      "time": "17:35",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-007",
+      "title": "C4ADS 称芯片转运报道只是冰山一角，点名富士康关联中介",
+      "summary": "曾协助《纽约时报》Megaspeed 报道的华盛顿非营利组织 C4ADS 称，该报道只是冰山一角，并点名与富士康关联的芯片转运中介。AI 芯片跨境流向的合规审查，正在从个案报道走向系统性追踪。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261213/p18#a261213p18",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "监管政策"
+      ],
+      "section": "芯片半导体",
+      "date": "2026-12-14",
+      "time": "04:26",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-008",
+      "title": "Claude 用户最大诉求是 AI 安全",
+      "summary": "TechCrunch 报道称，Claude 用户提出的最大请求是 AI 安全。在模型能力快速迭代的背景下，用户对安全性、可控性与透明度的诉求，正在成为 AI 产品竞争中与性能并列的维度。",
+      "outlet": "TechCrunch",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5",
+      "company": "Anthropic",
+      "company_en": "Anthropic",
+      "ticker": null,
+      "tags": [
+        "AI 模型"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-14",
+      "time": "03:33",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-009",
+      "title": "黄仁勋正把英伟达变成全球 AI 计算的守门人",
+      "summary": "彭博社以专题形式关注黄仁勋如何把英伟达塑造成全球 AI 计算的守门人。英伟达在加速计算供应链中的枢纽位置，使其产品节奏、客户分配与政策关系都成为整个 AI 产业的风向标。",
+      "outlet": "Bloomberg",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUVfS2p5a2gxS3BfNjFlUFlNVVY0RUdfVEZqR1dFT1lSWS1YNDdPMXNNazJ6MkpHeHdwd0VLYlV1T2NVQzluLTRWUlQzdGQtcGl2OWJuQzlsMU5pLU1SWV9UOHh5WlFFdDg3XzlGNGlCek5zM3JjYnVQVGoybFhWVGRWTXIxcVJjQnVrUDdpMU5pbmJIaHhGbmJ3RDM5dEN2a3dWYmRjVXlFRUR1R2lYQ1NNa00?oc=5",
+      "company": "英伟达",
+      "company_en": "NVIDIA",
+      "ticker": "NVDA",
+      "tags": [
+        "战略合作"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-14",
+      "time": "12:55",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-010",
+      "title": "美国个人电脑价格同比涨 10.5%，涨幅逾通胀两倍",
+      "summary": "分析显示，美国个人电脑价格在截至 11 月的一年里上涨 10.5%，欧元区价格在截至 10 月的一年里上涨超过 13%，涨幅均超过整体通胀率的两倍。内存等零部件涨价向终端消费电子的传导正在显现。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261213/p13#a261213p13",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "股价异动"
+      ],
+      "section": "硬件存储",
+      "date": "2026-12-14",
+      "time": "21:35",
+      "text_en": "",
+      "title_en": ""
+    }
+  ],
+  "company_news": [
+    {
+      "id": "tech-20261214-011",
+      "title": "研究：在 AWS 环境植入游戏诱饵可拖慢恶意 AI 智能体",
+      "summary": "研究人员发现，在 AWS 环境中植入俄罗斯方块等游戏诱饵，可拖慢恶意 AI 智能体，在七个模型上使其达成的攻击目标减少 21%。以诱饵消耗智能体资源的防御思路，为 AI 安全攻防提供了新的实验样本。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261213/p14#a261213p14",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "AI 模型"
+      ],
+      "section": "网络安全",
+      "date": "2026-12-14",
+      "time": "23:35",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-012",
+      "title": "机器人与 AI 结合的自动化实验室正在增多",
+      "summary": "报道关注一类日益普遍的公司与学术设施，它们将机器人与 AI 结合，让实验循环持续运转。自动化实验平台把机器人执行、数据采集与模型迭代连成闭环，正在改变科研与材料发现的工作方式。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261213/p10#a261213p10",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "AI 模型"
+      ],
+      "section": "机器人",
+      "date": "2026-12-14",
+      "time": "15:00",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-013",
+      "title": "中国 Kairos Materials 完成约 1 亿美元 Pre-A 轮融资",
+      "summary": "总部位于中国的 Kairos Materials 完成了约 1 亿美元 Pre-A 轮融资，该公司开发将 AI 工具与实验室实验及工程相结合的材料发现技术。AI for Science 方向的融资热度，正在从药物延伸到新材料领域。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261213/p9#a261213p9",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "融资"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-14",
+      "time": "14:55",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-014",
+      "title": "Setpoint 获 Hg 约 3.3 亿美元投资，推进欧洲扩张",
+      "summary": "Setpoint 的 AI 工具帮助贷款机构与借款人处理资产支持融资交易，该公司已从 Hg 获得约 3.3 亿美元投资，用于推动欧洲业务扩张。金融流程自动化成为 AI 应用落地与资本加注的热门方向。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261213/p8#a261213p8",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "融资"
+      ],
+      "section": "软件云AI",
+      "date": "2026-12-14",
+      "time": "14:50",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-015",
+      "title": "Rematiq 完成 2300 万美元 A 轮融资，做医疗监管自动化",
+      "summary": "总部位于柏林与纽约的 Rematiq 为医疗器械与生命科学公司提供 AI 驱动的监管自动化软件，已完成 2300 万美元 A 轮融资。垂直行业的合规流程，正成为 AI 软件初创切入企业市场的入口。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261213/p7#a261213p7",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "融资"
+      ],
+      "section": "软件云AI",
+      "date": "2026-12-14",
+      "time": "14:40",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-016",
+      "title": "Sonera 获 Silversmith 1.26 亿美元投资",
+      "summary": "Sonera 开发合规技术，帮助企业管理对外客户沟通，该公司已从 Silversmith 获得 1.26 亿美元投资。企业沟通合规在 AI 生成内容普及后需求上升，相关工具厂商成为私募资本关注对象。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261213/p6#a261213p6",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "融资"
+      ],
+      "section": "软件云AI",
+      "date": "2026-12-14",
+      "time": "14:35",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-017",
+      "title": "贝莱德、富达等大基金加入比特币安全努力，或与硬核派冲突",
+      "summary": "报道称，贝莱德、富达等大基金加入加强比特币安全的努力，背景是对 AI 加密威胁的担忧；这一动向可能与坚持意识形态立场的比特币硬核派发生冲突。量子与 AI 对加密体系的长期影响再度被摆上台面。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261213/p5#a261213p5",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "战略合作"
+      ],
+      "section": "软件云AI",
+      "date": "2026-12-14",
+      "time": "14:30",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-018",
+      "title": "科学家批评 Anthropic 与 OpenAI：阻止 AI 破解代码长期更危险",
+      "summary": "《科学美国人》报道称，科学家批评 Anthropic 与 OpenAI，认为阻止 AI 破解代码从长期看风险更高。模型能力开放与安全限制之间的边界之争，正在从实验室内部扩展到科学界公开讨论。",
+      "outlet": "Scientific American",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaUxhZmR3bzZXa0F3MXlOZUFVekdxbUZNa1BpdUlyUG1mS24tUm5BeFRKejJ5WHBrU2ZMYXdhSC04S0RBcHVjVFpJMWZlVVdsSGN6ek9yZ19rYmZTbWJLcm91cU5QR1MtYUoyeVRkTFp1bVFCLXpubmNTYm1EZGhoT2x0dFJtMHFPdER1U3hSbkFLMTZvWExzRGo3U3oxT2JDRTQ2anpyb29zSkNZZ09MMGYtTzNrTjJSYktVSnQtZ0pzRjk2cnMxVkZRcG5RVUpOSEVfSDRDRFJDbFMyWGxuZw?oc=5",
+      "company": "Anthropic",
+      "company_en": "Anthropic",
+      "ticker": null,
+      "tags": [
+        "AI 模型",
+        "监管政策"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-14",
+      "time": "01:30",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-019",
+      "title": "前 OpenAI 与 Anthropic 安全人士转向立法者，要求约束前雇主",
+      "summary": "TechCrunch 报道称，曾在 OpenAI 与 Anthropic 从事安全工作的内部人士，如今转向立法者，要求对他们 前雇主加以约束。AI 安全从业者与头部实验室之间的分歧，正在转化为具体的政策游说行动。",
+      "outlet": "TechCrunch",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5",
+      "company": "OpenAI",
+      "company_en": "OpenAI",
+      "ticker": null,
+      "tags": [
+        "监管政策"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-14",
+      "time": "02:00",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-020",
+      "title": "消息称 OpenAI 收入增长明显放缓",
+      "summary": "TechCrunch 报道称，OpenAI 据报出现重大收入增长放缓。在低价模型竞争加剧、算力成本高企的背景下，头部 AI 公司的收入增速成为市场判断 AI 泡沫风险的核心指标之一。",
+      "outlet": "TechCrunch",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5",
+      "company": "OpenAI",
+      "company_en": "OpenAI",
+      "ticker": null,
+      "tags": [
+        "财报",
+        "AI 模型"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-14",
+      "time": "01:27",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-021",
+      "title": "Anthropic 内部强大模型 Model 7 已知信息汇总",
+      "summary": "VentureBeat 汇总了目前所知关于 Anthropic 强大内部模型 Model 7 的信息。尚未公开发布的内部模型动向，往往预示下一代产品的能力方向，也牵动着与 OpenAI 等对手的竞争节奏。",
+      "outlet": "VentureBeat",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2p6dklaT2ZvdHlSN2R6cldSc3RYZ3lOZmJWanBmY0pqVnN2UTVVT2p5N1Zoc2JiaVR3eVVMYmpRNzZZOUNyLUZnUl9TTV9wRV9sbmtSdy1tZ185d0pKaFd0bk83NVkwbEhKb195VVhjVnJxWnZyYS1iT1dGMG4tNzdpQ3pJMXlKSVVKS0JPMVpqUkhpbG5oNHJKMFI5SVdVVm0w?oc=5",
+      "company": "Anthropic",
+      "company_en": "Anthropic",
+      "ticker": null,
+      "tags": [
+        "AI 模型"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-14",
+      "time": "01:52",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-022",
+      "title": "报道称 OpenAI 2026 年不会按计划发布硬件设备",
+      "summary": "路透社援引《财富》报道称，OpenAI 不会在 2026 年按原计划发布其硬件设备。AI 公司自研硬件的节奏推迟，显示从模型能力到消费级终端之间，仍有供应链与产品定义的难关。",
+      "outlet": "Reuters",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ25NWDNNR0kxZFAta2hQVXN3NnFHREEwQU1lZWQ5Tnc2SWQ1VUJiUUVFcGc5ajJFOTZidmJscGZzM0lhc2ZhRVBQWHJrNTRzWHhYVEFZLUJjN3pmZWhKQ0lMdktfZGVGMXJwSVVBa0pkZzZodEM5Q2dFdkVvVExXZlAwdTVsSk11a2NyQ3FVTGhKdTZDcS10RHFINmZJSEpxR1JiUjJlSWJtQS1kckhhTmVuOW8zOFlXQTA5RGxHU0xrZDZ6Y3E4?oc=5",
+      "company": "OpenAI",
+      "company_en": "OpenAI",
+      "ticker": null,
+      "tags": [
+        "新品发布"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-14",
+      "time": "10:23",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-023",
+      "title": "帕兰提尔首席执行官谈黄仁勋：英伟达无可替代",
+      "summary": "报道称，帕兰提尔首席执行官 Alex Karp 打破沉默谈及黄仁勋相关争议，称其为难以置信的强有力领导者，并表示英伟达无可替代。AI 产业链核心厂商领导者的地位，再度成为同行公开表态的焦点。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/technology/ai/articles/incredibly-strong-leader-palantir-ceo-190010046.html?.tsrc=rss",
+      "company": "帕兰提尔",
+      "company_en": "Palantir Technologies",
+      "ticker": "PLTR",
+      "tags": [
+        "战略合作"
+      ],
+      "section": "软件云AI",
+      "date": "2026-12-14",
+      "time": "03:00",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-024",
+      "title": "Anthropic 首席执行官称黄仁勋与扎克伯格并不真正理解 AI",
+      "summary": "报道称，Anthropic 首席执行官 Dario Amodei 表示，黄仁勋与扎克伯格这两位身家合计 3480 亿美元的巨头并不真正理解 AI。头部 AI 公司与芯片、平台巨头之间的路线之争，正在公开化。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropics-dario-amodei-says-348b-180000878.html?.tsrc=rss",
+      "company": "Anthropic",
+      "company_en": "Anthropic",
+      "ticker": null,
+      "tags": [
+        "AI 模型",
+        "高管变动"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-14",
+      "time": "02:00",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-025",
+      "title": "IBM 与两家 AI 软件厂商被指为更严格 AI 安全规则而建",
+      "summary": "报道将 IBM 与两家 AI 软件领先厂商并列，称其产品为更严格的 AI 安全规则而构建。监管要求趋严的背景下，合规能力正在成为企业级 AI 软件采购的重要考量。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/technology/ai/articles/ibm-stock-2-ai-software-190545243.html?.tsrc=rss",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "监管政策",
+        "AI 模型"
+      ],
+      "section": "软件云AI",
+      "date": "2026-12-14",
+      "time": "03:05",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-026",
+      "title": "Anthropic 上调灾难性 AI 风险评估，首席执行官批评科技领袖",
+      "summary": "路透社报道称，Anthropic 上调了灾难性 AI 风险评估，其首席执行官同时批评科技行业领袖。头部实验室对前沿模型风险的公开表态，正在影响监管讨论与公众预期。",
+      "outlet": "Reuters",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+      "company": "Anthropic",
+      "company_en": "Anthropic",
+      "ticker": null,
+      "tags": [
+        "AI 模型",
+        "监管政策"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-14",
+      "time": "18:40",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-027",
+      "title": "OpenAI 设立首家中国大陆子公司",
+      "summary": "路透社报道称，OpenAI 已设立其首家中国大陆子公司。在中美 AI 竞争与出口管制并行的背景下，头部美国 AI 公司在华设立实体的动向，受到市场与政策观察者的关注。",
+      "outlet": "Reuters",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
+      "company": "OpenAI",
+      "company_en": "OpenAI",
+      "ticker": null,
+      "tags": [
+        "战略合作"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-14",
+      "time": "17:26",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-028",
+      "title": "Meta 高管的任务：让扎克伯格的巨额 AI 押注算得过来账",
+      "summary": "《华尔街日报》关注 Meta 一位高管的角色，其任务是让扎克伯格的巨额 AI 押注在财务上成立。超大规模 AI 资本开支的回报验证，正在成为大型科技公司内部治理的核心课题。",
+      "outlet": "WSJ",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zSzFtOVRKZ2NTclBzeDRqeEdZbjVMcTFtd2hJajNQU2Q4TW9TZU94d2EzRmJLTUJ2bjQ0eFNrdXF0OWhZTng4N2cyY2h1NXV0MVo0T1JLendTS1k?oc=5",
+      "company": "Meta Platforms",
+      "company_en": "Meta Platforms",
+      "ticker": "META",
+      "tags": [
+        "财报",
+        "高管变动"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-14",
+      "time": "01:19",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-029",
+      "title": "AI 智能体 Instinct 推出自有应用，此前面临 WhatsApp 下架",
+      "summary": "TechCrunch 报道称，AI 智能体 Instinct 在面临被 WhatsApp 移除之前，推出了自己的应用。AI 智能体对大型平台分发渠道的依赖与自建入口之争，成为应用层创业的现实课题。",
+      "outlet": "TechCrunch",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGZfeFdJOW5GS0JsNFZ0SFZWLUJrUVdQTkhVNUVmem1tN0NZQXZDTXlsc1JFVFpKdGs4VzN4d0M5ZUZ4YkEwSERzR2ZMRUIxZWpvS1IxbFRGbnRRRWNwSUN6SHZqVEg1a1RkYkdJTzdQX0lycDhGeXZiRGhqV3RmejgwME1xUTZiOWtmd0lRNGRlNTJTV3hEMXl5Q0Y0SkVlSGc?oc=5",
+      "company": "Meta Platforms",
+      "company_en": "Meta Platforms",
+      "ticker": "META",
+      "tags": [
+        "新品发布",
+        "AI 模型"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-14",
+      "time": "15:41",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-030",
+      "title": "亚马逊着眼 2027 年 AI 设备，同时反击新的 AI 规则",
+      "summary": "报道称，亚马逊着眼于 2027 年的 AI 设备布局，同时对新的 AI 规则进行反击。终端设备、云服务与监管博弈三条线并行，成为大型科技公司 AI 战略的共同图景。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-eyes-2027-170925808.html?.tsrc=rss",
+      "company": "亚马逊",
+      "company_en": "Amazon",
+      "ticker": "AMZN",
+      "tags": [
+        "新品发布",
+        "监管政策"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-14",
+      "time": "01:09",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-031",
+      "title": "本周关注：通胀、成屋销售与甲骨文、美光、耐克业绩",
+      "summary": "报道梳理本周市场关注事项，包括通胀数据、成屋销售，以及甲骨文、美光与耐克的业绩。宏观数据与科技公司财报同周落地，将共同影响市场对 AI 资本开支的判断。投资者将据此校准利率与盈利预期。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/m/898ea5e3-6f75-3b12-b536-93eb27fc7f18/inflation%2C-home-sales%2C.html?.tsrc=rss",
+      "company": "美光",
+      "company_en": "Micron Technology",
+      "ticker": "MU",
+      "tags": [
+        "财报"
+      ],
+      "section": "权重科技",
+      "date": "2026-12-14",
+      "time": "03:00",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-032",
+      "title": "希捷 2027 年供应已售罄释放什么信号",
+      "summary": "报道关注希捷售罄 2027 年供应所释放的信号。硬盘厂商产能提前锁定，反映数据中心冷存储需求的强劲，也让存储供应链的长周期订单成为观察 AI 基础设施的侧面指标。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHRra1pNelBuWjlxU0pmdWswR1k3aGhmTkJiV1kwanNCNVpyYmdFWnpUSTJtU25LdXdhWU85NEY2TUsxZ1ZHdzdMQXBDYVhYVU1GRHFRNkFsS1dGQWdZUEVTMi0wc3M4WHVOeFRLR21Mb0oyQjJrX2tfa296Nkc5RmVfMS14NkFFUHQ2YUxsS0pPV3RHQUw3Q0ludElUNkliQ19iaTB6X0lBZw?oc=5",
+      "company": "希捷",
+      "company_en": "Seagate Technology",
+      "ticker": "STX",
+      "tags": [
+        "财报"
+      ],
+      "section": "硬件存储",
+      "date": "2026-12-14",
+      "time": "00:05",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-033",
+      "title": "哈佛 Math 55 选课人数创纪录达 70 人，AI 改变数学",
+      "summary": "报道称，被称为全球最难数学课的哈佛 Math 55 选课人数创纪录达到 70 人，背景是 AI 正在改变数学领域。AI 工具普及对基础学科人才培养的影响，正在高校层面显现。",
+      "outlet": "Techmeme",
+      "first_party": false,
+      "url": "https://www.techmeme.com/261213/p12#a261213p12",
+      "company": null,
+      "company_en": null,
+      "ticker": null,
+      "tags": [
+        "AI 模型"
+      ],
+      "section": "AI前沿",
+      "date": "2026-12-14",
+      "time": "19:35",
+      "text_en": "",
+      "title_en": ""
+    },
+    {
+      "id": "tech-20261214-034",
+      "title": "投资者如何看待西部数据强劲的需求信号",
+      "summary": "报道梳理投资者对西部数据强劲需求信号的反应。数据中心存储需求、供给纪律与价格走势共同作用，使传统存储厂商重新成为 AI 产业链中受关注的一环，后续关注订单能见度与价格变化。",
+      "outlet": "Yahoo Finance",
+      "first_party": false,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-western-digital-wdc-170905139.html?.tsrc=rss",
+      "company": "西部数据",
+      "company_en": "Western Digital",
+      "ticker": "WDC",
+      "tags": [
+        "股价异动"
+      ],
+      "section": "硬件存储",
+      "date": "2026-12-14",
+      "time": "01:09",
+      "text_en": "",
+      "title_en": ""
+    }
+  ],
+  "breaking": [],
+  "anchors": [
+    {
+      "date": "2026-12-21",
+      "label": "Anthropic 加入纳斯达克 100 指数"
+    }
+  ]
+}
