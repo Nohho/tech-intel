@@ -1,0 +1,664 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T06:32:14+08:00",
+ "top10": [
+  {
+   "id": "tech-20261215-001",
+   "title": "甲骨文第二财季收入超指引近 10 亿美元，云业务成焦点",
+   "summary": "甲骨文公布强劲的第二财季业绩，收入超出公司指引近 10 亿美元，云业务表现成为市场关注重点。业绩超预期为近期承压的企业软件与云基础设施板块提供支撑，后续看云需求能否延续。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-announces-strong-q2-results-210500927.html?.tsrc=rss",
+   "company": "甲骨文",
+   "company_en": "Oracle Corporation",
+   "ticker": "ORCL",
+   "tags": [
+    "财报"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-15",
+   "time": "05:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-002",
+   "title": "OpenAI 推出 Skydive，ChatGPT 可用语音或文字操控电脑",
+   "summary": "OpenAI 推出 ChatGPT 电脑使用工具 Skydive，可通过语音或文字指令操作电脑，公司称响应速度较此前快 17 倍。该工具面向 macOS 上的 Pro 与 Business Premium 用户，AI 智能体正从对话走向。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261214/p44#a261214p44",
+   "company": "OpenAI",
+   "company_en": "OpenAI",
+   "ticker": null,
+   "tags": [
+    "新品发布",
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-15",
+   "time": "03:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-003",
+   "title": "谷歌为 Gemini Live 加入智能体能力，由 Gemini 4 Live 驱动",
+   "summary": "谷歌宣布为 Android 与 iOS 上的 Gemini Live 加入新的智能体能力，底层为新发布的 Gemini 4 Live 模型，正在全球以 70 多种语言推出。移动端语音助手成为谷歌与同行争夺智能体入口的新战场。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261214/p34#a261214p34",
+   "company": "Alphabet",
+   "company_en": "Alphabet",
+   "ticker": "GOOGL",
+   "tags": [
+    "新品发布",
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "01:35",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-004",
+   "title": "英国竞争监管机构要求 Meta 允许对手 AI 智能体进驻 WhatsApp",
+   "summary": "英国竞争与市场管理局下令，要求 Meta 允许竞争对手的 AI 智能体在 WhatsApp 上运营。此举直指大型平台是否利用自有应用为自家 AI 工具谋取优势，监管对 AI 分发渠道的审查正在加深。",
+   "outlet": "Reuters",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "04:33",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-005",
+   "title": "Meta 与微软多项服务出现中断",
+   "summary": "Meta 与微软的多项服务出现中断，影响范围覆盖两家公司的多个产品。大型云与社交平台的稳定性再次受到关注，故障原因与恢复进展成为后续观察重点。这一动态的后续进展值得继续跟踪。",
+   "outlet": "WSJ",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "突发"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "22:38",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-006",
+   "title": "特朗普媒体股东批准与核聚变公司 TAE Technologies 合并",
+   "summary": "特朗普媒体的股东已批准公司与非上市核聚变公司 TAE Technologies 合并，预计在本周末正式完成交割。核聚变商业化公司借道上市再添一例，资本市场对前沿能源技术的热情延续。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261214/p37#a261214p37",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "并购"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "01:55",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-007",
+   "title": "苹果发布 iOS 27.3，健康应用改版、Siri AI 能力扩充",
+   "summary": "苹果发布 iOS 27.3，带来重新设计的健康应用、扩充的 Siri AI 能力、iPhone Duo 面容解锁与 Safari 自适应深色模式等更新。系统级 AI 功能继续成为苹果软件迭代的主线。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261214/p39#a261214p39",
+   "company": "苹果",
+   "company_en": "Apple",
+   "ticker": "AAPL",
+   "tags": [
+    "新品发布",
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "02:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-008",
+   "title": "Anthropic：Claude 可为手机主屏打造自定义小组件",
+   "summary": "Anthropic 表示，用户现在可以让 Claude 为 iPhone、iPad 或 Android 主屏幕打造自定义小组件，该功能以测试版形式向 Pro、Max 与 Ultra 计划开放。AI 助手正从应用内对话延伸到系统桌面。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261214/p38#a261214p38",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "新品发布",
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-15",
+   "time": "02:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-009",
+   "title": "中国解除对阿斯麦供应链一家德国公司的制裁",
+   "summary": "中国解除了对阿斯麦供应链中一家德国公司的制裁。半导体设备供应链的地缘摩擦出现局部缓和信号，但出口管制的大框架并未改变，后续仍需观察更多个案。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Bloomberg",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5",
+   "company": "阿斯麦",
+   "company_en": "ASML Holding",
+   "ticker": "ASML",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "18:22",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-010",
+   "title": "Perplexity 以 350 亿美元估值融资，英伟达参与",
+   "summary": "Perplexity 以 350 亿美元估值完成新一轮融资，英伟达参与投资。AI 搜索赛道的估值继续攀升，芯片巨头的参投也显示其在 AI 应用层的布局意图。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/perplexity-raises-35-billion-valuation-204152322.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "融资"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "04:41",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "company_news": [
+  {
+   "id": "tech-20261215-011",
+   "title": "苹果发布 macOS Golden Gate 27.3，加入实时活动与 AI 隐私控制",
+   "summary": "苹果发布 macOS Golden Gate 27.3，新增实时活动、AI 隐私控制（包括更强的完全磁盘访问警告）与 Safari 纵向标签页等功能。桌面系统与移动系统的 AI 与隐私能力继续靠拢。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261214/p42#a261214p42",
+   "company": "苹果",
+   "company_en": "Apple",
+   "ticker": "AAPL",
+   "tags": [
+    "新品发布"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "02:55",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-012",
+   "title": "苹果推迟 Siri Recap 与 Live Rewind 公开发布",
+   "summary": "苹果推迟 Siri Recap 与 Live Rewind 的公开发布，称需要打磨功能并处理反馈，此前外界对这两项功能存在隐私担忧。AI 功能上线节奏与隐私合规之间的平衡再次摆在苹果面前。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261214/p40#a261214p40",
+   "company": "苹果",
+   "company_en": "Apple",
+   "ticker": "AAPL",
+   "tags": [
+    "新品发布",
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "02:35",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-013",
+   "title": "苹果无限期推迟手表 AI 聆听功能",
+   "summary": "苹果无限期推迟其备受争议的手表 AI 聆听功能。继 Siri 相关功能延期后，苹果在可穿戴设备上的 AI 落地再遇阻力，隐私争议成为主要变量。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/apple-delays-controversial-watch-ai-185609251.html?.tsrc=rss",
+   "company": "苹果",
+   "company_en": "Apple",
+   "ticker": "AAPL",
+   "tags": [
+    "新品发布",
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "02:56",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-014",
+   "title": "ServiceNow 安全业务在收购 Armis 前已翻倍，收购后管线大增",
+   "summary": "ServiceNow 的安全业务在收购 Armis 之前已经实现翻倍，收购之后销售管线进一步大增。安全能力正成为企业软件平台扩张的重要抓手，收购整合效果受到市场关注。",
+   "outlet": "CTech",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHWWprS1ktOWtKcXlMLUVZNGFwNXo3a2JRLXUyR2llNGFvQS1TZ05kU2pXYUNMNXlpbUpMMG5VV2Y2SzVGS0QtX2FsSTlrRDRBMTY2V19Fam4xNkh3dTVma0xIb2JLQVE?oc=5",
+   "company": "ServiceNow",
+   "company_en": "ServiceNow",
+   "ticker": "NOW",
+   "tags": [
+    "并购"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-15",
+   "time": "16:36",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-015",
+   "title": "迪士尼与 TikTok 合作，Disney+ 短视频流将引入粉丝创作内容",
+   "summary": "迪士尼与 TikTok 合作，将精选的粉丝创作 TikTok 视频引入 Disney+ 的短视频信息流 Verts，首发内容围绕即将上映的《复仇者联盟：毁灭日》。流媒体平台借短视频形态争夺用户时长。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261214/p43#a261214p43",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "03:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-016",
+   "title": "Patreon 累计向创作者支付超 130 亿美元",
+   "summary": "Patreon 首席执行官 Jack Conte 表示，公司自 2013 年上线以来已向音乐人、播客主播等创作者支付超过 130 亿美元，高于 2025 年 8 月的 100 亿美元。创作者经济的平台分成模式仍在扩张。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261214/p36#a261214p36",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "财报"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-15",
+   "time": "01:50",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-017",
+   "title": "Applied Digital 起诉 Nscale 首席营收官，指其窃取商业秘密",
+   "summary": "Applied Digital 起诉 Nscale 首席营收官 Tom Burke，指控他在 2025 年被 Applied Digital 免去首席营收官职务后，近一年时间里窃取公司商业秘密。AI 数据中心行业的人才流动与保密纠纷浮出。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261214/p35#a261214p35",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "诉讼"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-15",
+   "time": "01:40",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-018",
+   "title": "个人电脑销量走低，超威半导体反而乐见",
+   "summary": "消费者购买个人电脑的数量正在减少，而超威半导体对此反而表示乐见。芯片厂商的产品组合与利润结构正在随 AI 需求重塑，传统个人电脑市场的权重下降。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Engadget",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVDRST0ZsTXp5ZjBxNWdkcDRLVmlkMGpPZGhSRjh3dy11eXFEZDRfajByVVhxeFItdW5heDIwWlJHNGJCTk5oYnFtQ0p3T09LVm5vYWlFVllFT2dTajU0aGZkbEdCejE3QWd0bGRBdXVLRkQ3Qkx2dVg2Ty1IcGZOVWFpY3hEakdHT04zTGN1aFI?oc=5",
+   "company": "超威半导体",
+   "company_en": "Advanced Micro Devices",
+   "ticker": "AMD",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "02:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-019",
+   "title": "罗克韦尔预测盈利增长，但有一项隐忧",
+   "summary": "罗克韦尔自动化预测盈利将实现增长，但同时存在一项令市场担忧的因素。工业自动化需求与 AI 相关资本开支的联动，成为投资者评估该股的关键。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbUdWakFOdmh3YUhFaVI2b2dHUFR2b0s0c0RRVHBGV0hFRU1qeUZaRUttdjA0SG8xR0JEeFRnVUNUZlVqS0VKZlNWNlRPTnBWWDRNN18tUWNHeWZqelhPUHZKSEJWTFR1WGlyV2pRLVdOb1pCRHl4UlV6bkpBblRKQjdDRUwwaWZRT1NfRUhDV01RX3UtOW01ZUJ6cnNvX0d2QmRiblJZZzEtMVlYa2lv?oc=5",
+   "company": "罗克韦尔",
+   "company_en": "Rockwell Automation",
+   "ticker": "ROK",
+   "tags": [
+    "财报"
+   ],
+   "section": "机器人",
+   "date": "2026-12-15",
+   "time": "05:34",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-020",
+   "title": "道指连跌四日，波音与英伟达抛售拖累市场",
+   "summary": "道琼斯指数连续第四个交易日回落，波音与英伟达的抛售拖累大盘。大型科技股的波动仍是当前美股情绪的主要来源，资金在高估值板块间快速轮动。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-extends-pullback-fourth-session-213802586.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "05:38",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-021",
+   "title": "中国 DeepSeek 正在改写 AI 竞赛的标杆",
+   "summary": "报道关注中国 DeepSeek 如何改写 AI 竞赛的标杆。低成本模型路线的持续进展，正在迫使全球 AI 厂商重新评估算力投入与模型效率之间的取舍。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/video/how-chinas-deepseek-is-moving-the-ai-goalposts-212733345.html?.tsrc=rss",
+   "company": "DeepSeek",
+   "company_en": "DeepSeek",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-15",
+   "time": "05:27",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-022",
+   "title": "闪迪为何押注 940 亿美元供应合同",
+   "summary": "闪迪押注总额 940 亿美元的供应合同，引发市场对其存储需求能见度的讨论。AI 数据中心对存储的拉动，使长期供应协议成为厂商锁定产能与收入的重要工具。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-sandisk-sndk-banking-94-211118060.html?.tsrc=rss",
+   "company": "闪迪",
+   "company_en": "SanDisk",
+   "ticker": "SNDK",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "硬件存储",
+   "date": "2026-12-15",
+   "time": "05:11",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-023",
+   "title": "超威半导体推进脑机接口硬件，并加入 AI 规则之争",
+   "summary": "超威半导体推进脑机接口硬件，同时加入围绕 AI 规则的博弈。芯片厂商的业务边界正从计算向人机交互前沿延伸，监管立场也成为其战略的一部分。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSmlNcWtKalFGdGdtQ2hWMDlxaUZIS2VSZDlPYkE2el9vcUxGY0FleS1HYTBYdWRaYkRMbDkyaVFfMXJjZEkxYUZqQWpadWhkdk9neHVkT3Z5ZGhwemJUMHRxU1pISEZaZUtleWRmT3A1ZXAtbnRaYzlkZ3FHSEltSFc4al90VmFXWUdmNWlWZDRCWlRqR1dtajQ4T1ljdw?oc=5",
+   "company": "超威半导体",
+   "company_en": "Advanced Micro Devices",
+   "ticker": "AMD",
+   "tags": [
+    "新品发布",
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "05:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-024",
+   "title": "ServiceNow 或受益于华尔街担忧的 AI 威胁",
+   "summary": "分析认为，ServiceNow 的股价可能受益于华尔街所担忧的 AI 威胁。企业工作流软件在 AI 智能体时代的定位，成为软件板块估值分化的核心议题。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-stock-now-could-benefit-210800272.html?.tsrc=rss",
+   "company": "ServiceNow",
+   "company_en": "ServiceNow",
+   "ticker": "NOW",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-15",
+   "time": "05:08",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-025",
+   "title": "Amdocs 与英伟达加速自主网络工程",
+   "summary": "Amdocs 宣布借助英伟达与 Amdocs aOS 加速自主网络工程。电信网络运维成为 AI 智能体落地的新场景，运营商降本需求驱动相关合作。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/amdocs-accelerates-path-autonomous-network-210500645.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "05:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-026",
+   "title": "特斯拉上调 Model Y 价格，竞争对手却在降价",
+   "summary": "特斯拉上调 Model Y 价格，而其电动汽车竞争对手正在下调售价。价格策略分化反映各厂商对需求与利润率的不同判断，电动车价格战格局出现新变化。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/m/7fc0681f-5f91-3a69-a2ae-525a7c3fb35d/tesla-hikes-prices-of-model.html?.tsrc=rss",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "05:02",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-027",
+   "title": "特斯拉为 Robotaxi 设专属超级充电站，股价跳涨",
+   "summary": "特斯拉设立专供 Robotaxi 使用的超级充电站，公司股价随之跳涨。无人出租车运营基础设施的铺开，被市场视为其商业化进程的又一信号。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/m/ebb3e580-feb6-3f92-88bb-f6abd82eef85/tesla-sets-up-supercharger.html?.tsrc=rss",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "新品发布",
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "05:01",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-028",
+   "title": "南加州亚马逊工人罢工，宣布组建卡车司机工会",
+   "summary": "南加州亚马逊工人在 Redlands 仓库罢工，并宣布发起 Teamsters 工会组建行动。仓储物流用工关系仍是亚马逊运营成本与舆论压力的重要变量。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/small-business/articles/socal-amazon-workers-walk-announce-204900067.html?.tsrc=rss",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "突发"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "04:49",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-029",
+   "title": "花旗公布 2027 年半导体首选股名单",
+   "summary": "花旗公布其 2027 年半导体股票首选名单。AI 算力需求延续之下，机构对半导体板块的配置取向成为年末市场关注的焦点之一。这一动态的后续进展值得继续跟踪。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-top-semiconductor-stock-picks-195838169.html?.tsrc=rss",
+   "company": "博通",
+   "company_en": "Broadcom",
+   "ticker": "AVGO",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "03:58",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-030",
+   "title": "英伟达股价创年内新低，2026 年累计跌 30%",
+   "summary": "英伟达股价创下年内新低，2026 年以来累计下跌 30%，市场讨论其是否已具买入价值。AI 龙头的高估值回调仍在进行，资金对业绩兑现的要求明显提高。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/m/4fe27f24-4d22-367a-bfe3-731de8b055c6/nvidia-stock-hits-new-lows.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "03:52",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-031",
+   "title": "Meta 首笔 100 万美元投入 1.2 亿美元社区承诺",
+   "summary": "Meta 投入首笔 100 万美元，作为其 1.2 亿美元 The Power to Care 承诺的一部分，用于支持路易斯安那州 Entergy 客户的实际需求。数据中心扩张背景下，科技公司加大了对当地社区的投入。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/economy/policy/articles/metas-1m-investment-first-120m-194100256.html?.tsrc=rss",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "03:41",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-032",
+   "title": "英伟达牵头科技行业反对美国开源权重 AI 拟议规则",
+   "summary": "英伟达牵头科技行业，推动反对美国针对开源权重 AI 模型的拟议规则。开源与闭源之争上升到政策层面，规则走向将影响模型生态的开放程度。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-leads-tech-push-190700520.html?.tsrc=rss",
+   "company": "微软",
+   "company_en": "Microsoft",
+   "ticker": "MSFT",
+   "tags": [
+    "监管政策",
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "03:07",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-033",
+   "title": "美光第一财季业绩公布前，股价何去何从",
+   "summary": "美光第一财季业绩公布在即，市场讨论其股价的持有价值。存储价格与 AI 需求是本季业绩的核心变量，财报将为半导体板块情绪定调。这一动态的后续进展值得继续跟踪。这一动态的后续进展值得继续跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/buy-hold-sell-micron-stock-190000276.html?.tsrc=rss",
+   "company": "美光",
+   "company_en": "Micron Technology",
+   "ticker": "MU",
+   "tags": [
+    "财报"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "03:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261215-034",
+   "title": "亚马逊参与的核反应堆初创公司 X-Energy 获 ARK 关注",
+   "summary": "ARK 关注核反应堆初创公司 X-Energy，该公司与亚马逊有合作协议。AI 数据中心的用电需求使核电成为科技巨头能源布局的重要选项，相关初创公司估值受追捧。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/m/a7de181e-fb1b-3b44-80a4-64ca36d045b9/what-ark-sees-in-x-energy%2C.html?.tsrc=rss",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-15",
+   "time": "05:28",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "breaking": []
+}
