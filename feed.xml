@@ -6,6 +6,44 @@
 <description>每日科技情报：领袖头条 Top 10 + 公司动态 40 条(含 AI 前沿)</description>
 <language>zh-CN</language>
 <item>
+<title>2026-12-18 | 美光季度营收同比增366%至636.1亿美元，净利增801%</title>
+<link>https://nohho.github.io/tech-intel/#date=2026-12-18</link>
+<guid>https://nohho.github.io/tech-intel/#date=2026-12-18</guid>
+<pubDate>2026-12-18</pubDate>
+<description>领袖头条美光季度营收同比增366%至636.1亿美元，净利增801%
+领袖头条英伟达收涨11.75%，创黄仁勋复任CEO以来最佳单日表现
+领袖头条英伟达非美国云厂商模式曝光：多年承诺加租金分成
+领袖头条Meta内部备忘录披露2027年AI议程：企业版Muse上半年推出
+领袖头条纽约市议会通过配送保护法，规范亚马逊配送用工
+领袖头条微软Copilot付费席位约3800万，增速放缓至环比15%
+领袖头条Meta开放Muse实时语音API，语音模型排进全球前五
+领袖头条Anthropic推出Claude桌面端语音输入测试版
+领袖头条Mistral与英伟达合作推出开放权重模型预览版
+领袖头条美国上诉法院推翻针对亚马逊的5.25亿美元专利裁决
+公司动态甲骨文与OpenAI新墨西哥数据中心燃气管道获批
+公司动态美光业绩超预期但股价盘后走低，高预期成压力
+公司动态Meta Muse Video 2登顶AI视频模型榜，30秒片段售2.40美元
+公司动态Anthropic为何在手握2500亿美元现金时仍要借170亿美元
+公司动态Salesforce就收购Braze待完成交易重新提交HSR申报
+公司动态ServiceNow安全业务在收购Armis前已翻倍，管线随后激增
+公司动态BAE投资阿斯麦关联初创公司，开发安全芯片
+公司动态ABB将投入2亿美元扩建数据中心与电气化零部件工厂
+公司动态亚马逊支付印度首席执行官辞职
+公司动态甲骨文称提前完成OpenAI项目，提振投资者预期
+公司动态甲骨文称立即转售了微软放弃的GPU
+公司动态富国银行下调芯片股目标价，华尔街开始看向AI繁荣之后
+公司动态AMD股价大涨235%后仍被认为低估
+公司动态Roomba的回归尝试是否已经太晚
+公司动态报告：B2B买家在AI中启动供应商搜索已近乎与谷歌一样频繁
+公司动态卢特尼克听证会核心的“关联企业规则”仍悬而未决
+公司动态融资担忧缓解，AI交易重新升温
+公司动态英伟达领涨标普500指数3%反弹
+公司动态2027年可期待的苹果新品与服务盘点
+公司动态特斯拉股价单日涨4%，但一周仍跌11%
+公司动态道指大涨1057点，科技股领涨市场
+公司动态AI乐观情绪回归，科技股大涨、英伟达股价飙升</description>
+</item>
+<item>
 <title>2026-12-17 | SpaceX 据报与博通合作开发 AI 芯片，台积电代工</title>
 <link>https://nohho.github.io/tech-intel/#date=2026-12-17</link>
 <guid>https://nohho.github.io/tech-intel/#date=2026-12-17</guid>
@@ -1145,38 +1183,6 @@
 公司动态Credo 与 Marvell 达成重大专利协议
 公司动态数据中心反弹声浪冲击亚马逊，俄亥俄首当其冲
 公司动态瑞穗维持微软乐观看法，看好收入增长</description>
-</item>
-<item>
-<title>2026-11-18 | 英伟达三季度营收翻倍至1158亿美元，大超预期</title>
-<link>https://nohho.github.io/tech-intel/#date=2026-11-18</link>
-<guid>https://nohho.github.io/tech-intel/#date=2026-11-18</guid>
-<pubDate>2026-11-18</pubDate>
-<description>领袖头条英伟达三季度营收翻倍至1158亿美元，大超预期
-领袖头条消息称美国证交会正调查英伟达信息披露问题
-领袖头条OpenAI发布GPT-6.2 Astra与Sol，成本大幅下降
-领袖头条微软一口气发布六款AI模型，主打低价高性价比
-领袖头条苹果多项服务大面积宕机，称内部更新引发故障
-领袖头条Anthropic上市后亚马逊与谷歌合计持股约28%
-领袖头条特朗普对华数据中心限制推进，巨头游说未果
-领袖头条意大利以数据违规为由对Meta罚款8.87亿美元
-领袖头条Meta推出Instagram独立聊天应用Direct
-领袖头条特斯拉拟斥资33亿美元扩建柏林工厂生产Cybercab
-公司动态评测显示GPT-6.2 Astra仅次于Claude Fable 5.2
-公司动态初创公司用GPT-6 Cyber发现Java严重漏洞
-公司动态消息称AppLovin洽购广告科技公司Criteo
-公司动态加州禁止Waymo无人车上高速，全国暂停高速服务
-公司动态谷歌延长Gemini临时聊天记录保留期至约两月
-公司动态Meta称已调整Instagram以减少印度违规内容
-公司动态连Sam Altman也难逃Instagram上的AI换脸
-公司动态微软AI负责人称算力暂不是瓶颈
-公司动态微软Ignite主推低成本专用AI模型
-公司动态纽约梅隆与微软完成首笔AI代理谈判国债交易
-公司动态Adobe把Creative Cloud与Firefly变身AI工作室
-公司动态美国新规要求五大芯片中心申领许可，AMD跌1.62%
-公司动态宁德时代、百度与宇树将出席深圳APEC工商领导人峰会
-公司动态罗克韦尔在自动化博览会发布创纪录创新阵容
-公司动态前Freshworks团队融资5300万美元挑战Salesforce
-公司动态华硕在SC26展示搭载AMD与英特尔平台的全栈AI方案</description>
 </item>
 </channel>
 </rss>
