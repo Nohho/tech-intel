@@ -1,0 +1,738 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T06:30:00+08:00",
+ "top10": [
+  {
+   "id": "tech-20261220-001",
+   "title": "2026年加密资产盗窃创纪录，Chainalysis估算达100亿美元",
+   "summary": "Chainalysis数据称，2026年加密资产盗窃金额创下纪录，达到100亿美元，明显高于2025年的43.4亿美元，全年事件超过350起、约为上年三倍。其中与朝鲜有关的攻击者被怀疑盗走约80亿美元，成为今年加密安全形势恶化的主要来源。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261219/p10#a261219p10",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-20",
+   "time": "21:35",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-002",
+   "title": "阿里巴巴AI年化经常性收入据报超44.7亿美元，提前三月达标",
+   "summary": "报道称，阿里巴巴AI业务的年化经常性收入已超过约44.7亿美元，比财年目标提前三个月达成，增长动力来自其HappyWan视频模型带来的收入。这一进展显示，视频生成等应用正成为阿里AI商业化变现的重要抓手，后续持续性仍待观察。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261219/p4#a261219p4",
+   "company": "阿里巴巴",
+   "company_en": "Alibaba",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-20",
+   "time": "14:35",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-003",
+   "title": "CoreWeave画像：季度利息约8.5亿美元，资本开支最高390亿美元",
+   "summary": "一篇人物与公司画像称，CoreWeave每季度支付约8.5亿美元利息，第三季度亏损7.09亿美元，本财年计划支出最高390亿美元，约为其预期收入的三倍。高杠杆加高投入的扩张模式，使其成为AI基础设施融资风险讨论的焦点。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261219/p8#a261219p8",
+   "company": "CoreWeave",
+   "company_en": "CoreWeave",
+   "ticker": "CRWV",
+   "tags": [
+    "财报",
+    "融资"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-20",
+   "time": "15:35",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-004",
+   "title": "亚马逊AI智能眼镜帮配送员少走错路，2027年拟部署逾2万副",
+   "summary": "据报道，亚马逊的AI智能眼镜正帮助配送司机减少导航错误，并避开不友好的宠物；公司2026年已部署超过5000副，2027年计划部署超过2万副。这类把AI穿戴设备用在物流一线的尝试，正在从试点走向规模化推广。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261219/p14#a261219p14",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "新品发布"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "05:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-005",
+   "title": "AI辅助黑客攻击7月至11月激增91倍，企业高管开始雇谈判专家",
+   "summary": "报道称，一些首席执行官在黑客攻击上升之际开始聘请谈判专家，并把关键记录打印在纸上；CrowdStrike称，AI辅助的黑客攻击从7月到11月激增91倍。攻击速度与规模的跃升，正在改变企业对网络安全应急的准备方式。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261219/p2#a261219p2",
+   "company": "CrowdStrike",
+   "company_en": "CrowdStrike",
+   "ticker": "CRWD",
+   "tags": [
+    "突发"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-20",
+   "time": "13:55",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-006",
+   "title": "Marsh上周收到141起美国网络保险索赔，为2025年周均10倍多",
+   "summary": "全球最大保险经纪商Marsh上周收到141起美国网络保险索赔，超过其2025年每周平均13起的十倍，背景是AI驱动的网络攻击激增。索赔量陡增意味着网络风险正在从企业IT问题，传导为保险定价与承保能力的现实压力。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261219/p1#a261219p1",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-20",
+   "time": "13:50",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-007",
+   "title": "台湾将调查被美国列入黑名单的企业，涉嫌走私AI芯片",
+   "summary": "报道称，台湾方面将调查被美国列入黑名单的企业，涉及涉嫌走私AI芯片一事。芯片出口管制执行正从美国单边措施，延伸到供应链所在地的联合核查，相关企业的合规与出货安排可能因此受到进一步审视。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-investigate-u-blacklisted-firms-112933298.html?.tsrc=rss",
+   "company": "台积电",
+   "company_en": "TSMC",
+   "ticker": "TSM",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-20",
+   "time": "19:29",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-008",
+   "title": "参议员警告美国已失去对英伟达芯片流入中国的控制",
+   "summary": "参议员约翰·肯尼迪警告称，美国已经失去对英伟达芯片流入中国的控制，并以严重健康事件作比强调事态；与此同时，加密预测市场的投注者正押注英伟达股价的下一步走势。出口管制执行效果，再次成为芯片政策争论的焦点。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/serious-four-heart-attacks-john-193005310.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "03:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-009",
+   "title": "美光纽约州千亿美元超级工厂受关注，目标雇佣9000人",
+   "summary": "报道聚焦美光在纽约州锡拉丘兹附近规划的1000亿美元超级工厂，该项目目标雇佣9000人，尽管全国范围内存在反AI情绪，项目在当地仍广受欢迎。存储产能本土化与地方就业诉求结合，使这类巨型投资成为美国芯片政策的样本。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261219/p9#a261219p9",
+   "company": "美光",
+   "company_en": "Micron Technology",
+   "ticker": "MU",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "18:35",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-010",
+   "title": "FAA官员推动AI接管部分空管职责，高空航线或先行",
+   "summary": "消息称，美国联邦航空管理局官员正推动让AI接管部分空中交通管制职责，一名官员在11月会议上表示，FAA计划让AI指挥高空飞行的飞机。把AI引入安全关键的空管系统，效率收益与安全验证之间的平衡将成为争议焦点。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261218/p48#a261218p48",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-20",
+   "time": "12:05",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "company_news": [
+  {
+   "id": "tech-20261220-101",
+   "title": "Anthropic发布Rattle语言预览版，为AI编写代码内置形式化验证",
+   "summary": "Anthropic发布了名为Rattle的类Rust语言，内置形式化验证，面向AI编写的代码，目前以未经审计的研究预览形式推出，公司表示不会维护它。这一实验反映出，AI生成代码的可验证性正成为模型厂商探索的新方向。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261219/p13#a261219p13",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "新品发布",
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-20",
+   "time": "01:55",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-102",
+   "title": "Anthropic员工曾讨论有感知AI的道德权利，公司称属推测性",
+   "summary": "消息称，Anthropic员工曾讨论有感知的AI未来是否应享有道德权利，公司回应称这些讨论属于推测性质。此事引发外界对前沿实验室内部治理与AI意识议题的关注，但目前并无迹象显示相关讨论已转化为公司政策。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261219/p5#a261219p5",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-20",
+   "time": "14:50",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-103",
+   "title": "Indeed：提及智能体AI的软件岗位占比1月至11月升至约12.5%",
+   "summary": "Indeed数据显示，美国和英国软件岗位中提及智能体AI的比例，从1月的约5%升至11月的约12.5%，这类岗位在各行业往往提供更高薪资。招聘需求的变化表明，智能体开发能力正快速成为软件工程师的加分项乃至标配。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261219/p7#a261219p7",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-20",
+   "time": "15:20",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-104",
+   "title": "AI相关股票占美国散户组合平均34%，引发经济传导担忧",
+   "summary": "研究显示，AI相关股票平均占美国散户投资者投资组合的34%，引发人们担忧AI放缓可能冲击消费者与更广泛的经济。散户持仓高度集中于同一主题，意味着AI板块的波动更容易外溢到家庭财富与消费信心。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261219/p3#a261219p3",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "14:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-105",
+   "title": "Zscaler股价大涨8.63%，跟随与CrowdStrike的合并交易走势",
+   "summary": "报道称，Zscaler股价大涨8.63%，走势跟随其与CrowdStrike的合并交易安排。网络安全板块的整合预期，正在重新定价相关公司的估值，市场关注点落在交易条款与合并后协同效应能否兑现上。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-stocks-jump-8-63-175647295.html?.tsrc=rss",
+   "company": "CrowdStrike",
+   "company_en": "CrowdStrike",
+   "ticker": "CRWD",
+   "tags": [
+    "股价异动",
+    "并购"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-20",
+   "time": "01:56",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-106",
+   "title": "鲁门特姆拟议合并遭法律调查，公平性受质疑",
+   "summary": "鲁门特姆因拟议合并的公平性问题，招致法律调查方面的关注。合并交易在定价与程序公平性上受到审视，通常会拉长交易不确定性，投资者需留意后续是否出现诉讼或条款调整等进一步消息。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-holdings-lite-draws-legal-231456828.html?.tsrc=rss",
+   "company": "鲁门特姆",
+   "company_en": "Lumentum",
+   "ticker": "LITE",
+   "tags": [
+    "诉讼",
+    "并购"
+   ],
+   "section": "硬件存储",
+   "date": "2026-12-20",
+   "time": "07:14",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-107",
+   "title": "Anthropic拟阻止Claude用于大模型预训练研究，引发争议",
+   "summary": "评论指出，Anthropic计划阻止Claude被用于大模型预训练研究，这一设想预设了AI知识构成社会风险、且AI比实际更接近其终局。限制模型用于训练竞品的做法，正在引发关于开放研究与竞争边界的讨论。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261219/p12#a261219p12",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-20",
+   "time": "00:20",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-108",
+   "title": "安盛首席执行官谈AI冲击：使用中国模型或变得不可避免",
+   "summary": "安盛首席执行官托马斯·布贝尔在问答中谈到AI对其保险公司及整个保险业的影响，并提到使用中国模型可能变得不可避免。传统金融机构对模型来源的态度转变，反映出成本与能力竞争正在重塑AI采购格局。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261219/p11#a261219p11",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-20",
+   "time": "23:40",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-109",
+   "title": "Haveli Investments同意以约6.21亿美元收购Tecsys并私有化",
+   "summary": "私募股权公司Haveli Investments同意收购总部位于蒙特利尔的Tecsys并将其私有化，交易金额约6.21亿美元；Tecsys销售医疗与分销供应链软件。垂直行业软件的整合交易仍在持续，供应链数字化是买方看重的赛道。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261219/p6#a261219p6",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "并购"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-20",
+   "time": "15:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-110",
+   "title": "台积电正把凤凰城打造成美国微芯片之都",
+   "summary": "报道称，台积电正在把亚利桑那州凤凰城转变为美国的微芯片之都，先进制造产能的落地带动了当地产业链聚集。美国本土芯片制造的版图重构，台积电的投资节奏与良率爬坡是其中最关键的变量之一。",
+   "outlet": "Axios",
+   "first_party": false,
+   "url": "https://www.axios.com/local/phoenix/2026/12/19/tsmc-phoenix-microchips-#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+   "company": "台积电",
+   "company_en": "TSMC",
+   "ticker": "TSM",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-20",
+   "time": "03:15",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-111",
+   "title": "Cathie Wood持续卖出英伟达，Ark同时削减Meta等持仓",
+   "summary": "报道称，Cathie Wood持续卖出英伟达，Ark同时削减了Meta、Palantir和亚马逊的持仓。知名成长型基金的调仓方向，常被市场视为AI龙头估值与仓位拥挤程度的参考信号，但单家机构动作不宜过度解读。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "03:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-112",
+   "title": "高通股价领跑美国AI基础设施芯片赢家搜寻",
+   "summary": "报道称，在寻找美国AI基础设施芯片赢家的过程中，高通股价表现居于前列。AI算力投资从云端向边缘与终端扩散，移动芯片厂商能否分得增量，成为市场重新评估高通的关键问题。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html?.tsrc=rss",
+   "company": "高通",
+   "company_en": "Qualcomm",
+   "ticker": "QCOM",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-20",
+   "time": "05:08",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-113",
+   "title": "Arista Networks与两只AI基础设施股受数据中心需求关注",
+   "summary": "报道盘点Arista Networks股票与另外两只面向美国数据中心需求的AI基础设施标的。网络与存储等配套环节，正随着算力集群扩张获得更多资金关注，基础设施投资的受益面在从GPU向外扩散。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/arista-networks-stock-2-ai-200740986.html?.tsrc=rss",
+   "company": "西部数据",
+   "company_en": "Western Digital",
+   "ticker": "WDC",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "硬件存储",
+   "date": "2026-12-20",
+   "time": "04:07",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-114",
+   "title": "亚马逊加入白宫超级智能协议",
+   "summary": "报道称，亚马逊已加入白宫的超级智能协议。大型科技公司与政府在AI议题上的协调框架逐步成形，企业参与政策制定的深度，及其对产品与投资节奏的影响，值得后续持续跟踪观察。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-joined-white-200631297.html?.tsrc=rss",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "04:06",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-115",
+   "title": "无人驾驶时代，条条大路通奥斯汀",
+   "summary": "报道称，在美国的无人驾驶时代，条条大路都通向奥斯汀，这座城市正成为自动驾驶产业的聚集地。测试环境、政策态度与人才聚集共同决定产业选址，奥斯汀的先发优势正在被各家公司用脚投票确认。",
+   "outlet": "Axios",
+   "first_party": false,
+   "url": "https://www.axios.com/local/austin/2026/12/19/austin-autonomous-vehicle-capital-driverless-cars#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "03:17",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-116",
+   "title": "贝莱德新的AI借贷风险引关注，投资者或未充分重视",
+   "summary": "报道称，贝莱德出现一项新的AI借贷风险，投资者可能尚未充分重视。AI基础设施融资规模快速膨胀，借贷结构与抵押品质量的风险，正在从新云厂商传导到大型资管机构的资产负债表上。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/blackrock-blk-ai-lending-risk-190636445.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "融资"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "03:06",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-117",
+   "title": "Meta面临英国针对WhatsApp AI的新调查",
+   "summary": "报道关注Meta将如何应对英国针对WhatsApp AI的新一轮调查。消息应用内嵌AI功能涉及竞争与数据使用问题，英国监管机构的介入，显示大型平台把AI分发到存量用户的做法正面临更细的审查。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/does-meta-meta-face-uk-160758793.html?.tsrc=rss",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "00:07",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-118",
+   "title": "英伟达抛售让Palo Alto Networks与AI软件增长重回观察名单",
+   "summary": "报道称，英伟达股价抛售使Palo Alto Networks的股票以及AI软件增长前景重新回到观察名单。硬件龙头的波动向软件板块传导，显示AI交易内部的仓位联动依然紧密，软件的独立增长证据更受重视。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-selloff-puts-palo-alto-150932159.html?.tsrc=rss",
+   "company": "Palo Alto Networks",
+   "company_en": "Palo Alto Networks",
+   "ticker": "PANW",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-20",
+   "time": "23:09",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-119",
+   "title": "美光强劲财报显示存储价格为何握有其股价的关键",
+   "summary": "报道以图表分析称，美光的强劲财报显示，存储价格为何握有其大幅波动股价的关键。业绩与股价背离之际，市场定价的其实是存储周期能持续多久，价格走势比单季数字更能决定估值方向。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/article/microns-blowout-earnings-show-why-memory-prices-hold-the-key-to-its-crashing-stock-chart-of-the-day-140000095.html?.tsrc=rss",
+   "company": "美光",
+   "company_en": "Micron Technology",
+   "ticker": "MU",
+   "tags": [
+    "财报",
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "22:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-120",
+   "title": "道指期货走高，市场迎来2025年4月以来最佳三日",
+   "summary": "报道称，道琼斯期货走高，市场迎来2025年4月以来表现最佳的三天，CrowdStrike、特斯拉与SpaceX位列17只买入名单之中。风险偏好回升之际，科技与成长股重新成为资金回流的主要方向。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-market-has.html?.tsrc=rss",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "21:03",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-121",
+   "title": "Palantir与飞塔领衔五只触发买入点的股票",
+   "summary": "报道称，Palantir与飞塔领衔五只触发买入点的股票，这些股票呈现看涨特征。网络安全与AI软件在市场反弹中率先走强，技术面信号与基本面叙事是否一致，仍需后续成交与业绩验证。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/m/f537c132-8aec-36e7-98fb-4e9bdd0c66e6/palantir%2C-fortinet-lead-five.html?.tsrc=rss",
+   "company": "飞塔",
+   "company_en": "Fortinet",
+   "ticker": "FTNT",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-20",
+   "time": "21:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-122",
+   "title": "Mag 7一周声音：英伟达对华芯片销售受质询，Jassy警告或撤出纽约",
+   "summary": "本周大型科技公司高管声音包括：卢特尼克就英伟达对华芯片销售接受质询，亚马逊的Jassy警告可能撤出纽约，马斯克则描绘了Grok下一代模型的路线。政策压力与产品路线图交织，成为七巨头近期的共同主题。",
+   "outlet": "Stocktwits",
+   "first_party": false,
+   "url": "https://stocktwits.com/news-articles/markets/equity/howard-lutnick-grilled-over-nvidia-china-chip-sales-jassy-warns-of-nyc-exit-musk-maps-out-grok-s-next-models-mag-7-voices-this-week/cNdIMtaRad4?.tsrc=rss",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "20:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-123",
+   "title": "特斯拉股价与中国矿产问题，投资者无法忽视",
+   "summary": "报道指出，特斯拉股价面临中国矿产问题，这是投资者无法忽视的变量。电动车供应链对关键矿产的依赖，使地缘与贸易政策直接传导到整车厂商的成本与估值，本地化采购的进度因此备受关注。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-china-minerals-investors-121045676.html?.tsrc=rss",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "20:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-124",
+   "title": "Wolfspeed股价被认为合理，芯片合作消息提振关注",
+   "summary": "报道称，Wolfspeed股价看起来合理，芯片合作消息提振了市场关注。功率半导体与存储厂商的合作动向，让这家公司重新进入投资者视野，其估值能否站稳取决于合作落地的实际订单。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wolfspeed-wolf-stock-looks-reasonable-120850192.html?.tsrc=rss",
+   "company": "美光",
+   "company_en": "Micron Technology",
+   "ticker": "MU",
+   "tags": [
+    "战略合作",
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "20:08",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-125",
+   "title": "阿里Qwen3.8 Flash在会计AI基准上击败Qwen4 Max等模型",
+   "summary": "报道称，阿里巴巴的Qwen3.8 Flash在DualEntry会计AI基准测试中，击败了Qwen4 Max和Claude Fable 5.1。垂直场景基准的领先，显示国产模型正从通用能力比拼，转向在专业任务上证明可用性与性价比。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-qwen3-8-flash-beats-120700138.html?.tsrc=rss",
+   "company": "阿里巴巴",
+   "company_en": "Alibaba",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-20",
+   "time": "20:07",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-126",
+   "title": "英伟达股价跌40%后，三只AI基础设施股受投资者关注",
+   "summary": "报道称，英伟达股价下跌40%之后，三只AI基础设施股票正受到投资者关注。龙头大幅回调之际，资金开始寻找同赛道的替代标的，基础设施链条的估值分化与轮动成为近期市场主线之一。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-111107077.html?.tsrc=rss",
+   "company": "博通",
+   "company_en": "Broadcom",
+   "ticker": "AVGO",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "19:11",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-127",
+   "title": "与美光交易后Wolfspeed估值是过高还是被误解",
+   "summary": "报道讨论与美光达成交易之后，Wolfspeed的估值究竟是过高还是仍被市场误解。合作消息带来的重估能走多远，最终要看收入与产能的兑现节奏，短期情绪与长期价值之间仍有距离。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wolfspeed-wolf-micron-deal-looks-111031600.html?.tsrc=rss",
+   "company": "美光",
+   "company_en": "Micron Technology",
+   "ticker": "MU",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-20",
+   "time": "19:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261220-128",
+   "title": "防火墙漏洞消息后，飞塔股价或已被充分定价",
+   "summary": "报道称，在防火墙漏洞消息之后，飞塔股价可能已被充分定价。安全产品自身出现漏洞，对厂商声誉与客户信任的冲击往往大于短期业绩，估值修复需要以修复进展与订单数据来证明。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-stock-could-fully-110937226.html?.tsrc=rss",
+   "company": "飞塔",
+   "company_en": "Fortinet",
+   "ticker": "FTNT",
+   "tags": [
+    "股价异动",
+    "突发"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-20",
+   "time": "19:09",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "breaking": []
+}
