@@ -1,0 +1,660 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T06:30:00+08:00",
+ "top10": [
+  {
+   "id": "tech-20261221-001",
+   "title": "美国参议院通过芯片出口一揽子法案，众议院预计周一表决",
+   "summary": "美国参议院已通过由AI OVERWATCH、MATCH与Chip Security三项法案组成的芯片出口一揽子方案，该方案此前在国防法案中受阻。报道称众议院预计周一进行表决，芯片出口管制立法进入下一阶段，最终文本与生效安排仍待众议院结果。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261220/p14#a261220p14",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-21",
+   "time": "01:25",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-002",
+   "title": "OpenAI芯片抵押债务期限被压至三年，博通提供托底",
+   "summary": "消息人士称，贷款方如今要求OpenAI以芯片为抵押的债务期限为三年，而非此前讨论的五年，博通为其Jalapeño项目提供托底。报道还称，新兴云厂商可能需要英伟达为OpenAI相关交易提供支持，AI基础设施融资条件正在收紧。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261220/p13#a261220p13",
+   "company": "博通",
+   "company_en": "Broadcom",
+   "ticker": "AVGO",
+   "tags": [
+    "融资"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "01:01",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-003",
+   "title": "英伟达推出AI芯片收入分成，参议院同步推进出口限制",
+   "summary": "Yahoo Finance报道称，英伟达推出AI芯片收入分成安排，与此同时美国参议院通过出口限制相关法案。两件事叠加，显示先进AI芯片的商业模式与出口合规正同时调整，后续影响取决于法案进程及分成安排的具体执行范围。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-unveils-ai-chip-210703562.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "战略合作",
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "05:07",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-004",
+   "title": "内蒙古数据中心承诺容量约34GW，实际交付仅约4GW",
+   "summary": "SemiAnalysis分析称，中国内蒙古已承诺的数据中心容量约为34GW，但实际交付只有约4GW。电网接入紧张与土地配额被指拖慢建设进度，显示算力规划规模与电力、土地等配套交付之间仍存在明显落差，值得跟踪后续并网情况。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261220/p17#a261220p17",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-21",
+   "time": "04:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-005",
+   "title": "Anthropic限制大模型预训练研究引发反弹，自家模型获豁免",
+   "summary": "Anthropic限制大语言模型预训练研究的安排引发批评，争议点在于其自家模型获得豁免。批评者认为此举可能抑制竞争并降低安全性，相关讨论把AI安全研究开放程度与头部实验室的竞争边界再次推到台前，后续回应值得关注。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261220/p18#a261220p18",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-21",
+   "time": "05:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-006",
+   "title": "Grok在Grok Build使用份额由约39%降至约19%",
+   "summary": "Jellyfish数据显示，Grok在原Cursor、现更名为Grok Build的工具中曾成为默认选项，但使用份额已从8月约39%降至11月约19%。报道称用户转而选择Claude，显示默认入口优势并不稳固，模型体验仍在左右份额。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261220/p15#a261220p15",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-21",
+   "time": "02:25",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-007",
+   "title": "Anthropic旗下Bun发布1.5版，称Claude Code资源占用各降40%",
+   "summary": "Anthropic旗下的开源JavaScript运行时Bun发布1.5版，新增提前编译器。官方说法称，该版本使Claude Code的内存与CPU占用各下降40%。这一更新把AI编程工具的性能优化延伸到底层运行时，实际效果仍需开发者验证。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261220/p16#a261220p16",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "新品发布",
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-21",
+   "time": "02:55",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-008",
+   "title": "日本主权AI联盟Noetra发布两款物理AI基础模型",
+   "summary": "由软银、索尼、本田等参与的日本主权AI联盟Noetra发布两款物理AI基础模型，并称其表现优于Qwen3。该联盟意在以本土力量推进物理AI能力，模型的具体评测口径与应用落地情况，仍需结合后续公开信息进一步核实。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261220/p6#a261220p6",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "AI 模型",
+    "战略合作"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-21",
+   "time": "14:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-009",
+   "title": "铠侠拟以逾1.86亿美元收购东芝菲律宾SSD组装厂",
+   "summary": "日本NAND厂商铠侠同意收购东芝位于菲律宾的SSD组装厂TIP，交易金额超过1.86亿美元。报道称，此举旨在AI驱动需求上升的背景下强化供应能力，存储厂商正通过扩充组装产能应对订单增长，交易完成情况仍待后续披露。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261220/p4#a261220p4",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "并购"
+   ],
+   "section": "硬件存储",
+   "date": "2026-12-21",
+   "time": "14:15",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-010",
+   "title": "Quest Diagnostics数据泄露波及约245万人",
+   "summary": "Quest Diagnostics表示，10月发现的一起数据泄露事件波及约245万人，可能涉及社会安全号码、诊断代码、实验室检测结果与保险ID。医疗相关敏感信息外泄风险较高，受影响范围与补救措施仍需以公司后续通知为准。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261220/p12#a261220p12",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-21",
+   "time": "00:40",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "company_news": [
+  {
+   "id": "tech-20261221-011",
+   "title": "欧洲政策专家建议研究以其他税源替代劳动税收入",
+   "summary": "政策专家提出，欧洲AI产业规模相对有限，各国政府应开始研究在更多岗位被自动化后，如何替代劳动税收入。这一讨论把AI影响从企业效率延伸到财政结构，自动化对税基的冲击正成为欧洲政策层面的新议题。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261220/p11#a261220p11",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-21",
+   "time": "23:01",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-012",
+   "title": "Chan Zuckerberg Initiative Biohub推进蛋白质生物学世界模型",
+   "summary": "Chan Zuckerberg Initiative旗下的Biohub于5月发布开源的蛋白质生物学世界模型，目标是推进AI驱动的医学研究。相关报道回顾了该机构的布局，显示AI for Science正走向可共享的基础模型与数据基础设施。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261220/p10#a261220p10",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-013",
+   "title": "标普全球：印度60%至80%数据中心本十年或面临高水压",
+   "summary": "标普全球称，印度作为亚洲第二大数据中心市场，本十年内可能有60%至80%的数据中心面临高水资源压力，公众反弹也在增加。水资源约束正与电力一起成为数据中心选址与扩张的硬条件，后续项目审批值得跟踪。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261220/p9#a261220p9",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-21",
+   "time": "15:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-014",
+   "title": "AI药物发现公司Terray完成1.57亿美元C轮，英伟达参与",
+   "summary": "利用AI加速小分子药物开发的Terray Therapeutics完成1.57亿美元C轮融资，由Apandion领投，英伟达参与投资。AI制药仍能吸引大额资本，英伟达的参与也显示其投资布局正延伸到AI应用层与生命科学场景。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261220/p8#a261220p8",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "融资"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "14:45",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-015",
+   "title": "德国能源商品平台Enmacc完成7500万欧元融资",
+   "summary": "德国能源与环境商品交易平台Enmacc完成7500万欧元融资，由Sixth Street领投。该平台允许用户部署AI智能体安排交易，把AI代理引入能源商品交易流程，后续规模化与合规情况仍需观察其业务进展。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261220/p7#a261220p7",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "融资"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-21",
+   "time": "14:40",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-016",
+   "title": "AI股票研究订阅服务Sterling完成3000万美元种子轮",
+   "summary": "提供每月30美元AI股票研究订阅服务的Sterling完成3000万美元种子轮融资，估值1.25亿美元，由Lightspeed与Ribbit领投。面向散户的AI投研订阅仍在吸引资本，但其研究质量与付费留存仍需时间验证。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261220/p5#a261220p5",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "融资"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-21",
+   "time": "14:20",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-017",
+   "title": "亚马逊探索用智能眼镜提升包裹配送效率",
+   "summary": "《华尔街日报》关注亚马逊智能眼镜能否帮助配送人员更快完成包裹投递。智能眼镜若进入物流一线，价值将取决于信息提示、双手操作与续航等实际体验，目前仍属应用探索，规模化部署节奏尚不明确。",
+   "outlet": "WSJ",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSkprc0lDUHBOS0ZVT1ZHOW9Rc1lnU2xGMjlQMzcyTDY2N1FLcVh1VTJJMmNObDBKeEFjZno5N1pzOGhuUzJiQnduVTN0WUxGbFNIMThneDBSaXQ1bXVzb0RtX25zZEdJQjJmQTNDU1RqY1J3b0RVeVlKMUtMcjk5eTgzc1F1eERyWHc?oc=5",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "新品发布"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "03:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-018",
+   "title": "甲骨文与OpenAI数据中心天然气管道推迟三个月",
+   "summary": "彭博报道称，甲骨文与OpenAI数据中心相关的天然气管道项目推迟三个月。电力与燃料配套进度直接影响数据中心交付节奏，该延迟再次显示AI算力扩张的瓶颈不只在芯片，也在能源基础设施的建设速度。",
+   "outlet": "Bloomberg",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbmFMcmVweWR6aEtuRjdCZ1B2ZU1oUnoweTZoeG0yR2g0bFhOYXQwLWsxcFZ0RndiVHl6b3ZTa3hmNWQwYTkteG9XTm9BNkc0NndiMDZqQklQbkw1Q0R5WU0yamZHUjRCb3AyYUxyUVlta3VOSDZCUFpqMHQxX3lnbVU0Nk41VkRRX1lyWVE2TGM0dUcyRHFaT1F1Q1pWZzlDa3o5a3JRU08ySzJETjVQNUVLRU8?oc=5",
+   "company": "甲骨文",
+   "company_en": "Oracle Corporation",
+   "ticker": "ORCL",
+   "tags": [
+    "突发"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-21",
+   "time": "07:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-019",
+   "title": "Meta据报计划2027年上半年推出Muse企业版",
+   "summary": "路透援引The Information报道称，Meta计划在2027年上半年推出Muse AI助手的企业版本。企业版若落地，意味着Meta正把AI助手从消费场景推向办公与企业服务，具体功能、定价与客户范围仍待官方披露。",
+   "outlet": "Reuters",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlhuOVprS28zSkEzUUVMenVwNjhDWDZuNmt0am9VeTdENWR3SnBYcTR3VzExOVdXSTZoNXhVbTJFeGw0djZoR25xaTRUMmgwNzJlYU9BVXZxdVUwN1JzLVhEXzBja0pUeHNNQnVkY0NLYnRNOFVYbDNzV2JuS0RSUzVfZm9MVFRVTkNNb1dtZHQyLXdkOHFFYmE5M2FaRlNycWhEeElnWXhmaW96N2NwU0VlRGxQcGpCT0J1LQ?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "AI 模型",
+    "新品发布"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "04:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-020",
+   "title": "英伟达据报为甲骨文提供157亿美元设备融资",
+   "summary": "路透援引Semafor报道称，英伟达为甲骨文提供了157亿美元设备融资。芯片供应商深度参与客户融资，显示AI数据中心建设的资金结构日益复杂，设备、债务与云厂商资本开支之间的绑定也在加深。",
+   "outlet": "Reuters",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNGlRcDc1aXNlVk93SVdWeGFJZkxpSmg1ZXBOYzgtN0VUTlZ1cEpmcTB0OUZvSXBpcGVXWkxiV1lVcGhMMWh1NEFyaXVyS2pac2JYZ3ZpVkprMHFHeW04dTI2TGY4TC1vOTFUZXpvWTk1YTRRM1cwX1pkTVpfclM5QlE3OW85a2UzTlhKdGs5TTFzOFlDMUMxc1NUQkk0RDhBQjhfVm1Va2YwbG1EWDdseVV4Y3hUZktfTmdlR3RIWmJNZ2Zib0g5Q2kyR0Y?oc=5",
+   "company": "甲骨文",
+   "company_en": "Oracle Corporation",
+   "ticker": "ORCL",
+   "tags": [
+    "融资",
+    "战略合作"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-21",
+   "time": "06:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-021",
+   "title": "Meta数据中心扩张起步不顺，WIRED关注其推进阻力",
+   "summary": "WIRED报道称，Meta的大规模数据中心扩张起步并不顺利。数据中心建设涉及电力、土地、设备与施工等多重约束，Meta的推进阻力反映出头部科技公司在AI基础设施竞速中共同面对的交付压力。",
+   "outlet": "WIRED",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblllNmFQMXItZ0lYXzU2bjBZbmRHX0lLOXMwZUFETlN0Smt6bmhxV3pWSWdBTkZ3TUFaQUFYLW81Rk95a09fSGZfcHRMczJBSkNWOHlxY3RJeFN4dDBvZ0c3Y3NnNUFGZ2JmMi1ySkQ5NDlQdFRseUVuOXBwZkdSRnlCd0xRVGY1WmVj?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "突发"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "19:45",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-022",
+   "title": "三只软件股被指拥有黏性AI收入，UiPath在列",
+   "summary": "Yahoo Finance盘点三只被认为拥有黏性AI收入的软件股，UiPath位列其中。市场关注点正从AI概念热度转向收入质量与客户留存，企业软件厂商能否把AI功能转化为持续付费，仍是估值的关键变量。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/3-software-stocks-sticky-ai-190855366.html?.tsrc=rss",
+   "company": "UiPath",
+   "company_en": "UiPath Inc",
+   "ticker": "PATH",
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "机器人",
+   "date": "2026-12-21",
+   "time": "03:08",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-023",
+   "title": "卢特尼克因英伟达芯片问题再遭共和党批评",
+   "summary": "Yahoo Finance报道称，美国商务部长卢特尼克因英伟达芯片相关问题面临新的共和党批评。先进芯片出口政策仍是华盛顿内部争论焦点，英伟达的对华销售安排与出口管制尺度，后续仍可能随政治压力调整。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/articles/lutnick-faces-fresh-republican-criticism-182408718.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "02:24",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-024",
+   "title": "美光股价较纪录高位回落34%，抄底争议升温",
+   "summary": "Yahoo Finance指出，美光股价已较纪录高位回落34%，市场围绕是否抄底出现分歧。存储价格与AI需求仍是核心变量，股价大幅回落后，投资者更关注订单能见度与供给纪律能否支撑后续盈利。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmFNamdFMklKSXNjakN4OWh6cHd4RGxBcjJHdHZWLWRzUjVMT19RdjRRa1FNbUpZY1JTaEprTjY0MFdBQTc4dEk0eExfek9IYUdLWmQzcTM0anJIOTMyUmlkVTdfeFMybm5pUl9HZkVZNGtucmtaSlI2VFF3UGhPbkdhbTB4aG5SVkpXVjRFaVZqbTFWTWM4?oc=5",
+   "company": "美光",
+   "company_en": "Micron Technology",
+   "ticker": "MU",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "00:57",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-025",
+   "title": "亚马逊与谷歌所持Anthropic股份据估约5750亿美元",
+   "summary": "Yahoo Finance称，亚马逊与谷歌如今合计持有约5750亿美元的Anthropic股份。头部云厂商对Anthropic的持股规模凸显AI模型公司估值膨胀，也意味着云厂商与模型厂商之间的利益绑定已达到前所未有的程度。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbndSS1hlcGc2a3hxQzc3cy1HQzRiQzFQODhJanltNkJRVlJnYjAtT3dDVkFnT0NfdWtVQ2tZZm1yZER6aFMySnV2dWtPOVNpRXlJemJzbjYzTHpiamhfRG5vdDdHQnBoRU5rRk9jT0dfQjR6d2FCNk1pSEIwNXdKVGpIS3hIZjVzM1d5MXZYMFYwaEd3?oc=5",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "23:38",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-026",
+   "title": "三只AI基础设施股受数据中心需求关注，美光在列",
+   "summary": "Yahoo Finance盘点三只受数据中心需求关注的AI基础设施股票，美光位列其中。数据中心资本开支仍是AI产业链的主要驱动力，存储、网络与电力等环节的订单变化，继续影响相关公司的市场预期。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-data-150829418.html?.tsrc=rss",
+   "company": "美光",
+   "company_en": "Micron Technology",
+   "ticker": "MU",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "23:08",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-027",
+   "title": "出口管制成为AI领域最热议题，本周动态受关注",
+   "summary": "Yahoo Finance称，出口管制已成为AI领域最热门的议题，并梳理本周值得关注的动向。从芯片销售限制到立法推进，政策变量对AI供应链与云厂商采购计划的影响，正在与技术和资本开支同等重要。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html?.tsrc=rss",
+   "company": "美光",
+   "company_en": "Micron Technology",
+   "ticker": "MU",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-028",
+   "title": "分析师AI动向：Anthropic被列首选，微软被视为逢低买入",
+   "summary": "Yahoo Finance汇总五大分析师AI动向，其中Anthropic被列为首选，微软被视为逢低买入对象。分析师观点显示，资金关注点同时覆盖未上市模型公司与大型云厂商，AI投资主线仍在向确定性收入倾斜。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093010923.html?.tsrc=rss",
+   "company": "微软",
+   "company_en": "Microsoft",
+   "ticker": "MSFT",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "17:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-029",
+   "title": "英伟达、AMD与Arm押注2000亿美元AI芯片机会",
+   "summary": "分析师Beth Kindig称，英伟达、AMD与Arm正押注一个规模达2000亿美元的AI芯片机会。相关观点把竞争焦点放在AI加速计算的长期市场空间，三家厂商的架构与生态路线差异将决定份额分配。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjgwVFpQOGZULV9EdERJU1FNaVNUOWx1dExBTHdIWm0zcGVDcHdaU2R3dEpRWXUwSHlrSWdoOTRvTkE3SXp5SVhPb0U5NFNKRXRPWFZsaUdzdkdXWDJVb20ySTVGZUtxcGFtYzgzMnpZN3Vxa3NHRDh5b1JjZjZHMUs4dHNMaDNPQkx0SFpjMi1EaHNB?oc=5",
+   "company": "超威半导体",
+   "company_en": "Advanced Micro Devices",
+   "ticker": "AMD",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "16:16",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-030",
+   "title": "微软与英国国家电网就数据中心规则存在分歧",
+   "summary": "Yahoo Finance报道称，微软与英国国家电网在英国数据中心规则上存在分歧。数据中心用电与并网规则直接影响项目落地，科技公司与电网运营方之间的协调，正成为英国AI基础设施扩张的现实课题。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://uk.finance.yahoo.com/news/microsoft-national-grid-odds-over-063000940.html?.tsrc=rss",
+   "company": "微软",
+   "company_en": "Microsoft",
+   "ticker": "MSFT",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "14:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-031",
+   "title": "Meta电力交易或改变市场对Vistra的投资判断",
+   "summary": "Yahoo Finance称，Meta的电力交易可能改变市场对Vistra的投资判断。科技公司为数据中心锁定长期电力，正把公用事业公司的价值与AI算力需求直接挂钩，电力合同条款成为估值讨论的新变量。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/energy/articles/meta-power-deal-might-change-041241881.html?.tsrc=rss",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "12:12",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-032",
+   "title": "国会议员持有多少英伟达股票引关注",
+   "summary": "《华尔街日报》梳理美国国会议员持有英伟达股票的情况。英伟达已成为AI行情的代表性标的，政界人士的持仓与芯片政策讨论之间的关联，也因此受到市场与公众的额外关注。持仓披露的时点与规模仍以公开申报文件为准。",
+   "outlet": "WSJ",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "03:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-033",
+   "title": "IBM与思科股息对比：思科十年股息增长69%",
+   "summary": "Yahoo Finance对比IBM与思科的股息表现，指出其中一家派息更高，思科股息十年增长69%。在AI主题之外，成熟科技公司的现金回报仍是部分投资者配置时的重要考量，股息增长与业务转型需一并评估。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdUYxcURGeWk3Q19JX2o2OS0zR0hiQjZ6QW42TkdERTFQd19lUWNpTDFzRGFlNkVSTmw1MXlFVUVNc1BITWQ1YV9RcUxHNVJrbV9IZ0c2eHVMUUJ5cHg1SFVtWTN6ajdEeTVTcG1qS3NkczRUY2Y4QkJLS253M19uaTh6VlNYb3NObmtNSURtOA?oc=5",
+   "company": "思科",
+   "company_en": "Cisco Systems",
+   "ticker": "CSCO",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "01:07",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261221-034",
+   "title": "特斯拉股价收复SpaceX合并传闻引发的大部分跌幅",
+   "summary": "Yahoo Finance称，特斯拉股价已收复本周SpaceX合并传闻破裂引发的大部分跌幅，Seaport仍看到接近23%的上行空间。合并传闻与分析师目标价共同影响短期情绪，后续仍需以公司正式披露为准。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeklEN2xFMUZZejVYODY5Y3FNY2p4amt4eWR0Ni1JZE4wOTJWMzJjaHVJZUx3Rm8yOHJfd0ZGZloyamNudFIzWkJZb05YWEJuWWNnc2x2bkJzM1ZoRzl0TVJRSU5qMHp3MWhQY2FjY0QtMzlsN0F2QXY2ZWVnMGsxMndEcnRybXpOZWVaZGtrVDZNUU5tODh5U29yQVNDdw?oc=5",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-21",
+   "time": "06:34",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "breaking": []
+}
