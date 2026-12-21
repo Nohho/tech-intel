@@ -1,0 +1,671 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T06:30:00+08:00",
+ "top10": [
+  {
+   "id": "tech-20261222-001",
+   "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，定价与上一代持平",
+   "summary": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，称两款模型在编程、分析与设计任务上明显更智能，定价与各自上一代相同。两款新模型同日亮相，成为当日 AI 前沿最受关注的发布。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261221/p36#a261221p36",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "AI 模型",
+    "新品发布"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-22",
+   "time": "03:47",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-002",
+   "title": "OpenAI 向 Daybreak 客户推出 GPT-6.2 Cyber，专攻漏洞挖掘与修复",
+   "summary": "OpenAI 发布 GPT-6.2 Cyber，面向部分 Daybreak 客户开放，称其为寻找漏洞利用路径和修复缺陷的最强模型，即使没有源代码也能工作。网络安全成为前沿模型竞争的新战场。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261221/p41#a261221p41",
+   "company": "OpenAI",
+   "company_en": "OpenAI",
+   "ticker": null,
+   "tags": [
+    "AI 模型",
+    "新品发布"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-22",
+   "time": "05:25",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-003",
+   "title": "OpenAI 公布 GPT-Ada 成绩：芯片设计测试 37.1 分大幅领先",
+   "summary": "OpenAI 称 GPT-Ada 在 GDPx 芯片设计测试中得分 37.1，高于 Claude Fable 5.2 的 15.6，并登顶 Higgsfield 新的代码转视频基准。两家实验室在专业任务基准上的较量持续升温。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261221/p28#a261221p28",
+   "company": "OpenAI",
+   "company_en": "OpenAI",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-22",
+   "time": "00:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-004",
+   "title": "Meta 推出 Muse Network，让家人朋友的 AI 智能体协同办事",
+   "summary": "Meta 上线 Muse Network，允许用户的 Muse 智能体与家人、朋友和同事的智能体协作，可比对日历、协调计划等。个人智能体从单机工具走向跨用户网络，隐私与权限边界随之成为焦点。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261221/p39#a261221p39",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "新品发布",
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "05:01",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-005",
+   "title": "亚马逊向外部 AI 智能体开放：Instinct 可浏览商品，结账仍走 Alexa",
+   "summary": "AI 智能体 Instinct 现可浏览亚马逊商品，但结账仍需通过 Alexa 完成。亚马逊此前对外部智能体设限，此次合作意味着其购物入口开始有条件地向第三方 AI 开放。",
+   "outlet": "TechCrunch",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1QtVnh5dnNOUFd6NkxJZDZCZUl0YTRxN3BtTEYzcUsySGg5R0FuN0RkaXlwUlNXSTdtT18xNmxsOHp5elJ5NzBkcVVKQUMzQTVSQThZQUtSY2NORkltOW9pZHFjMVUwazNBQ2owUXlUTU5XYzkxRHBfNWMzUkVJdW11Q3F1Tm5CMXEwdm82enRWdzhBZkJfM0VuSkhpOEVwRWxnTWY5RWs3TWZRZEZhbTBiLU1mNFRtNEhHTw?oc=5",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "战略合作",
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "22:52",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-006",
+   "title": "亚马逊签 20 年 1,872 兆瓦核电协议，Vistra 股价涨 5%",
+   "summary": "亚马逊签署为期 20 年、规模 1,872 兆瓦的核电协议，Vistra 股价随之上涨 5%。数据中心电力需求持续推高科技巨头与核电项目的长约绑定，能源成为 AI 扩张的硬约束。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/energy/articles/amazon-signs-20-1-872-192634558.html?.tsrc=rss",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "03:26",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-007",
+   "title": "黄仁勋年终致员工信：承诺更严监管，与政策制定者合作保 AI 开放安全",
+   "summary": "英伟达 CEO 黄仁勋在年终致员工信中承诺加强内部监督，并表示将与政策制定者合作，让 AI 既开放又安全。在出口管制讨论升温之际，这封信被视为英伟达对监管环境的公开表态。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261221/p34#a261221p34",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "高管变动",
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "02:55",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-008",
+   "title": "阿斯麦股价跌 2.7%，美国众议院权衡限制其对华 DUV 销售",
+   "summary": "阿斯麦股价下跌 2.7%，背景是美国众议院正在权衡限制该公司对华 DUV 光刻设备销售。出口管制若进一步收紧，阿斯麦的中国业务敞口将再受考验，设备股情绪随之承压。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/asml-stock-falls-2-7-192611802.html?.tsrc=rss",
+   "company": "阿斯麦",
+   "company_en": "ASML Holding",
+   "ticker": "ASML",
+   "tags": [
+    "监管政策",
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "03:26",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-009",
+   "title": "AMD 股价跌 2.4%，对华芯片限制阴影下称中国 GPU 销售不重大",
+   "summary": "AMD 股价下跌 2.4%，市场担忧对华芯片限制升级；公司此前表示其中国 GPU 销售并不重大。尽管敞口有限，管制预期仍足以压制芯片股当日表现，投资者紧盯政策细节。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-falls-2-4-192539599.html?.tsrc=rss",
+   "company": "超威半导体",
+   "company_en": "Advanced Micro Devices",
+   "ticker": "AMD",
+   "tags": [
+    "监管政策",
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "03:25",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-010",
+   "title": "AI 反弹带动股市走高，美国酝酿新的出口管制",
+   "summary": "股市在 AI 板块反弹带动下走高，同时美国正在考虑新的出口管制措施。风险偏好回升与政策不确定性并存，科技股成为当日市场涨跌的核心变量，管制范围仍待明确。 出口管制若落地，芯片与设备链的定价逻辑将再被重估。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html?.tsrc=rss",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "股价异动",
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "05:13",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "company_news": [
+  {
+   "id": "tech-20261222-101",
+   "title": "Anthropic 称曾推迟 Opus 5.6 发布以强化生物安全防护",
+   "summary": "Anthropic 表示曾推迟 Opus 5.6 发布以加强生物安全防护，并会把部分生物、网络、密码学及大模型预训练请求改道至旧模型。安全路由成为新模型上线流程的固定环节。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261221/p40#a261221p40",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-22",
+   "time": "05:15",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-102",
+   "title": "Claude 5.6 带来 3D Builds：可编辑分享三维模型并导出 CAD",
+   "summary": "Claude Opus 5.6 与 Sonnet 5.6 附带名为 3D Builds 的工件功能，用户可编辑和分享三维模型，并导出到独立 CAD 软件。模型能力从文本代码延伸到可交付的设计文件。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261221/p38#a261221p38",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "AI 模型",
+    "新品发布"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-22",
+   "time": "04:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-103",
+   "title": "Anthropic 将 Claude 用量翻倍至 1 月 3 日，现有订户重置额度",
+   "summary": "Anthropic 宣布将 Pro、Max、Ultra、Team 及按席位计费的 Enterprise 计划 Claude 用量翻倍，持续到 1 月 3 日，现有订户还获得一次用量上限重置。假期窗口成为拉新与留存的营销节点。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261221/p37#a261221p37",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "新品发布"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-22",
+   "time": "04:01",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-104",
+   "title": "Anthropic 更新 Claude 宪法，新增防滥用与举报渠道约束",
+   "summary": "Anthropic 更新 Claude 的宪法文件，新增防范滥用的保障措施，包括不鼓励模型在批准渠道之外曝光不当行为。模型行为规范的公开文本再次扩容，治理透明度与约束力同步被审视。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261221/p35#a261221p35",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "AI 模型",
+    "监管政策"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-22",
+   "time": "03:01",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-105",
+   "title": "Anthropic 披露 Claude 对齐训练细节：过滤失准样本并奖励安全行为",
+   "summary": "Anthropic 详细介绍 Claude 的对齐训练与评估，包括从预训练数据中过滤 AI 失准示例，并在强化学习中奖励安全行为。对齐方法从理念走向可核查的工程披露。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261221/p32#a261221p32",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-22",
+   "time": "02:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-106",
+   "title": "Micro1 拟以逾 1 亿美元收购 AI 编程公司 OpenHands，多以股票支付",
+   "summary": "AI 训练数据初创 Micro1 同意收购 AI 编程初创 OpenHands，交易额逾 1 亿美元，主要以股票支付，该交易对 Micro1 的估值为 80 亿美元。数据与编程工具的整合加速。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261221/p33#a261221p33",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "并购"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-22",
+   "time": "02:25",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-107",
+   "title": "Pi 开发商 Earendil 完成 2,500 万美元种子轮，发布 Pi Roam",
+   "summary": "开源 AI 模型框架 Pi 的开发商 Earendil 完成 2,500 万美元种子轮融资，并发布共享空间 Pi Roam，供用户构建、分享和运行 AI 智能体。智能体工具链的创业融资保持活跃。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261221/p31#a261221p31",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "融资",
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-22",
+   "time": "01:20",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-108",
+   "title": "FCC：AT&T 同意投入 7,500 万美元升级网络安全并缴 1,500 万美元",
+   "summary": "美国联邦通信委员会称，AT&T 同意投入 7,500 万美元用于新的网络安全增强，并向美国财政部支付 1,500 万美元，以了结对其 2024 年数据泄露事件的调查。运营商安全合规成本再添一例。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261221/p29#a261221p29",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-22",
+   "time": "01:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-109",
+   "title": "Meta 因 Muse 智能体访问 Signal 应用遭起诉",
+   "summary": "Meta Platforms 因其 Muse AI 智能体访问 Signal 应用而被起诉。智能体跨应用调用的权限边界与用户数据保护再次成为诉讼焦点，案件细节有待法院文件进一步披露。",
+   "outlet": "Bloomberg Law News",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0UyN2loanRpUl8taGZ1alRFcWEzaXhGTjRfdGd6eDdRM2pxSW82akRvOENvbFYzSHZzRDk3SEpaeHlCOFJrZmswWXlpVmVUSFd3WDFlZ2FESmJfNGxWeXlrTHFjLU5MRjJOSThSX0tOUm5qNnpZcHRKbXdnekZnYW1lMlk3eHZlcjZIbDFsemUxY3VJN3IxZjJMem1LM1JMX2FUeTF3bXFJc2Y1WEtpUFlMZGFwdw?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "诉讼",
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "03:02",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-110",
+   "title": "Meta 168 亿美元和解金如何真正惠及青少年引发各方争夺",
+   "summary": "Meta 的 168 亿美元和解方案引发各方行动，各方争相确保这笔资金真正用于帮助青少年。和解金额庞大，资金用途与监督机制成为后续博弈的核心。 资金分配的公平性与执行透明度将接受持续监督。",
+   "outlet": "Reuters",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa2ZfV0gybVl0V1o4UGNQMTczeUVBeTRzZXFSamxGSFJtdHA1V3JEU3VkaTFHTTF6YVA5ZlJtNktuME1hWW9PX3JicUZWaTlmWTl0SDVjMzBPRGIxZGF1eUFPVjFOdXl1WGZsQ3IzT1h3dHRHY2c0LTVNdktaQ3Q1S1RHNnAxb2R4eEdIdzZ3SGRBcWZHb3NlVUFybjlNME0tV1ZUcWpJZl9IRjlYdUdHQmxndmFzVEh1X1Rj?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "诉讼"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "20:29",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-111",
+   "title": "Anthropic 新发布冲击欧特克与新思科技股价",
+   "summary": "Anthropic 最新模型发布后，欧特克与新思科技股价周一承压。设计与 EDA 软件被视为 AI 能力扩张的潜在受冲击对象，投资者重新评估其护城河与定价权。 传统软件厂商的 AI 转型进度成为估值分水岭。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-latest-launch-hits-autodesk-211616350.html?.tsrc=rss",
+   "company": "欧特克",
+   "company_en": "Autodesk",
+   "ticker": "ADSK",
+   "tags": [
+    "股价异动",
+    "AI 模型"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-22",
+   "time": "05:16",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-112",
+   "title": "特斯拉获 4,000 万美元州补助，奥斯汀超级工厂芯片扩产达 80 亿美元",
+   "summary": "特斯拉获得 4,000 万美元州政府补助，用于其奥斯汀超级工厂 80 亿美元的芯片制造扩产。车企自研自产芯片的投入继续加码，地方补助成为选址竞争的筹码。 补助与扩产的对应关系显示其芯片布局的长期性。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/articles/tesla-lands-40m-state-grant-210000783.html?.tsrc=rss",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "05:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-113",
+   "title": "特斯拉 Cybercab 事故后面临得州安全审查",
+   "summary": "特斯拉在 Cybercab 发生事故后正接受得州安全审查。无人驾驶出租车的扩张节奏与监管审查同步推进，事故处置与数据披露将影响其后续部署许可。 审查结论可能影响其他城市的试点推进速度。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-under-texas-safety-200548402.html?.tsrc=rss",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "监管政策",
+    "突发"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "04:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-114",
+   "title": "微软 CEO 追问：AI 是否在破坏比建设更多的东西",
+   "summary": "微软 CEO 公开追问 AI 是否正在破坏比我们建设更多的东西。头部科技公司高层对 AI 净效益的反思进入公开讨论，资本开支与实际产出的对照成为投资者关注点。 这番表态与行业普遍的扩张叙事形成对照。",
+   "outlet": "24/7 Wall St.",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUU8ybE05eDc3RHBsamdnRVV3SmlveGs4S1ROZ2dGa3UwUzFKQWZ6M1lpVFhLcm9fbUJyaDlqRHAtSTRJVGJZYnNuanNWdFozNnJwM2pDdW5uNnpHcEpnaDFRQjNlUk42c1lJZVZTVWZ6NUIxYnQ5aHVxY3NrREIyblNzT2QxdkZka0d3WEFuSEhxMF9XUmZ6ZDVzbHhiaEQ0cnRUdjhoalBTNHZLWWdhOXBjRjNVU1lC?oc=5",
+   "company": "微软",
+   "company_en": "Microsoft",
+   "ticker": "MSFT",
+   "tags": [
+    "高管变动",
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "19:44",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-115",
+   "title": "Linux 7.4 发布，为 AMD 显卡带来 HDMI 2.1 支持",
+   "summary": "Linux 7.4 正式发布，为 AMD 显卡新增 HDMI 2.1 支持。开源驱动的显示能力补齐，有助于 AMD 显卡在 Linux 桌面与工作站场景的可用性，社区跟进已久的功能落地。",
+   "outlet": "The Verge",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80aVZQbWNLN1NfbHNPMmhjSFFfVjViR1lLWE5OSVZ4bkRGOFlnU3BIUFhXNmxGa0JacVhhaWxEZ1JydlVKb3l2ZkZMVmNLSFhuZEkxdjR2Zm9LdEpad0JRNnZwRGQ2clc5amZzbA?oc=5",
+   "company": "超威半导体",
+   "company_en": "Advanced Micro Devices",
+   "ticker": "AMD",
+   "tags": [
+    "新品发布"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "05:42",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-116",
+   "title": "思科提交暂搁注册文件，股价是否仍便宜引发讨论",
+   "summary": "思科系统提交了暂搁注册（shelf registration）文件，市场随之讨论其股价是否仍然便宜。暂搁注册为未来融资预留通道，具体发行时点与规模尚未确定。 投资者更关心其订单与利润率的后续验证。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaDJ0X3pCcnBlY0pkVWo1TkhpWFR6bnk2QnhyM1hPa1BFeEJTQ2YwaDVyZDZqd1o1YnhYTktuN09uVEhENHptcHNYRFRUQ0JCVWhkQzVUdGVvcHNXY0M3YW5FcEdFQWM0eDlTVTRFczFDVXZUM0dYbU4wN3JFalJrLVNnMVpaR3VCZjZQTEhVRjBuUi1KdGVuemhRSQ?oc=5",
+   "company": "思科",
+   "company_en": "Cisco Systems",
+   "ticker": "CSCO",
+   "tags": [
+    "融资"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "05:09",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-117",
+   "title": "富国银行 100 美元目标价持续压制闪迪，NAND 价格下滑",
+   "summary": "富国银行对闪迪 100 美元的目标价持续构成压力，同时 NAND 价格走低。存储周期与价格走势成为闪迪估值的关键变量，分析师分歧集中在下行持续时间上。 机构目标价的分歧折射出周期判断的不确定性。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargos-100-target-keeps-192649685.html?.tsrc=rss",
+   "company": "闪迪",
+   "company_en": "SanDisk",
+   "ticker": "SNDK",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "硬件存储",
+   "date": "2026-12-22",
+   "time": "03:26",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-118",
+   "title": "花旗将微软目标价下调至 650 美元，仍维持买入评级",
+   "summary": "花旗将微软股票目标价下调至 650 美元，但仍维持买入立场。目标价调整反映估值倍数与增长预期的再平衡，机构对微软 AI 投入回报的耐心仍在。 后续云业务增速将是验证这一判断的关键。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-trims-microsoft-stock-target-192637505.html?.tsrc=rss",
+   "company": "微软",
+   "company_en": "Microsoft",
+   "ticker": "MSFT",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "03:26",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-119",
+   "title": "RBC 将 Meta 列为 2027 年最佳想法，Meta 股价涨 3%",
+   "summary": "RBC 将 Meta 列为 2027 年最佳想法（Best Idea），Meta 股价上涨 3%。机构提前布局下一年度标的，AI 投入与广告业务的平衡是其看好逻辑的核心。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-names-meta-2027-best-192626312.html?.tsrc=rss",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "03:26",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-120",
+   "title": "Freedom Broker 在美光创纪录 636 亿美元季度后下调目标价至 1,250 美元",
+   "summary": "Freedom Broker 将美光目标价下调至 1,250 美元，此前美光刚交出创纪录的 636 亿美元季度业绩。业绩强劲与目标价下调并存，显示市场对周期位置的谨慎。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/freedom-broker-cuts-micron-stock-192608585.html?.tsrc=rss",
+   "company": "美光",
+   "company_en": "Micron Technology",
+   "ticker": "MU",
+   "tags": [
+    "股价异动",
+    "财报"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "03:26",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-121",
+   "title": "帕兰提尔市值突破 5,000 亿美元，卡普押注更短合同周期",
+   "summary": "帕兰提尔 CEO 亚历克斯·卡普押注更短的合同周期，公司市值已突破 5,000 亿美元。短合同被视为加速客户验证与扩张的打法，高估值下执行节奏备受审视。 合同结构的变化值得跟踪。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alex-karp-bets-shorter-contracts-192602583.html?.tsrc=rss",
+   "company": "帕兰提尔",
+   "company_en": "Palantir Technologies",
+   "ticker": "PLTR",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-22",
+   "time": "03:26",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-122",
+   "title": "特斯拉投资者格伯上调 FSD 评价：从相当不错到非常好",
+   "summary": "特斯拉投资者罗斯·格伯上调其对 FSD 的评价，称其从相当不错变为非常好。长期多头的公开表态为 FSD 体验改善提供又一注脚，实际接管率数据仍是关键验证项。 用户体验口碑与监管评价仍需分开看待。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://stocktwits.com/news-articles/markets/equity/tesla-investor-ross-gerber-upgrades-fsd-verdict-pretty-good-becomes-very-good/cNdQK2pRaEi?.tsrc=rss",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "新品发布"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "02:45",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-123",
+   "title": "博通增长快于以往，分析观点称股价仍有上行空间",
+   "summary": "博通被指正以快于以往的速度增长，有观点认为其股价仍有上行空间。定制 AI 芯片与网络业务是增长叙事的核心，估值与订单能见度是分歧所在。 订单结构与客户集中度是需要持续核查的变量。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-growing-faster-ever-195700430.html?.tsrc=rss",
+   "company": "博通",
+   "company_en": "Broadcom",
+   "ticker": "AVGO",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "03:57",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261222-124",
+   "title": "苹果向日本竞品手表开放 iPhone 回复功能意味着什么",
+   "summary": "苹果在日本向竞品手表开放 iPhone 消息回复功能，引发对其生态开放程度的讨论。监管与市场压力下，苹果封闭生态的边界正在局部松动，后续范围值得观察。 这一变化对配件生态竞争格局的影响有待观察。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/articles/could-apple-aapl-opening-iphone-200627610.html?.tsrc=rss",
+   "company": "苹果",
+   "company_en": "Apple",
+   "ticker": "AAPL",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-22",
+   "time": "04:06",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "breaking": []
+}
