@@ -6,6 +6,46 @@
 <description>每日科技情报：领袖头条 Top 10 + 公司动态 40 条(含 AI 前沿)</description>
 <language>zh-CN</language>
 <item>
+<title>2026-12-22 | Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，定价与上一代持平</title>
+<link>https://nohho.github.io/tech-intel/#date=2026-12-22</link>
+<guid>https://nohho.github.io/tech-intel/#date=2026-12-22</guid>
+<pubDate>2026-12-22</pubDate>
+<description>领袖头条Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，定价与上一代持平
+领袖头条OpenAI 向 Daybreak 客户推出 GPT-6.2 Cyber，专攻漏洞挖掘与修复
+领袖头条OpenAI 公布 GPT-Ada 成绩：芯片设计测试 37.1 分大幅领先
+领袖头条Meta 推出 Muse Network，让家人朋友的 AI 智能体协同办事
+领袖头条亚马逊向外部 AI 智能体开放：Instinct 可浏览商品，结账仍走 Alexa
+领袖头条亚马逊签 20 年 1,872 兆瓦核电协议，Vistra 股价涨 5%
+领袖头条黄仁勋年终致员工信：承诺更严监管，与政策制定者合作保 AI 开放安全
+领袖头条阿斯麦股价跌 2.7%，美国众议院权衡限制其对华 DUV 销售
+领袖头条AMD 股价跌 2.4%，对华芯片限制阴影下称中国 GPU 销售不重大
+领袖头条AI 反弹带动股市走高，美国酝酿新的出口管制
+公司动态Anthropic 称曾推迟 Opus 5.6 发布以强化生物安全防护
+公司动态Claude 5.6 带来 3D Builds：可编辑分享三维模型并导出 CAD
+公司动态Anthropic 将 Claude 用量翻倍至 1 月 3 日，现有订户重置额度
+公司动态Anthropic 更新 Claude 宪法，新增防滥用与举报渠道约束
+公司动态Anthropic 披露 Claude 对齐训练细节：过滤失准样本并奖励安全行为
+公司动态Micro1 拟以逾 1 亿美元收购 AI 编程公司 OpenHands，多以股票支付
+公司动态Pi 开发商 Earendil 完成 2,500 万美元种子轮，发布 Pi Roam
+公司动态FCC：AT&amp;T 同意投入 7,500 万美元升级网络安全并缴 1,500 万美元
+公司动态Meta 因 Muse 智能体访问 Signal 应用遭起诉
+公司动态Meta 168 亿美元和解金如何真正惠及青少年引发各方争夺
+公司动态Anthropic 新发布冲击欧特克与新思科技股价
+公司动态特斯拉获 4,000 万美元州补助，奥斯汀超级工厂芯片扩产达 80 亿美元
+公司动态特斯拉 Cybercab 事故后面临得州安全审查
+公司动态微软 CEO 追问：AI 是否在破坏比建设更多的东西
+公司动态Linux 7.4 发布，为 AMD 显卡带来 HDMI 2.1 支持
+公司动态思科提交暂搁注册文件，股价是否仍便宜引发讨论
+公司动态富国银行 100 美元目标价持续压制闪迪，NAND 价格下滑
+公司动态花旗将微软目标价下调至 650 美元，仍维持买入评级
+公司动态RBC 将 Meta 列为 2027 年最佳想法，Meta 股价涨 3%
+公司动态Freedom Broker 在美光创纪录 636 亿美元季度后下调目标价至 1,250 美元
+公司动态帕兰提尔市值突破 5,000 亿美元，卡普押注更短合同周期
+公司动态特斯拉投资者格伯上调 FSD 评价：从相当不错到非常好
+公司动态博通增长快于以往，分析观点称股价仍有上行空间
+公司动态苹果向日本竞品手表开放 iPhone 回复功能意味着什么</description>
+</item>
+<item>
 <title>2026-12-21 | 美国参议院通过芯片出口一揽子法案，众议院预计周一表决</title>
 <link>https://nohho.github.io/tech-intel/#date=2026-12-21</link>
 <guid>https://nohho.github.io/tech-intel/#date=2026-12-21</guid>
@@ -1168,38 +1208,6 @@
 公司动态AI 让工业设备网络攻击策划加速
 公司动态芯片走私案关键人物李明被曝牵涉其中
 公司动态印度初创转售 DeepSeek 接入，谋求主权 AI</description>
-</item>
-<item>
-<title>2026-11-22 | 纳指100周跌10.4%，创六年多最差单周</title>
-<link>https://nohho.github.io/tech-intel/#date=2026-11-22</link>
-<guid>https://nohho.github.io/tech-intel/#date=2026-11-22</guid>
-<pubDate>2026-11-22</pubDate>
-<description>领袖头条纳指100周跌10.4%，创六年多最差单周
-领袖头条路透独家：美国证交会调查英伟达会计操作
-领袖头条亚马逊接近75亿美元收购AI初创Decart
-领袖头条美国批准向中国企业出售英伟达与AMD芯片
-领袖头条美国出口新规扩大至消费级系统芯片
-领袖头条FBI调查国家犯罪数据库疑似遭入侵
-领袖头条孙正义曾探讨1万亿美元收购SK海力士
-领袖头条Wonder拟出售Grubhub，2024年6.5亿美元买入
-领袖头条金丝雀测试：AI路由器隐私承诺常被打破
-领袖头条英伟达芯片疑经壳公司网络流向中国
-公司动态AMD数据中心销售额同比跃升97%
-公司动态做空者质疑中国业务，AMD股价下滑
-公司动态特斯拉FSD V15开始推送，下月大范围铺开
-公司动态特斯拉赢得曼尼托巴电动汽车补贴诉讼
-公司动态特斯拉三年涨47%后估值显高
-公司动态华尔街热议黄仁勋下一步：英特尔与SpaceX
-公司动态Meta智能眼镜伴侣设备Muse Charm定价300美元
-公司动态Meta AI助手Muse被曝混淆对话或泄露隐私
-公司动态Meta重新评估2030气候目标，AI排放跃升45%
-公司动态Alphabet接近848亿美元融资，权衡30亿美元和解
-公司动态AI辅助证明纳维-斯托克斯方程爆破问题
-公司动态甲骨文称已为OpenAI基建合同落实融资
-公司动态谷歌2027年1月起全球推行安卓应用验证
-公司动态亚马逊：纽约配送法案或让每户年增664美元
-公司动态印度国大党警告就Meta发起更多抗议
-公司动态Cathie Wood逆势加仓英伟达、特斯拉与AMD</description>
 </item>
 </channel>
 </rss>
