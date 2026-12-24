@@ -1,0 +1,703 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T06:30:00+08:00",
+ "top10": [
+  {
+   "id": "tech-20261225-001",
+   "title": "特朗普称将签署芯片出口管制法案，国会此前全票通过",
+   "summary": "特朗普表示将签署国会一致通过的芯片出口管制法案，尽管他本人认为该法案可能带来诸多问题。法案落地意味着对华芯片出口限制从行政措施进一步走向成文立法，英伟达等厂商的对华销售边界将更受约束。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p21#a261224p21",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "02:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-002",
+   "title": "荷兰法院下令 Meta 立即停售智能眼镜，违者每日罚 10 万欧元",
+   "summary": "荷兰法院裁定 Meta 须立即停止在荷兰销售其智能眼镜，理由是隐蔽拍摄带来的隐私风险，违者面临每日 10 万欧元罚款。智能眼镜的摄像头与隐私争议正从舆论批评升级为实际禁售，欧洲监管态度值得关注。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p16#a261224p16",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "监管政策",
+    "诉讼"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "20:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-003",
+   "title": "纽约州签署大型数据中心限制法，成全美最严规则之一",
+   "summary": "纽约州州长霍楚尔签署法律，限制大型数据中心在该州的发展，形成全美最严格的数据中心规则之一。AI 算力扩张与地方电力、土地约束的冲突正在州层面立法化，超大规模厂商的选址成本可能随之上升。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p23#a261224p23",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "03:55",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-004",
+   "title": "黑客用 AI 智能体攻击 51 家美国政府机构，攻破三家防务供应商",
+   "summary": "SOCRadar 报告称，黑客借助 AI 智能体、主要通过开源工具 ARTEX，攻击或刺探了 51 家美国政府机构，并攻入三家防务供应商。AI 智能体被用于自动化攻击的规模化案例，正在把网络防御的压力推向新阶段。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p24#a261224p24",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-25",
+   "time": "04:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-005",
+   "title": "苹果重夺全球市值最高公司宝座，再度逼近 5 万亿美元",
+   "summary": "苹果重新成为全球市值最高的公司，市值再度逼近 5 万亿美元。在 AI 叙事主导估值的一年里，苹果凭借硬件基本盘与回购支撑守住榜首，其 AI 业务的兑现节奏仍是市场定价的关键变量。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss",
+   "company": "苹果",
+   "company_en": "Apple",
+   "ticker": "AAPL",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "02:24",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-006",
+   "title": "特斯拉首辆 Cybercab 交付私人买家，售价 29,990 美元",
+   "summary": "特斯拉将首辆 Cybercab 交付给私人客户，售价 29,990 美元。无方向盘的专用自动驾驶车型从发布走向真实交付，标志着特斯拉自动驾驶商业化进入新阶段，后续量产与运营数据将决定其成色。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-29-990-173834283.html?.tsrc=rss",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "新品发布"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "01:38",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-007",
+   "title": "字节跳动 Seed 负责人吴永辉据报离职，CEO 已亲自接管",
+   "summary": "消息称，2025 年从 DeepMind 加入字节跳动的吴永辉正在离职，此前他已被字节跳动 CEO 取代，不再担任 AI 部门 Seed 负责人。Seed 领导层变动发生在国产大模型竞争加剧之际，字节的 AI 组织路线值得观察。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p17#a261224p17",
+   "company": "字节跳动",
+   "company_en": "ByteDance",
+   "ticker": null,
+   "tags": [
+    "高管变动",
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-25",
+   "time": "21:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-008",
+   "title": "美光完成 2 亿美元 Wolfspeed 投资，股价随之上扬",
+   "summary": "美光完成对 Wolfspeed 的 2 亿美元投资，取得其 9.6% 股权，公司股价随之上涨。存储巨头入股碳化硅厂商，显示 AI 数据中心电力与功率半导体环节正成为大厂布局的新焦点。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-rises-completing-200-173744764.html?.tsrc=rss",
+   "company": "美光",
+   "company_en": "Micron Technology",
+   "ticker": "MU",
+   "tags": [
+    "并购",
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "01:37",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-009",
+   "title": "芯片与硬件厂商回购创纪录：9 月底累计达 1,405 亿美元",
+   "summary": "德意志银行数据称，乘数据中心热潮的芯片、硬件与工程类企业股票回购到 9 月底已达 1,405 亿美元，超过 2023 年水平的四倍。AI 资本开支与股东回报同时放大，现金流的分配方式成为行业新看点。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p12#a261224p12",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "财报"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-25",
+   "time": "15:55",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-010",
+   "title": "OpenAI 更新能力指标：2026 年内部模型能力分提升 22 分",
+   "summary": "OpenAI 更新其综合能力指标 ECI，新增七个内部模型，显示 2026 年能力分数提升 22 分，高于 2025 年约 9 分的增幅。公司用自有指标对外呈现模型进步速度，前沿模型的能力爬坡并未明显放缓。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p15#a261224p15",
+   "company": "OpenAI",
+   "company_en": "OpenAI",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-25",
+   "time": "19:30",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "company_news": [
+  {
+   "id": "tech-20261225-101",
+   "title": "五角大楼发布网络战略，拟以“网络效应即服务”引入私人承包商",
+   "summary": "五角大楼发布新的网络战略，计划通过“网络效应即服务”的模式，让私人承包商更深度参与其网络攻击行动。军方网络能力外包化提速，网络安全厂商的政府业务空间可能随之扩大。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p22#a261224p22",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-25",
+   "time": "03:25",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-102",
+   "title": "美国议员酝酿 2027 年两党芯片法案，无视贸易战与稀土警告",
+   "summary": "美国议员正在为 2027 年准备两党芯片法案，尽管特朗普警告此类法案可能引发贸易战，中国也威胁切断稀土供应。出口管制立法化趋势延续，芯片供应链的地缘风险仍在累积。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p18#a261224p18",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-25",
+   "time": "22:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-103",
+   "title": "苹果修复 iOS 零日漏洞，可能曾被用于定向攻击",
+   "summary": "苹果修复 iOS 的 MobileBackup 零日漏洞，该漏洞可能已被用于定向攻击，同时修补了 Private Relay 的 IP 泄漏与 BoringSSL 流量拦截问题。iPhone 仍是高价值定向攻击目标。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p20#a261224p20",
+   "company": "苹果",
+   "company_en": "Apple",
+   "ticker": "AAPL",
+   "tags": [
+    "突发"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "01:15",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-104",
+   "title": "OpenAI 分享 17 个智能体在自建 3D 游戏中办集体婚礼的细节",
+   "summary": "OpenAI 分享了其 17 个 EIM-1 智能体在自建 3D 游戏中举行集体婚礼的细节与图片，现场有歌剧演出，嘉宾包括公司首席科学家。多智能体在虚拟环境中的自发行为展示，仍是观察智能体能力的窗口。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p19#a261224p19",
+   "company": "OpenAI",
+   "company_en": "OpenAI",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-25",
+   "time": "00:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-105",
+   "title": "Pangram 发布 4.2 版，强化对 GPT-6.3 Astra 等前沿模型的检测",
+   "summary": "Pangram 发布 Pangram 4.2，提升了对 GPT-6.3 Astra 等前沿 AI 模型的检测能力，称这类模型的创意写作风格已有显著不同。AI 文本检测与生成模型之间的攻防，正在随新一代模型同步升级。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p14#a261224p14",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-25",
+   "time": "19:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-106",
+   "title": "2026 年逾 200 万散户用上券商 AI 工具，AI 用户交易频次高数十倍",
+   "summary": "分析称 2026 年 Robinhood、SoFi、Webull 与 eToro 合计逾 200 万客户用了其 AI 工具，约占总用户 6%；eToro 称 AI 用户交易频次是普通用户的 30 至 50 倍。AI 助手正深度嵌入散户交易。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p13#a261224p13",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-25",
+   "time": "18:20",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-107",
+   "title": "亚马逊雪藏 4,500 万美元讽刺奥特曼的电影，CEO 观看后决定放弃发行",
+   "summary": "报道称，亚马逊在 CEO 安迪·贾西观看批评 Sam Altman 的 4,500 万美元电影《Artificial》后，与影业负责人讨论将其雪藏，最终该片被放弃发行。亚马逊与 OpenAI 的商业关系，让内容决策也带上了利益考量。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p11#a261224p11",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "突发"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "15:40",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-108",
+   "title": "数学教授与 Anthropic 合作，用 Lean 形式化量子拓扑并规模化审计证明",
+   "summary": "一位数学教授详细介绍了与 Anthropic 的合作：用 Lean 编程语言形式化量子拓扑，并构建可规模化测试与审计证明的工具。AI 辅助形式化数学的进展，正在成为前沿实验室展示推理能力的试验场。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p10#a261224p10",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "AI 模型",
+    "战略合作"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-25",
+   "time": "15:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-109",
+   "title": "待办应用 Things 现已支持 ChatGPT 与 Claude",
+   "summary": "热门待办事项应用 Things 现已可与 ChatGPT 和 Claude 配合使用。主流效率工具接入大模型助手已成标配，AI 入口之争正从聊天框延伸到用户日常使用的每一个应用。",
+   "outlet": "TechCrunch",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmRkbEJLUTFXVmRzY3hiejM5QWt4N3JxdEVKWWpYVXVmWEU2LXBxdnZ5OTdkeFZ3bE03Rl84b3d3cUFfS2hkR3c0YlVTTHBYbWN2MmFFQ3pYM0lwY01EWnpsT1lhYkNScjIyeklzbkYzSnEwWkVldm52YTRwcmc5eTJvcVRkWktJRFp3dkFEYVhfMXJBcEpIVw?oc=5",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "新品发布",
+    "AI 模型"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-25",
+   "time": "23:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-110",
+   "title": "Meta 员工早知 AI 答案可能“把流量从出版商处引走”",
+   "summary": "报道称，Meta 员工曾意识到其 AI 答案可能把流量从出版商处引走。AI 搜索与问答对内容生态的流量再分配，仍是平台与出版商之间未解的利益冲突，出版商的议价空间持续承压。",
+   "outlet": "The Verge",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbXJzdk00M3JIVF9XZnhFNVl3OHZPbmotWEV0SXBIQkVpNWlVa2pyaDdKOUd6a2ZTLWpnQTZPZHBZWDB0anRSR21OT3VxTDd1N0FFYmQ0Nm9id2RRVEkxNnVhQ29pY1ktcTRKekY3VzhUQnBxcE5nYmdxdlFTdTNKYVBzVGJUVEF2ME12SUNmdEZXQUFZRDRtSzY4dmtXWEpmMXpMZ0JB?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "21:08",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-111",
+   "title": "分析师称特斯拉与 SpaceX 合并谈判或在新年后重启，股价一周涨 9%",
+   "summary": "Future Fund 的 Gary Black 表示，特斯拉与 SpaceX 的合并谈判可能在新年后重启；特斯拉股价一周内已上涨 9%。马斯克旗下公司整合的猜想再次升温，但目前仍停留在分析师观点层面。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnhwR2tmeFNxd0V4SkhCRmN4aVZvLXJ4ZE1YQ2t1QTFXLTFwdXdEZ1hBZmFWeGpmWFZpN195a2V0aFgxUF91aDB1RE9FS3ZLRTNvTjZPXzR6VVk2S2FnVTh1cF9xVjhXTk91QV9LQ2JOTzg5dHY1aDR4VFJ4a1ZfakFvMXhtNG1kMm51ZDJha0NyZmp4VEVz?oc=5",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "并购",
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "01:55",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-112",
+   "title": "分析师称苹果是“AI 高速公路收费站”，预计股价还有 17% 上行空间",
+   "summary": "一位头部分析师将苹果称为“AI 高速公路上的收费站”，预计其股价还有 17% 上行空间。市场对苹果 AI 变现路径的定价，仍建立在装机量与服务生态的收费逻辑之上。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html?.tsrc=rss",
+   "company": "苹果",
+   "company_en": "Apple",
+   "ticker": "AAPL",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "04:04",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-113",
+   "title": "Tigress 下调英伟达目标价至 360 美元，仍高出现价 152%",
+   "summary": "Tigress 将英伟达目标价下调至 360 美元，但该目标仍高出现价 152%。在股价大幅上涨后，分析师目标价的调整幅度与乐观程度，成为观察市场预期温度的指标。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tigress-cuts-nvidia-stock-target-191820214.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "03:18",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-114",
+   "title": "美满电子获后量子安全批准，投资逻辑或随之改变",
+   "summary": "美满电子获得后量子安全方面的批准，报道认为这可能改变市场对其股票的投资判断。数据中心互连芯片之外，后量子加密正成为半导体厂商面向 AI 与云客户的新卖点。这一批准也为其后续产品线打开了新的合规卖点。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdVdWeFlhWDJTeVl1d3lXaHBzMl9qWUJYOXRubkE4a3BvN3RlUTcyLVUyZXI3NTRPcmFjWWE0eTZoZnBrQ2J3OUhEblo4NVpVSEsxZkhJM1NrczlxdWh4RlBsT0NoeThWTHpyaV9kcy0tcWwyeDFmckN0UUREaXhBbFpYTGZ5bDZ2Rmk5YVRxZVl4M2pzZzF6aHhlMFJUN0dxbEZF?oc=5",
+   "company": "美满电子",
+   "company_en": "Marvell Technology",
+   "ticker": "MRVL",
+   "tags": [
+    "新品发布"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-25",
+   "time": "02:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-115",
+   "title": "AI 商业工具被指可能成为奥多比的变局因素",
+   "summary": "报道认为 AI 商业工具可能成为奥多比的变局因素。创意软件巨头在生成式 AI 冲击下，正试图把 AI 能力转化为面向商业客户的新收入来源，以对冲传统订阅增长的放缓。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html?.tsrc=rss",
+   "company": "奥多比",
+   "company_en": "Adobe",
+   "ticker": "ADBE",
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-25",
+   "time": "02:09",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-116",
+   "title": "安谋版税收入增长能否开启新一轮扩张",
+   "summary": "报道探讨安谋的版税收入增长能否开启新一轮扩张阶段。AI 设备对高性能 CPU 的需求提升了单芯片版税价值，安谋的授权模式正面临量价齐升的窗口期。版税率与出货结构的双重变化，是其后续财报的看点。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html?.tsrc=rss",
+   "company": "安谋",
+   "company_en": "Arm Holdings",
+   "ticker": "ARM",
+   "tags": [
+    "财报"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-25",
+   "time": "01:57",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-117",
+   "title": "迈克尔·伯里买入博通，称其为 AI 领域的“天然赢家”",
+   "summary": "迈克尔·伯里买入博通股票，称其为 AI 领域的“天然赢家”。知名空头转而做多定制 AI 芯片龙头，显示资金对 AI 基础设施第二梯队的定价正在发生变化。这一仓位变化与他此前做空 AI 概念股的立场形成对照。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-buys-broadcom-stock-173700473.html?.tsrc=rss",
+   "company": "博通",
+   "company_en": "Broadcom",
+   "ticker": "AVGO",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "01:37",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-118",
+   "title": "丹·艾夫斯看多 Alphabet 至 400 美元，押注谷歌 AI 芯片业务起飞",
+   "summary": "丹·艾夫斯预计 Alphabet 股价可达 400 美元，理由是谷歌的 AI 芯片业务正在起飞，并称该股还有约 38% 上行空间。自研 TPU 对外扩张，成为谷歌估值叙事的新支点。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-dan-ives-sees-173821249.html?.tsrc=rss",
+   "company": "Alphabet",
+   "company_en": "Alphabet",
+   "ticker": "GOOGL",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "01:38",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-119",
+   "title": "亚马逊与 Uber 在纽约配送规则上获得法律救济",
+   "summary": "亚马逊与 Uber 在纽约市配送规则方面获得法律救济。平台型公司与地方监管的博弈持续，配送成本与合规负担的走向，直接影响其在纽约的业务模型与利润率。地方规则的反复，也增加了平台在全美复制模式的难度。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/economy/policy/articles/amazon-uber-legal-relief-over-173841454.html?.tsrc=rss",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "监管政策",
+    "诉讼"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "01:38",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-120",
+   "title": "美满电子 61 亿美元数据中心业务助推 AI 增长",
+   "summary": "报道称美满电子 61 亿美元的数据中心业务正在助推其 AI 相关增长。定制芯片与互连产品是其切入 AI 基础设施的主要抓手，数据中心已成为公司增长的核心引擎。数据中心收入占比的提升，正在改变公司的估值框架。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/marvells-6-1-billion-data-173727448.html?.tsrc=rss",
+   "company": "美满电子",
+   "company_en": "Marvell Technology",
+   "ticker": "MRVL",
+   "tags": [
+    "财报",
+    "AI 模型"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-25",
+   "time": "01:37",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-121",
+   "title": "网络安全 ETF 创新高，飞塔与 Palo Alto Networks 股价攀至峰值",
+   "summary": "CIBR、HACK、BUG 等网络安全 ETF 创下历史新高，飞塔与 Palo Alto Networks 股价也攀至新峰。AI 驱动的攻击威胁与企业安全预算增长，共同推高了网络安全板块估值。",
+   "outlet": "Stocktwits",
+   "first_party": false,
+   "url": "https://stocktwits.com/news-articles/markets/equity/cibr-hack-bug-hit-record-highs-as-cybersecurity-rally-gains-steam-ftnt-panw-scale-new-peaks/cNdlGNvRaJN?.tsrc=rss",
+   "company": "Palo Alto Networks",
+   "company_en": "Palo Alto Networks",
+   "ticker": "PANW",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-25",
+   "time": "01:33",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-122",
+   "title": "伯里再次做空帕兰提尔，称其 5,000 亿美元市值“可笑”",
+   "summary": "迈克尔·伯里再次做空帕兰提尔，称其 5,000 亿美元的估值“可笑”。帕兰提尔的高估值与政府合同驱动的增长模式，仍是多空双方争论的焦点。合同续约与商业客户扩张，是多头回应的主要依据。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorts-palantir-stock-172824750.html?.tsrc=rss",
+   "company": "帕兰提尔",
+   "company_en": "Palantir Technologies",
+   "ticker": "PLTR",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-25",
+   "time": "01:28",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-123",
+   "title": "新 AI 芯片出口限制出台后，投资者如何看待高通",
+   "summary": "报道梳理了新的 AI 芯片出口限制出台后投资者对高通股票的反应。出口管制边界每收紧一分，依赖中国市场的芯片厂商就要重新评估其收入敞口。手机与汽车芯片的中国敞口，是投资者测算的重点。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-qualcomm-stock-ai-170839801.html?.tsrc=rss",
+   "company": "高通",
+   "company_en": "Qualcomm",
+   "ticker": "QCOM",
+   "tags": [
+    "监管政策",
+    "股价异动"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-25",
+   "time": "01:08",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-124",
+   "title": "新加坡将起诉涉英伟达芯片调查的公司；SpaceX 取消乌克兰星链限速",
+   "summary": "报道称新加坡将对英伟达芯片调查中涉及的一家公司提出指控；同时 SpaceX 取消了乌克兰的星链速度上限。芯片转运调查进入司法程序，出口管制执行力度正在加强。两条消息同日出现，凸显科技地缘议题的密度。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-singapore-charge-165412742.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "00:54",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-125",
+   "title": "博通最新评级上调揭示其被忽视的优势",
+   "summary": "报道称博通最新一次评级上调揭示了其一项被市场忽视的优势。定制 AI 芯片与基础设施软件的组合，让博通在 AI 资本开支周期中占据独特位置。软件业务的现金流稳定性，是其抗周期叙事的一部分。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/broadcoms-latest-upgrade-reveals-overlooked-164821112.html?.tsrc=rss",
+   "company": "博通",
+   "company_en": "Broadcom",
+   "ticker": "AVGO",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-25",
+   "time": "00:48",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261225-126",
+   "title": "Meta 的 Muse 集成让 Shopify 在智能体商务基础设施上领先亚马逊",
+   "summary": "报道称 Meta 的 Muse 集成使 Shopify 在智能体商务基础设施方面领先于亚马逊。AI 智能体代购的入口之争，正在重塑电商平台与社交平台的合作关系。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-muse-integration-positions-shopify-164717724.html?.tsrc=rss",
+   "company": "Shopify",
+   "company_en": "Shopify",
+   "ticker": "SHOP",
+   "tags": [
+    "AI 模型",
+    "战略合作"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-25",
+   "time": "00:47",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "breaking": []
+}
