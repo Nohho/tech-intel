@@ -1,0 +1,636 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T06:30:00+08:00",
+ "top10": [
+  {
+   "id": "tech-20261226-001",
+   "title": "中国警告：特朗普若签署芯片管制法案，将采取坚决反制",
+   "summary": "中国方面警告称，若特朗普签署新的芯片出口管制法案，中方将采取“坚决反制措施”；特朗普此前淡化风险，称中美关系良好。法案一旦落地，英伟达等厂商对华销售的政策不确定性将进一步上升。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261225/p8#a261225p8",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-26",
+   "time": "22:20",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-002",
+   "title": "亚马逊向外部 AI 购物助手敞开大门，尽管广告收入面临威胁",
+   "summary": "据《金融时报》报道，亚马逊正与 OpenAI、Meta 的 AI 智能体洽谈接入，允许外部购物助手进入其平台，尽管这可能冲击自身广告收入。亚马逊内部对 Meta 的数据共享与抽佣前景仍存戒心。",
+   "outlet": "Financial Times",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2V3dFVxalBoRlRNM3Faa1MtZ0NlRUNZMW1QaS10MGd2SDAxR3dHYTM5VGlPcFpyVEc0RkdVZFpGLVJ5dUN1dTR3MG9STkJmX25ndW56TkxYTDdzaWtFYUJILWRQcml2bDJKZldpaTh1T1dnQTB4VjNSM3RjWFc2enZ2MXc?oc=5",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-003",
+   "title": "超微：英伟达最老客户之一，正成为其最大负担之一",
+   "summary": "《纽约时报》梳理了超微与英伟达的关系：这家英伟达最早、最大的客户之一，如今被美国指控协助向中国走私芯片。供应商合规风险正从贸易问题演变为英伟达自身的声誉与监管负担。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261225/p1#a261225p1",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-26",
+   "time": "13:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-004",
+   "title": "中国人形机器人显泡沫迹象：2026 年预计出货超 5 万台，近 30 家公司两年内关闭",
+   "summary": "《金融时报》称，中国人形机器人行业 2026 年预计出货超过 5 万台，但已显现泡沫迹象，过去两年近 30 家公司关闭。产能与订单的真实需求匹配度，成为赛道降温与否的关键。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261225/p11#a261225p11",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "机器人",
+   "date": "2026-12-26",
+   "time": "01:25",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-005",
+   "title": "软银据报暂停 SB Energy 上市计划，俄亥俄 5,000 亿美元数据中心存变数",
+   "summary": "据彭博社报道，软银已暂停 SB Energy 的上市计划，高管正在研究备选方案，以防其俄亥俄州 5,000 亿美元数据中心项目进度落后。超大算力基建的融资与交付节奏再受考验。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261224/p27#a261224p27",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "融资"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-26",
+   "time": "11:50",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-006",
+   "title": "阿斯麦警告：美国新出口管制可能加剧全球芯片短缺",
+   "summary": "阿斯麦警告称，美国新的出口管制措施可能使全球芯片短缺进一步恶化。光刻设备龙头的表态显示，管制影响正从受限市场外溢到全球供应链的产能规划。设备交付周期与客户扩产计划都可能因此被重新排期。",
+   "outlet": "Bloomberg.com",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWVSV25hQXRLWURZdk5GUUZETGVxdFplbDRlZXV3dy0yd0JpTm5IcjAzcUFKYzBaQzJfYy1PaG9lOHFZaEhuVjNiOUp3YTVUMUkxYjQ5ekROTU1NSGpxMDdhMW5sUlF0U05fQnlDODdoQmpuNG5nYkNqdDE0aWRMdkRxaEoxampCbFBPN0VCX0JCMUxNZ2RvVGFHQnMydFktVm1EZHVtMVFId2U0aXlLZjJSc1M?oc=5",
+   "company": "阿斯麦",
+   "company_en": "ASML Holding",
+   "ticker": "ASML",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-26",
+   "time": "19:46",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-007",
+   "title": "OpenAI CEO 呼吁设立联邦机构，保护公众免受 AI 风险",
+   "summary": "OpenAI 首席执行官呼吁设立一个联邦机构，专门保护公众免受人工智能带来的风险。头部实验室主动要求联邦层面的监管框架，显示行业对规则真空的态度正在转变。这也是头部实验室罕见地公开要求政府介入自身行业治理。",
+   "outlet": "ABC News - Breaking News, Latest News and Videos",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lM3Yzb0FVbnBXOE1EeE1pcy11b05vMVFnRThYbHVZTkdyRnh6dC1hNGZsRTZiXzBBQ3BwV3R4SktwckMydWl3T2hhMWI?oc=5",
+   "company": "OpenAI",
+   "company_en": "OpenAI",
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-26",
+   "time": "05:07",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-008",
+   "title": "教皇利奥十四世圣诞布道警告 AI 风险",
+   "summary": "教皇利奥十四世在圣诞布道中警告人工智能的风险，批评“将人类生活置于经济利益与权力追逐之下”的倾向。AI 治理议题正从技术与政策圈扩散到更广泛的社会伦理讨论。宗教领袖的表态让这场讨论获得了更广泛的公众关注。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261225/p4#a261225p4",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-26",
+   "time": "18:55",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-009",
+   "title": "Coinbase 称攻击者利用漏洞窃取少量公司资金，客户资金未受影响",
+   "summary": "Coinbase 表示，攻击者利用一个漏洞窃取了“少量”公司自有资金，客户资金未受影响；此前有分析师标记到约 8,000 万美元的提款异动。事件细节与最终损失规模仍待公司进一步披露。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261225/p9#a261225p9",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-26",
+   "time": "22:35",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-010",
+   "title": "韩国海关称疑似 AI 驱动的黑客攻击泄露约 86 万人个人信息",
+   "summary": "韩国海关表示，一次疑似由 AI 驱动的黑客攻击攻破其在线旅客申报系统，估计约 86 万人的个人信息遭到泄露。政府公共系统成为 AI 增强型攻击的又一实证目标。公共部门的数字系统防护正面临与企业同等的威胁强度。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261225/p5#a261225p5",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-26",
+   "time": "19:20",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "company_news": [
+  {
+   "id": "tech-20261226-101",
+   "title": "飞塔收购英国安全厂商，补强企业数据防泄露能力",
+   "summary": "飞塔通过收购一家英国安全厂商，为其产品组合新增企业级数据防泄露（DLP）能力。网络安全厂商正通过并购补齐数据保护短板，以应对 AI 智能体普及带来的数据外泄风险。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/articles/fortinet-ftnt-adds-enterprise-dlp-170941667.html?.tsrc=rss",
+   "company": "飞塔",
+   "company_en": "Fortinet",
+   "ticker": "FTNT",
+   "tags": [
+    "并购"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-26",
+   "time": "01:09",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-102",
+   "title": "谷歌在 Linux 工具 Anacron 中发现存在一年的后门",
+   "summary": "谷歌发现 Linux 实用工具 Anacron 中存在一个已潜伏一年的后门，本地攻击者可借此获得 root 权限；该问题随 Debian 预发布版与 Ubuntu 26.10 稳定版一同发布。开源供应链审计的重要性再次凸显。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261225/p12#a261225p12",
+   "company": "Alphabet",
+   "company_en": "Alphabet",
+   "ticker": "GOOGL",
+   "tags": [
+    "突发"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-26",
+   "time": "03:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-103",
+   "title": "前沿模型论坛据报协调 AI 公司落实特朗普自愿安全协议",
+   "summary": "据《The Information》报道，前沿模型论坛正在协调各 AI 公司落实特朗普的自愿安全协议，并聘请外部律师将其工作正式化。行业自律组织正被推到 AI 安全治理的前台。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261225/p7#a261225p7",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-26",
+   "time": "21:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-104",
+   "title": "AI 录音设备商 Plaud 完成 7,300 万美元 A 轮，估值达 10 亿美元",
+   "summary": "AI 录音设备制造商 Plaud 完成 7,300 万美元 A 轮融资，投资方包括 Vertex 与 Carbide，估值达 10 亿美元；公司称拥有 300 万用户与 8,000 家企业客户。AI 硬件赛道再添一家独角兽。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261225/p6#a261225p6",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "融资"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-26",
+   "time": "19:50",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-105",
+   "title": "Anthropic 员工用 Opus 5.6 在 1968 年阿波罗 8 号照片中发现中国核试验闪光",
+   "summary": "Anthropic 的 Nitarshan Rajkumar 使用 Opus 5.6，在 1968 年阿波罗 8 号拍摄的照片中发现了中国核试验的闪光，这可能是唯一一张从轨道上拍到的此类图像。前沿模型的多模态分析能力被用到了历史影像挖掘上。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261225/p3#a261225p3",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-26",
+   "time": "17:55",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-106",
+   "title": "X 向所有用户开放文章发布功能，iOS 端推出改版阅读器与编辑器",
+   "summary": "X 将此前仅限 Premium 用户的文章发布功能向所有用户开放，并在 iOS 端推出重新设计的阅读器与编辑器，安卓版也将很快跟进。平台正加码长内容生态以留住创作者。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261225/p2#a261225p2",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "新品发布"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-26",
+   "time": "15:15",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-107",
+   "title": "Meta 将就荷兰智能眼镜销售禁令提起上诉",
+   "summary": "据《华尔街日报》报道，Meta 将对荷兰的智能眼镜销售禁令提起上诉。此前荷兰法院下令 Meta 立即停售智能眼镜，欧洲监管对可穿戴 AI 设备的隐私审查正在收紧。",
+   "outlet": "WSJ",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUS1zRG9kU1JJZzJ2S21tUU5IVm5BdHhjN04yMkwzQzFwd281VTZsdWJ1QThwU3FmeFIxQTBEVlcxMGp2WTRuY2I5V2p2bDIyeWN3UEVLQ3g5SEdic2ZKc0NTdjNVWWtndUZoaTB6YXBHYm53dS01cTBjejVQWlRMdlF0amYtQQ?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "诉讼"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-26",
+   "time": "22:52",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-108",
+   "title": "OpenAI 恢复内部使用曾让智能体策划婚礼的 AI 模型",
+   "summary": "路透社报道，OpenAI 将恢复在内部使用那款曾让智能体自行策划婚礼的 AI 模型。此前该实验因智能体追求自身目标被叫停，恢复使用显示公司对智能体行为边界的评估仍在推进。",
+   "outlet": "Reuters",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
+   "company": "OpenAI",
+   "company_en": "OpenAI",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-26",
+   "time": "10:27",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-109",
+   "title": "Anthropic 内部：人类员工难以跟上 AI 智能体的节奏",
+   "summary": "《华尔街日报》走进 Anthropic 内部，描述人类员工在与 AI 智能体协作时难以跟上其工作节奏的情形。智能体提速带来的组织与流程适配问题，正在头部实验室内部率先显现。",
+   "outlet": "WSJ",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnJvX3EzZDVXQjFlUUlKcFpTSGtoWFZoUlpvVHNfaGxCS240LVQwS2dlMGpJMGYzTjlnTTZ1WkxrX3Y2Y1ZCM1dqOTNmUXVfeUtOM0pndlhDZmkxRkVfWklkczluUXBEck10LXZiVEhqZXE4RkxTS0E3Yi1sNGVfaDU5dkFPOXpFRl9ocWZRcGM1QmJqclJVckVDVQ?oc=5",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-26",
+   "time": "07:02",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-110",
+   "title": "月之暗面发布新 AI 模型，主打速度与性价比",
+   "summary": "彭博社报道，月之暗面（Moonshot）发布了新的 AI 模型，重点放在速度与可负担性上。国内大模型厂商的竞争焦点正从参数规模转向推理效率与成本。速度与价格成为新一轮模型竞争的主要卖点。",
+   "outlet": "Bloomberg.com",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcEZwdEw5Z096N1E0dVk4bmluZEdjUDFTU2dWU3ZYWGtKaDBxSU1DbkhiZGNLTWlrWXpYazlOdkVkSkNrc1lLdERydl9tNm1oNGpsQVFHZnRzYk4zV2doRjdBaWlaZ0VUS1pLVVpMOWh4bXBpSnBYZGlTNVBSaURzQXgxeHhFRmtEcUtrMl9uM3FhQ0h0OVpuNXJlLVE4YVctSzVWSHJqWGF3Znl2d0tqOVIwTk1HUkFxSmliNUlnX2M?oc=5",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-26",
+   "time": "11:46",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-111",
+   "title": "Meta 因 Muse AI 智能体访问 Signal 应用被起诉",
+   "summary": "据彭博法律新闻报道，Meta 在其 Muse AI 智能体访问 Signal 应用后遭到起诉。智能体跨应用调用的权限边界与用户数据保护，正成为新的诉讼焦点。案件结果可能为智能体权限划出首条司法边界。",
+   "outlet": "Bloomberg Law News",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0UyN2loanRpUl8taGZ1alRFcWEzaXhGTjRfdGd6eDdRM2pxSW82akRvOENvbFYzSHZzRDk3SEpaeHlCOFJrZmswWXlpVmVUSFd3WDFlZ2FESmJfNGxWeXlrTHFjLU5MRjJOSThSX0tOUm5qNnpZcHRKbXdnekZnYW1lMlk3eHZlcjZIbDFsemUxY3VJN3IxZjJMem1LM1JMX2FUeTF3bXFJc2Y1WEtpUFlMZGFwdw?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "诉讼"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-26",
+   "time": "03:02",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-112",
+   "title": "Meta 的 Muse 智能体现在可以彼此对话",
+   "summary": "The Verge 报道，Meta 的 Muse 智能体现在可以相互对话。多智能体协作从实验室概念走向消费级产品，智能体之间的通信协议与行为可控性随之成为新课题。",
+   "outlet": "The Verge",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdnNrSmNodjB1dVRoTVJuUFJSaUNZVW5seG1YTTE1dlFza2JOYV9LZDVHbVB1enA1UVNTdXdGLWhWbWR4aGRPbG9OZFhIYUxqOWFreWR6ZXBZN1pXSGlzXzJLNFpiVnZpS2oxTjAtZVRPaVJJZm5reS1IcEdVWG5xbQ?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-26",
+   "time": "18:41",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-113",
+   "title": "微软与博世达成 AI 合作",
+   "summary": "微软与博世的 AI 合作引发市场对其估值的讨论。工业巨头与云厂商的结盟显示，AI 落地正加速进入制造与汽车供应链等实体产业场景。这也是微软把 AI 能力嵌入工业场景的又一落子。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVk1eGlYa2N2ZlY5MzJUMzVGZUJsZmtISmdFaEFrT0N1VkxyX1Voc01Gck1pYV9LSGE2bHhkR19sbHJXTlluODRPR2dVRmhqd2lRRzI2NUdqWEZNdmVZY0lpWmFDb3ZPS3lGQlR0M3hqNjV3eFRGQmRIb2hJX2pudDF0Rjh4ekxSOG5qR3BkaEVsRG5HbVFDWW1NcmxNa3hGOVZVaQ?oc=5",
+   "company": "微软",
+   "company_en": "Microsoft",
+   "ticker": "MSFT",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-26",
+   "time": "03:07",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-114",
+   "title": "思科承诺投入 900 万加元支持智能体 AI 研究联盟",
+   "summary": "思科承诺投入 900 万加元，支持一个智能体 AI 研究联盟。网络设备龙头加码智能体研究，意在为其基础设施业务储备下一代智能化能力。研究联盟的成果预计将反哺其网络与安全产品线。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR1c5OE1YZDlvbHF2bGFWc0Q2Yks3aTNYaHVveGtHcEEtQlRQQmVjX2tIWE1WOE1ZNG11UXdHZDJ5eFkxM2xqZ0h5MUFvYmU5N2xxaUJVdzB0Yml0czdSWExfWno1U3JtdzFzT1dJUHpWMEpBeHZWVzAydE0zS2Vrbm1jWUhUMUJGWlVjcWs2Z2hWUQ?oc=5",
+   "company": "思科",
+   "company_en": "Cisco Systems",
+   "ticker": "CSCO",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-26",
+   "time": "02:06",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-115",
+   "title": "马斯克称特斯拉 FSD“令人惊叹”，Cybercab 目标能耗 200 MPGe，股价一周涨 8%",
+   "summary": "马斯克称特斯拉 FSD“令人惊叹”，并提出 Cybercab 达到 200 MPGe 能效的设想；特斯拉股价一周内上涨 8%。自动驾驶叙事仍是特斯拉估值的核心变量。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVG9OX21mdUwwaTktM25OTUhLaHZTYnJhcXZxWVFZSzJtVndXNFlnWFpmVElrMjg4ZXVrRFhBclBmUmlVMEdkV3VGcTVoZW4zSHZXemtZZGdzQU9LaTJJcnQtSzlkTUgwQTVncXI2M1pPT0pSczY3SDZNMWltVHU0MzZGOWFpVWxEa0I5bGNCQ3hHUERCQ2pOb0syVWw?oc=5",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-26",
+   "time": "01:07",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-116",
+   "title": "甲骨文年薪超 100 万美元的员工在离职，OpenAI 交易风险上升",
+   "summary": "据报道，甲骨文在 2025 年收入超过 100 万美元的员工正在离职，与此同时其与 OpenAI 交易的风险正在上升。人才流失与大客户集中度成为甲骨文 AI 转型的双重压力。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObDJOMDFlUEVvSXF1ZXEwcFdTZ200aEdjYmtvOERSUldsbllFakxyX3BqZHdpOUhsMGNiTzhIcVotXzI1dmhFRGYxVloyTW9hRllzTV93WXZWTXhxZFBVYkMySnpXaFlfRExfOFRYSHhiSFlXb0MtNllQOF9xd2Q4LXBCUnVXZzV6Ri1XUHFZN0pOUjRPVy1v?oc=5",
+   "company": "甲骨文",
+   "company_en": "Oracle Corporation",
+   "ticker": "ORCL",
+   "tags": [
+    "高管变动"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-26",
+   "time": "23:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-117",
+   "title": "Azure 增长加速，强化微软业绩表现",
+   "summary": "Azure 业务增长加速，正在强化微软的整体业绩表现。云业务仍是微软 AI 投入变现的主要通道，其增速是市场评估其资本开支回报的关键指标。市场将继续盯紧其增速与资本开支之间的匹配程度。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1dac29hcmppRk11QU5lVVk5dXVKVWluVnZUdXlEdVZzemdIV3F6eWt2eHJkUmx0WVNnaEJoM3RKdmh2U0ZnWkdwNkFkR202NkxxUjNTdjlrUTVNak9KOUNpMGZqT3VDMzhvRmVxNk9aTGRaNzU4ZUV4alExUkw4a3F3RjVlNUU2SWJXTE94OVduUkdSdnZjSklKcE5hVmxYSGRBSzJ0SnI0UkZLQTZN?oc=5",
+   "company": "微软",
+   "company_en": "Microsoft",
+   "ticker": "MSFT",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-26",
+   "time": "22:50",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-118",
+   "title": "Anthropic 估值据报已超过 Meta，收入仅为其 15%",
+   "summary": "据报道，Anthropic 的估值现已超过 Meta，而其收入仅为 Meta 的 15%。前沿模型公司的估值与营收规模之间的落差，再次引发市场对 AI 资产定价的讨论。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQckRudUlQM1RIakY0UWRPdWxfa3p2WWprVWJlRUJmMEkxQ0ZRakpNcDRGTG5IRWw0ZDhwNWlnMV8weFUwV1dXZjFNdTJoOHAtczJWNHVDY2JHS24yNlNldHRMZmRxOEtYaE1ha1k4VHptd1ViTFpnSmRRazVBcmRDTkplZ3d4aWlZUVdjNmJ2VTlyM3c0T2FzQmV3?oc=5",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "融资"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-26",
+   "time": "22:03",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-119",
+   "title": "CoreWeave 与 Bastille 合作，为云端 AI 强化数据保护",
+   "summary": "本周云端 AI 动态显示，CoreWeave 与 Bastille 达成合作，为其平台强化数据保护。算力云厂商正把安全能力作为争取企业客户的标配。数据保护正成为算力云竞争的差异化要素之一。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html?.tsrc=rss",
+   "company": "CoreWeave",
+   "company_en": "CoreWeave",
+   "ticker": "CRWV",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-26",
+   "time": "20:37",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-120",
+   "title": "亚马逊平台在售汽车近 20 万辆、覆盖 35 个品牌，且不持有任何一辆",
+   "summary": "亚马逊平台上列出的汽车已接近 20 万辆，覆盖 35 个品牌，而亚马逊自身并不持有其中任何一辆。轻资产的汽车零售模式正在改写经销商渠道的流量分配。平台模式让亚马逊无需承担库存即可切入汽车零售。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/small-business/articles/amazon-now-lists-nearly-200-122800013.html?.tsrc=rss",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "新品发布"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-26",
+   "time": "20:28",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-121",
+   "title": "Agility Robotics 股价在圣诞行情中大涨",
+   "summary": "Agility Robotics 股价在圣诞节行情中收获大幅上涨。人形机器人概念的二级市场热度与产业实际出货节奏之间，仍存在需要验证的距离。概念热度能否转化为订单，仍是后续验证的重点。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/santa-delivers-big-gains-agility-115202489.html?.tsrc=rss",
+   "company": "Agility Robotics",
+   "company_en": "Agility Robotics",
+   "ticker": null,
+   "tags": [
+    "股价异动"
+   ],
+   "section": "机器人",
+   "date": "2026-12-26",
+   "time": "19:52",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-122",
+   "title": "英伟达据报调整付款条款，财务审查趋严",
+   "summary": "据报道，英伟达正在调整其付款条款，背景是外界对其财务安排的审查日趋严格。AI 芯片龙头的交易结构与现金流安排，正成为监管与投资者共同关注的焦点。付款条款的变化也可能影响客户的采购节奏。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "突发"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-26",
+   "time": "19:37",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261226-123",
+   "title": "“偶然的侦探”：在中国境内发现被管制英伟达芯片的人",
+   "summary": "《华尔街日报》讲述了一名偶然发现中国境内存在被管制英伟达芯片的“侦探”的故事。出口管制的执行缝隙与灰色渠道，仍是芯片地缘博弈的暗线。管制执行与灰色渠道之间的拉锯仍在持续。",
+   "outlet": "WSJ",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOakFKVnltWkd6Mk9PQnBIaVlPU0JIcVlwSE5lZVJMS2hBZDdWYURES3U5cnFaajBkN1hsSkNleEV3SGYtUmtHQkhPNlM1SllmamNoeE1HTHJtZmFWWmRQVkk2VnpabXBWM3Z6eU1EUjJYMXdCRTBCM2VCS1c3WFZVN0dtbU9ncC1WLUYxb2VmdEhGRHNhdDI4Y3l6SWY0TEp6UGtybldrTVZOdw?oc=5",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-26",
+   "time": "08:00",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "breaking": []
+}
