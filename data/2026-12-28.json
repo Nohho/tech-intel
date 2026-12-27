@@ -1,0 +1,508 @@
+{
+ "date": "2026-12-28",
+ "top10": [
+  {
+   "id": "tech-20261228-001",
+   "title": "白宫警告：芯片出口法案或加剧台海风险",
+   "summary": "据 Axios 报道，一条以特朗普名义发给共和党议员的短信称，芯片出口法案会让中国大陆对台湾采取军事行动变得不可避免，而他此前曾表示会签署该法案。出口管制与台海风险被直接挂钩，半导体供应链的地缘溢价再度上升。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261227/p12#a261227p12",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-28",
+   "time": "04:45",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-002",
+   "title": "AI 巨头债券违约保险价格创纪录，交易量一年增逾 6 倍",
+   "summary": "据《金融时报》报道，甲骨文、Meta、英伟达等公司债券的违约保险价格在 12 月创下纪录。摩根士丹利称，此类保险的交易量在 2026 年增长超过 6 倍，显示市场对 AI 资本开支靠举债扩张的担忧正在定价。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261227/p11#a261227p11",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-28",
+   "time": "04:15",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-003",
+   "title": "SK 海力士提前量产八层 32GB HBM4E",
+   "summary": "据彭博报道，SK 海力士称已开始量产八层、32GB 版本的下一代高带宽内存 HBM4E，进度早于原计划。在与三星的竞争加剧之际，HBM 迭代速度直接关系到 AI 加速器的供货节奏与份额分配。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261227/p1#a261227p1",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "新品发布"
+   ],
+   "section": "硬件存储",
+   "date": "2026-12-28",
+   "time": "13:50",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-004",
+   "title": "谷歌为 Gemini 加防护，禁止协助破解主流密码学",
+   "summary": "谷歌正在推出防护措施，阻止其 Gemini Carbon 与 Neon 模型协助破解广泛使用的密码学，并将在政策中明确禁止此类用途。前沿模型能力边界与滥用防护，正成为大厂发布节奏中的固定议题。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261227/p9#a261227p9",
+   "company": "Alphabet",
+   "company_en": "Alphabet",
+   "ticker": "GOOGL",
+   "tags": [
+    "AI 模型",
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-28",
+   "time": "00:15",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-005",
+   "title": "海湾国家 AI 野心受美国芯片管制收紧挤压",
+   "summary": "据《纽约时报》报道，海湾国家在伊朗袭击后权衡地下数据中心与反无人机技术，如今又面临更严的美国芯片管制，其 AI 雄心受到威胁。算力出口管制正在重塑中东数据中心投资的选址与规模。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261227/p8#a261227p8",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-28",
+   "time": "21:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-006",
+   "title": "ARC-AGI-3 高分从 0.5% 升至 100%，基准一年内被攻破",
+   "summary": "据《纽约时报》梳理，AI 模型在 ARC-AGI-3 基准上的高分从今年 3 月该测试发布时的 0.5%，升至 GPT-6 Astra 发布时的 100%。基准被快速攻破，既显示模型进步，也让评测本身的区分度再度受到质疑。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261227/p6#a261227p6",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-28",
+   "time": "15:01",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-007",
+   "title": "美国国会一致通过对华芯片严打法案，欧洲批评不必要且不明智",
+   "summary": "美国国会一致通过了全面的对华芯片打击法案，欧洲方面批评此举不必要且不明智。出口管制从行政措施走向立法固化，盟友之间的协调成本与供应链重构压力同步上升。设备与材料环节的合规清单随之拉长。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/economy/policy/articles/congress-unanimously-passes-sweeping-china-190004193.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-28",
+   "time": "03:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-008",
+   "title": "黄仁勋勾勒英伟达 2027 年愿景，提及太空计算",
+   "summary": "英伟达首席执行官黄仁勋在假期备忘录中勾勒公司 2027 年愿景，提及太空计算，并表态支持开放与安全的 AI。英伟达的叙事正从卖加速器扩展到更完整的 AI 基础设施版图。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-maps-nvidias-2027-193005271.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "AI 模型",
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-28",
+   "time": "03:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-009",
+   "title": "佛州医院遭 AI 黑客工具攻击，部分系统下线改用纸笔",
+   "summary": "佛罗里达州 Orlando Health 表示，一次使用 AI 黑客工具 ARTEX 的攻击迫使其在 12 月 20 日将部分 IT 系统下线，员工被迫改用纸笔工作。AI 驱动攻击从银行蔓延到医疗机构，防御方的响应负荷明显上升。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261227/p10#a261227p10",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-28",
+   "time": "02:35",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-010",
+   "title": "Circle 以 3 亿美元交易牵手 Variational，含 1 亿美元首期投资",
+   "summary": "据彭博报道，Circle 与 Hyperliquid 的竞争对手 Variational Research 达成 3 亿美元交易，含 1 亿美元首期投资，并将其带到 Circle 的 Arc 区块链。稳定币发行方正通过投资扩充链上交易生态。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261227/p3#a261227p3",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "并购",
+    "融资"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-28",
+   "time": "14:20",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "company_news": [
+  {
+   "id": "tech-20261228-101",
+   "title": "黑客用 AI 工具攻击中国第三方支付结算账户",
+   "summary": "据财新报道、彭博转述，黑客使用 AI 工具攻击了与 50 多家中国第三方支付机构关联的结算账户，其中一家公司损失数百万元。支付结算环节成为 AI 自动化攻击的高价值目标，风控与对账体系面临新压力。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261227/p5#a261227p5",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-28",
+   "time": "14:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-102",
+   "title": "银行迎战 AI 驱动攻击，CrowdStrike 等响应团队负荷极高",
+   "summary": "据《金融时报》援引行业专家称，CrowdStrike 等网络响应团队正面临极高工作负荷，银行忙于应对 AI 驱动的攻击，部分银行还用 ARTEX 做红队测试。攻防两端同时 AI 化，安全服务的需求与交付压力同步上升。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261227/p7#a261227p7",
+   "company": "CrowdStrike",
+   "company_en": "CrowdStrike",
+   "ticker": "CRWD",
+   "tags": [
+    "突发"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-28",
+   "time": "18:01",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-103",
+   "title": "川崎重工 CEO：人形机器人在量产任务中几乎没有意义",
+   "summary": "据《金融时报》报道，川崎重工首席执行官称人形机器人在量产任务中几乎没有意义，认为通用机器人无法胜过专用硬件。这一表态与当前人形机器人热形成对照，量产场景的经济性仍是核心分歧。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261227/p2#a261227p2",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "新品发布"
+   ],
+   "section": "机器人",
+   "date": "2026-12-28",
+   "time": "14:15",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-104",
+   "title": "墨西哥西部芯片设计测试集群崛起，服务器硬件出口超汽车",
+   "summary": "据《金融时报》报道，墨西哥西部形成芯片设计与测试业务集群，墨西哥服务器相关硬件出口已超过汽车出口。AI 服务器供应链的近岸布局，正在改写北美制造业的出口结构，也抬高了当地工程人才的议价能力。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261226/p10#a261226p10",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "战略合作"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-28",
+   "time": "09:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-105",
+   "title": "美国专利局拟拆解多方复审，专利流氓或受益",
+   "summary": "据 Techdirt 报道，美国专利商标局试图拆解多方复审程序，此举被认为会助长专利流氓。报道还提到商务部长卢特尼克有 50 多项待审专利，其子女的公司正用他的专利提起诉讼。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261227/p4#a261227p4",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "诉讼",
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-28",
+   "time": "14:25",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-106",
+   "title": "三只对华敞口较低的半导体设备股受关注",
+   "summary": "报道梳理了三只对中国敞口较低的半导体设备股票，供 AI 投资者参考。出口管制常态化后，对华收入占比成为设备厂商估值中的显性折价因子，订单的地区结构被逐项拆解比较。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/3-semiconductor-equipment-stocks-lower-060756619.html?.tsrc=rss",
+   "company": "科磊",
+   "company_en": "KLA Corporation",
+   "ticker": "KLAC",
+   "tags": [
+    "监管政策",
+    "股价异动"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-28",
+   "time": "14:07",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-107",
+   "title": "英国亿万富翁警告 AI 初创公司面临融资紧缩与倒闭潮",
+   "summary": "一位英国亿万富翁警告，AI 初创公司在融资紧缩中面临倒闭风险。头部实验室吸走大部分资本与算力后，长尾创业公司的生存空间被持续压缩，差异化与现金流成为活下去的前提。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://uk.finance.yahoo.com/news/ai-start-ups-face-collapse-173215141.html?.tsrc=rss",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "融资"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-28",
+   "time": "01:32",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-108",
+   "title": "马斯克身家再逼近 1 万亿美元，投资者消化特斯拉与 SpaceX 合并",
+   "summary": "随着投资者逐渐消化特斯拉与 SpaceX 合并一事，马斯克的净资产再次逼近 1 万亿美元。两家公司若合并，电动车、航天与 AI 算力的估值将被放进同一张资产负债表里重新定价。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html?.tsrc=rss",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-28",
+   "time": "10:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-109",
+   "title": "智能眼镜禁令会否改变 Meta 的股价叙事",
+   "summary": "报道讨论智能眼镜禁令是否会改变 Meta 的股价叙事。眼镜是 Meta 把 AI 助手带到线下场景的关键硬件，监管对佩戴式摄像设备的态度将直接影响其放量节奏。隐私与公共场所使用规则是争议焦点。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/smart-glasses-ban-change-meta-160701336.html?.tsrc=rss",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "监管政策",
+    "新品发布"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-28",
+   "time": "00:07",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-110",
+   "title": "博通与两只 AI 芯片股搭乘下一轮硬件扩建",
+   "summary": "报道将博通与另外两只 AI 芯片股票并列，认为它们正搭乘下一轮硬件扩建。定制加速器与设备环节的订单能见度，是这轮 AI 资本开支传导链上最先被验证的部分。订单兑现节奏仍需财报逐季验证。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stock-2-ai-chip-150837510.html?.tsrc=rss",
+   "company": "博通",
+   "company_en": "Broadcom",
+   "ticker": "AVGO",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-28",
+   "time": "23:08",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-111",
+   "title": "AI 机器人想进入你的银行账户，你会放行吗",
+   "summary": "报道讨论 AI 机器人进入用户银行账户的意愿与风险。智能体代办金融事务需要账户权限，授权边界、责任归属与防欺诈机制成为落地前必须回答的问题。信任建立的速度决定这一场景的普及速度。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://uk.finance.yahoo.com/news/ai-bots-want-bank-account-100000964.html?.tsrc=rss",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-28",
+   "time": "18:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-112",
+   "title": "ARK 认为机器人出租车或加剧拥堵，马斯克的隧道方案更胜一筹",
+   "summary": "报道称特斯拉、Uber 与 Lyft 的机器人出租车可能让用户陷入更严重的拥堵，ARK Invest 则认为马斯克的隧道方案会胜出。自动驾驶的规模化叙事之外，城市道路容量成为新的约束变量。",
+   "outlet": "Stocktwits",
+   "first_party": false,
+   "url": "https://stocktwits.com/news-articles/markets/equity/tesla-uber-lyft-robotaxi-traffic-overcrowding-ark-elon-musk-boring-company/cNdAJMHRaBn?.tsrc=rss",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "新品发布"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-28",
+   "time": "17:17",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-113",
+   "title": "特斯拉与两只对华敞口股票值得细看",
+   "summary": "报道把特斯拉与另外两只对中国有敞口的股票并列，认为值得更仔细地审视。对华业务占比与关税敏感度，正在成为美股科技公司估值中的显性变量。政策变量的权重已不亚于销量本身。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-2-china-exposed-050954823.html?.tsrc=rss",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-28",
+   "time": "13:09",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-114",
+   "title": "三只对华敞口有限的出口股在衰退担忧升温时受关注",
+   "summary": "在衰退担忧升温之际，报道梳理了三只对中国敞口有限的出口股票。地缘敞口与周期位置被放在一起定价，防御性在半导体板块内部出现分化。敞口结构成为选股时的先行过滤器。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-export-stocks-limited-china-040925553.html?.tsrc=rss",
+   "company": "微芯科技",
+   "company_en": "Microchip Technology",
+   "ticker": "MCHP",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-28",
+   "time": "12:09",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-115",
+   "title": "科技股承压时五只最聪明的消费股受推荐",
+   "summary": "在科技股步履蹒跚之际，报道推荐了五只被认为最聪明的消费类股票。资金在 AI 高估值与消费防御之间轮动，年末调仓的风格变化值得跟踪。防御仓位的性价比被重新摆上桌面。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/news/5-smartest-consumer-stocks-buy-191609991.html?.tsrc=rss",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-28",
+   "time": "03:16",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261228-116",
+   "title": "Jim Cramer 偏好五只股票胜过其竞争对手",
+   "summary": "Jim Cramer 列出五只他偏好胜过其竞争对手的股票。名人选股本身不是基本面信号，但它折射出市场对 AI 芯片竞争格局的当下情绪温度。情绪指标只宜作温度计，不宜作方向盘。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-prefers-191245305.html?.tsrc=rss",
+   "company": "超威半导体",
+   "company_en": "Advanced Micro Devices",
+   "ticker": "AMD",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-28",
+   "time": "03:12",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "breaking": []
+}
