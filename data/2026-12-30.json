@@ -1,0 +1,466 @@
+{
+ "date": "2026-12-30",
+ "top10": [
+  {
+   "id": "tech-20261230-001",
+   "title": "谷歌称 Gemini 4 代码在云测试环境被窃",
+   "summary": "谷歌表示，一名攻击者利用涉及员工凭证的漏洞，从其云测试环境中窃走了 Gemini 4 Hydrogen 与 Carbon 两个模型的代码副本。谷歌同时称暂无模型被篡改或用户、训练数据被未授权访问的迹象，前沿模型代码安全成为新的攻防焦点。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261229/p7#a261229p7",
+   "company": "Alphabet",
+   "company_en": "Alphabet",
+   "ticker": "GOOGL",
+   "tags": [
+    "突发",
+    "AI 模型"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-30",
+   "time": "22:52",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-002",
+   "title": "调查披露 Megaspeed 如何成为英伟达芯片输华通道",
+   "summary": "据《纽约时报》经 Techmeme 转述，消息来源与文件披露 Alice Huang 如何把 Megaspeed 做成 AI 芯片输华通道，并使其成为英伟达在东南亚的最大客户，过程中还得到黄仁勋协助。出口管制的执行漏洞再被推到台前。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261229/p17#a261229p17",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-30",
+   "time": "04:50",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-003",
+   "title": "五位 AI 巨头掌门人同意赴众议院作证谈安全",
+   "summary": "据众议院能源与商业委员会消息，Anthropic 的阿莫迪、谷歌的皮查伊、Meta 的扎克伯格、OpenAI 的奥尔特曼与马斯克均已同意于 2 月 9 日就 AI 安全作证。五家前沿厂商掌门人同场受询，立法监管的节奏值得跟踪。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261229/p8#a261229p8",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-30",
+   "time": "23:15",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-004",
+   "title": "Anthropic 称 Claude 指纹模块数据正在删除",
+   "summary": "Anthropic 表示，Claude Desktop 的指纹模块 Umber Finch 曾于 12 月 15 日至 27 日运行，所收集的设备标识、VPN 使用等数据正在删除。这是今年第二个在用户反弹后撤下的未披露追踪工具，隐私边界再受质疑。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261229/p11#a261229p11",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-30",
+   "time": "00:25",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-005",
+   "title": "美监管扩大特斯拉门把手调查至 370 万辆车",
+   "summary": "据 Yahoo Finance 报道，美国国家公路交通安全管理局把特斯拉门把手调查扩大到 370 万辆车，特斯拉股价应声下跌。调查规模较此前大幅扩大，若最终走向召回，覆盖车辆与改造成本都将明显上升，公司需正面回应安全质疑。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-dips-nhtsa-expands-202906963.html?.tsrc=rss",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-30",
+   "time": "04:29",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-006",
+   "title": "路透：客户权衡谷歌与 AMD，英伟达竞争加剧",
+   "summary": "据路透社经 Yahoo Finance 转述，英伟达面临的芯片竞争正在加剧，客户开始认真权衡谷歌与 AMD 的替代方案。自研芯片与第二供应商策略持续推进，英伟达在 AI 加速器市场的一家独大格局正被逐步稀释。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-30",
+   "time": "05:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-007",
+   "title": "集邦预计存储涨价放缓至 3%–8%，美光下跌",
+   "summary": "据 Yahoo Finance 转述集邦咨询预计，存储价格涨幅将放缓到 3%–8%，美光股价随之下跌。此前由 AI 需求驱动的存储涨价周期出现降温信号，涨价弹性收窄后，市场对美光等存储厂商的盈利预期面临重新定价。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-memory-price-gains-203942757.html?.tsrc=rss",
+   "company": "美光",
+   "company_en": "Micron Technology",
+   "ticker": "MU",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "硬件存储",
+   "date": "2026-12-30",
+   "time": "04:39",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-008",
+   "title": "SpaceX 申请发射 605 颗卫星组月球通信网",
+   "summary": "据彭博社经 Techmeme 转述的申报文件，SpaceX 正寻求美国联邦通信委员会批准发射名为 Lunarlink 的 605 颗卫星星座，为月球及近月空间的作业提供通信服务。商业航天的战场正从近地轨道延伸到地月空间。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261229/p14#a261229p14",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "新品发布"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-30",
+   "time": "01:45",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-009",
+   "title": "存在 26 年的 glibc 漏洞细节披露，现已修复",
+   "summary": "研究人员披露了一个已存在 26 年的 glibc 漏洞：本地用户可利用 UTF-7 文本编码在主流 Linux 发行版上无需密码获取 root 权限，该漏洞现已修补。基础库老漏洞影响面广，服务器与终端设备应尽快核查补丁状态。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261229/p19#a261229p19",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-30",
+   "time": "05:50",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-010",
+   "title": "博通获上调至买入，在手合约收入达 1860 亿美元",
+   "summary": "据 Yahoo Finance 报道，Erste 把博通评级上调至买入，其在手合约收入已达 1860 亿美元。定制 AI 芯片订单能见度继续拉长，博通作为英伟达之外最主要的算力供给方，其合约储备成为机构上调评级的核心依据。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-broadcom-stock-buy-205336179.html?.tsrc=rss",
+   "company": "博通",
+   "company_en": "Broadcom",
+   "ticker": "AVGO",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-30",
+   "time": "04:53",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "company_news": [
+  {
+   "id": "tech-20261230-011",
+   "title": "谷歌为 Gemini 加防护，防 AI 被用来破解加密",
+   "summary": "据 TipRanks 报道，谷歌已为 Gemini 增加防护措施，防止 AI 被用于破解加密；此前 OpenAI 与 Anthropic 也已采取类似限制。前沿模型能力越强，厂商越需要在发布前封堵密码学滥用路径，安全护栏正成为标配。",
+   "outlet": "TipRanks",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2RIOTVqRXlZRnM2UWFIMWlyWXZITWI4VDVGOUR6T0JSQ0x5TldBalNZc09sMkdDbGowcnVvdVdCbTE4SWpUTVZsTk13NjJuOC1Qa20zQWlBZVJhRG1EYllFQno3RjQ2Yk5RaFA1SnpHdER6aWFTaXhRQUxBNWdYZlZ2R2V2akJfTkdCaEVybDhVZk1XMTFGZW9IeEdycWF5Ykg3VldYcw?oc=5",
+   "company": "Alphabet",
+   "company_en": "Alphabet",
+   "ticker": "GOOGL",
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-30",
+   "time": "20:04",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-012",
+   "title": "MiniMax 称已全面升级网络安全体系",
+   "summary": "据《南华早报》经 Techmeme 转述，MiniMax 表示在自动化 AI 网络攻击模拟显示渗透速度远超预期之后，公司已全面改造其网络安全体系。AI 既是攻击工具也是防御对象，模型厂商的安全投入被迫跟上能力增速。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261229/p6#a261229p6",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-30",
+   "time": "22:21",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-013",
+   "title": "大空头伯里警告英伟达担保规模达 1180 亿美元",
+   "summary": "据 Yahoo Finance 报道，投资者迈克尔·伯里对英伟达发出警告，称其担保规模已达 1180 亿美元。AI 基建交易中的表外承诺与循环融资安排再受审视，担保敞口的透明度成为评估英伟达财务质量的新变量。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-nvidia-guarantees-213304110.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-30",
+   "time": "05:33",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-014",
+   "title": "Azure 对谷歌云领先优势收窄至 25 亿美元",
+   "summary": "据 Yahoo Finance 报道，微软 Azure 对谷歌云的领先优势已收窄至 25 亿美元。云市场三强之间的差距持续压缩，AI 工作负载成为决定份额走向的关键变量，微软的先发优势正面临谷歌加速追赶的压力。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-azures-lead-over-210832117.html?.tsrc=rss",
+   "company": "微软",
+   "company_en": "Microsoft",
+   "ticker": "MSFT",
+   "tags": [
+    "财报"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-30",
+   "time": "05:08",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-015",
+   "title": "OpenAI 持有 AMD 认股权证价值达 770 亿美元",
+   "summary": "据 Yahoo Finance 报道，OpenAI 持有的 AMD 股票认股权证价值已达 770 亿美元，市场随之追问 AMD 从这笔安排中实际得到什么。以股权绑定算力供给的合作模式加深了双方利益，但对 AMD 股东的摊薄账仍需算清。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/openais-warrant-amd-stock-worth-205533263.html?.tsrc=rss",
+   "company": "超威半导体",
+   "company_en": "Advanced Micro Devices",
+   "ticker": "AMD",
+   "tags": [
+    "融资",
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-30",
+   "time": "04:55",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-016",
+   "title": "OpenAI 被指未达预期，甲骨文 6380 亿美元订单受关注",
+   "summary": "据 Yahoo Finance 报道，OpenAI 被指业绩未达预期的消息，使甲骨文高达 6380 亿美元的在手订单成为焦点。甲骨文的 AI 基建豪赌高度绑定单一大客户，客户兑现能力的变化会直接传导到其订单含金量评估。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-openais-reported-miss-204952233.html?.tsrc=rss",
+   "company": "甲骨文",
+   "company_en": "Oracle Corporation",
+   "ticker": "ORCL",
+   "tags": [
+    "财报"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-30",
+   "time": "04:49",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-017",
+   "title": "思科股价创纪录，AI 销售额迈向 90 亿美元",
+   "summary": "据 Yahoo Finance 报道，思科股价创下纪录，其 AI 相关销售额正迈向 90 亿美元。网络设备在 AI 数据中心建设中的地位被重新定价，这家老牌厂商成为本轮基建行情中又一家刷新股价高点的受益者。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-ai-201026723.html?.tsrc=rss",
+   "company": "思科",
+   "company_en": "Cisco Systems",
+   "ticker": "CSCO",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-30",
+   "time": "04:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-018",
+   "title": "Meta 面临 458 亿美元法律账单，为储备金 2.3 倍",
+   "summary": "据 Yahoo Finance 报道，Meta 面临的法律账单合计达 458 亿美元，相当于其储备金的 2.3 倍。诉讼敞口若持续累积，将实质侵蚀这家社交巨头的现金储备，法律风险正从附注事项变成估值层面的变量。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html?.tsrc=rss",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "诉讼"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-30",
+   "time": "04:06",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-019",
+   "title": "ServiceNow 落地安永部署项目",
+   "summary": "据 Yahoo Finance 报道，ServiceNow 已落地安永的部署项目，市场同时讨论其股价折价是否过宽。大型专业服务机构的规模化采用是企业软件黏性的直接证据，这类标杆客户对 ServiceNow 的续约与扩张收入意义重大。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/servicenow-now-lands-ey-rollout-191924937.html?.tsrc=rss",
+   "company": "ServiceNow",
+   "company_en": "ServiceNow",
+   "ticker": "NOW",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-30",
+   "time": "03:19",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-020",
+   "title": "埃斯顿完成收购江苏智能股权，持股升至 95.0107%",
+   "summary": "据财中社报道，埃斯顿已完成收购埃斯顿江苏智能股权，持股比例升至 95.0107%，控股子公司的工商变更登记同步完成。对核心子公司近乎全资控股，有利于埃斯顿整合其机器人业务与利润归属，收购事项就此收尾。",
+   "outlet": "财中社",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QcVlzMFNLUjQtbDFjb2ZCaGd5OHdBbkFZczYzY3ZpNUhoVGxaVTVHSjdYTjNqRkt3WEtlZXdiY2ZYZjZSaHd3QWFjNk9KUWJEZ0ZZYk45SzNBcE9CMkMtTUhpM04?oc=5",
+   "company": "埃斯顿",
+   "company_en": "Estun Automation",
+   "ticker": "002747",
+   "tags": [
+    "并购"
+   ],
+   "section": "机器人",
+   "date": "2026-12-30",
+   "time": "16:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-021",
+   "title": "马斯克在缠讼八年后迎来重大法院裁决",
+   "summary": "据 Yahoo Finance 报道，马斯克在一场持续八年的诉讼后迎来重大法院裁决。裁决结果将影响其与特斯拉之间的治理与薪酬安排预期，围绕这位掌门人的法律不确定性出现关键进展，后续执行细节仍待披露。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-gets-major-court-213201463.html?.tsrc=rss",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "诉讼"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-30",
+   "time": "05:32",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-022",
+   "title": "美股主要指数下跌，芯片股在清淡交投中走软",
+   "summary": "据 Yahoo Finance 报道，在交投清淡、美债收益率走高的背景下，美国主要股指下跌，芯片股表现疲软。年末流动性偏薄放大了板块波动，科技股在最后一周的交易中整体承压，市场等待新年资金重新定价。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-chipmakers-214833391.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-30",
+   "time": "05:48",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-023",
+   "title": "匿名用户发布 AI 辅助的朗兰兹纲领部分证明",
+   "summary": "据《科学美国人》经 Techmeme 转述，一名匿名 GitHub 用户发布了号称由 AI 辅助完成的朗兰兹纲领部分证明，正在进行的审核迄今未发现错误。朗兰兹纲领被视为数学的大统一理论，AI 介入前沿证明的深度再进一步。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261229/p16#a261229p16",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-30",
+   "time": "03:45",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261230-024",
+   "title": "索尼 PlayStation 新隐私政策允许用个人信息训练 AI",
+   "summary": "据 Techmeme 转述，索尼正通知 PlayStation 用户，其自 9 月 29 日生效的隐私政策变更允许把个人信息用于训练 AI，且未提供清晰的退出选项。游戏平台数据成为训练语料的新来源，用户知情与选择权再引争议。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261229/p12#a261229p12",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-30",
+   "time": "00:35",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "breaking": []
+}
