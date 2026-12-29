@@ -6,6 +6,36 @@
 <description>每日科技情报：领袖头条 Top 10 + 公司动态 40 条(含 AI 前沿)</description>
 <language>zh-CN</language>
 <item>
+<title>2026-12-30 | 谷歌称 Gemini 4 代码在云测试环境被窃</title>
+<link>https://nohho.github.io/tech-intel/#date=2026-12-30</link>
+<guid>https://nohho.github.io/tech-intel/#date=2026-12-30</guid>
+<pubDate>2026-12-30</pubDate>
+<description>领袖头条谷歌称 Gemini 4 代码在云测试环境被窃
+领袖头条调查披露 Megaspeed 如何成为英伟达芯片输华通道
+领袖头条五位 AI 巨头掌门人同意赴众议院作证谈安全
+领袖头条Anthropic 称 Claude 指纹模块数据正在删除
+领袖头条美监管扩大特斯拉门把手调查至 370 万辆车
+领袖头条路透：客户权衡谷歌与 AMD，英伟达竞争加剧
+领袖头条集邦预计存储涨价放缓至 3%–8%，美光下跌
+领袖头条SpaceX 申请发射 605 颗卫星组月球通信网
+领袖头条存在 26 年的 glibc 漏洞细节披露，现已修复
+领袖头条博通获上调至买入，在手合约收入达 1860 亿美元
+公司动态谷歌为 Gemini 加防护，防 AI 被用来破解加密
+公司动态MiniMax 称已全面升级网络安全体系
+公司动态大空头伯里警告英伟达担保规模达 1180 亿美元
+公司动态Azure 对谷歌云领先优势收窄至 25 亿美元
+公司动态OpenAI 持有 AMD 认股权证价值达 770 亿美元
+公司动态OpenAI 被指未达预期，甲骨文 6380 亿美元订单受关注
+公司动态思科股价创纪录，AI 销售额迈向 90 亿美元
+公司动态Meta 面临 458 亿美元法律账单，为储备金 2.3 倍
+公司动态ServiceNow 落地安永部署项目
+公司动态埃斯顿完成收购江苏智能股权，持股升至 95.0107%
+公司动态马斯克在缠讼八年后迎来重大法院裁决
+公司动态美股主要指数下跌，芯片股在清淡交投中走软
+公司动态匿名用户发布 AI 辅助的朗兰兹纲领部分证明
+公司动态索尼 PlayStation 新隐私政策允许用个人信息训练 AI</description>
+</item>
+<item>
 <title>2026-12-29 | 美国将长鑫存储移出五角大楼涉军企业名单</title>
 <link>https://nohho.github.io/tech-intel/#date=2026-12-29</link>
 <guid>https://nohho.github.io/tech-intel/#date=2026-12-29</guid>
@@ -1186,42 +1216,6 @@
 公司动态Grok Build更名：Cursor桌面应用改名，终端版成为配套工具
 公司动态Meta前WhatsApp安全高管报复诉讼继续推进
 公司动态奈飞挖来两位明星电影高管</description>
-</item>
-<item>
-<title>2026-11-30 | 特斯拉与SpaceX合并传闻持续发酵</title>
-<link>https://nohho.github.io/tech-intel/#date=2026-11-30</link>
-<guid>https://nohho.github.io/tech-intel/#date=2026-11-30</guid>
-<pubDate>2026-11-30</pubDate>
-<description>领袖头条特斯拉与SpaceX合并传闻持续发酵
-领袖头条中国叫停软银54亿美元收购ABB机器人业务
-领袖头条英伟达股价随黄仁勋去留大幅波动
-领袖头条OpenAI内部文件显示约15%对话寻求人生建议
-领袖头条DeepSeek V4 Pro安全评估称自我复制能力有限
-领袖头条DeepMind高管称强化学习推动Gemini能力跃升
-领袖头条Meta智能眼镜在全球遭遇管控收紧
-领袖头条华为因窃取商业秘密被判有罪
-领袖头条英伟达被曝要求新云厂商上报客户与算力需求
-领袖头条黄仁勋本周赴国会作证成市场焦点
-公司动态欧盟推迟讨论批准特斯拉自动驾驶技术
-公司动态特斯拉FSD V15将于十二月推送
-公司动态特斯拉提交文件披露收购EMAG意向
-公司动态特斯拉年度股东大会本周召开
-公司动态微软卷入美军云系统泄露事件质询
-公司动态亚马逊2200亿美元云支出计划带火AI基建股
-公司动态知名基金建仓亚马逊13.9亿美元成最大持仓
-公司动态亚马逊11月上涨6%，跑赢纳斯达克
-公司动态本周市场看点：Salesforce财报领衔
-公司动态荷兰政府力阻美国MATCH法案落地
-公司动态印度自动下架法令令Meta卷入政治风波
-公司动态亚马逊与Meta商谈解除AI代理Muse封锁
-公司动态AMD被指2027年挑战英伟达AI王座
-公司动态Salesforce被指为低估的AI与云计算股
-公司动态英伟达与440亿美元太空AI建设计划挂钩
-公司动态黄仁勋参议院听证会看点
-公司动态英伟达是世代性买入机会还是AI交易最大陷阱
-公司动态美光12月17日财报前瞻重于业绩本身
-公司动态巴西监管机构研讨亚马逊收购iRobot的竞争影响
-公司动态UiPath现金流价值引市场关注</description>
 </item>
 </channel>
 </rss>
