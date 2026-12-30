@@ -1,0 +1,641 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T06:30:00+08:00",
+ "top10": [
+  {
+   "id": "tech-20261231-001",
+   "title": "两家中国芯片公司在港上市首日双双翻倍",
+   "summary": "中国存储芯片厂商 XTX 与 AI 芯片设计公司 CVA Innovation 在香港上市首日分别上涨 114% 与 110%，表现抢眼。这也为香港市场收官，自 2010 年以来规模最大的 IPO 年份再添两宗受市场追捧的芯片新股。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261230/p30#a261230p30",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "股价异动",
+    "融资"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-31",
+   "time": "05:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-002",
+   "title": "消息称 SpaceX 曾长期用 Anthropic 模型训练 Grok",
+   "summary": "据 Techmeme 转述《纽约时报》消息，SpaceX 曾在一年多时间里秘密使用 Anthropic 的模型来训练 Grok。Anthropic 提出投诉后，SpaceX 已切断员工与特斯拉方面的相关访问权限，前沿模型的使用边界再成焦点。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261230/p26#a261230p26",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-30",
+   "time": "23:45",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-003",
+   "title": "博通拟向甲骨文提供 157 亿美元贷款买自家芯片",
+   "summary": "据 Yahoo Finance 报道，甲骨文正考虑一笔来自博通的 157 亿美元贷款，用于采购面向 OpenAI 的芯片。这类由供应商出资支持客户采购的循环融资安排，正成为 AI 算力交易中备受审视的新模式。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/oracle-eyes-15-7-billion-181105679.html?.tsrc=rss",
+   "company": "博通",
+   "company_en": "Broadcom",
+   "ticker": "AVGO",
+   "tags": [
+    "战略合作",
+    "融资"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-31",
+   "time": "02:11",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-004",
+   "title": "SK 海力士计划斥资 70 亿美元采购阿斯麦设备",
+   "summary": "据彭博社报道，SK 海力士计划投入 70 亿美元采购阿斯麦的芯片制造设备。存储厂商为下一轮产能与先进制程提前锁定关键设备，显示 AI 需求驱动下设备订单的竞争仍在加剧。标题级引用，详情见原文外链。",
+   "outlet": "Bloomberg",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMEhuTVR2S0pHVjZqdF9TeWw2RGhNQzl1TmItZFhvRHpLeXR4QUYyRGFrRDdsUWJjSlZQdVFOVTdtZW8tYTVnVGhpTHlUdGJiNUZ5ZVNPWVRNNzlYYnVvUW92QThaYW9vRXdWZmJqOXZJcXNtel9HeE9XUXdsR0tSQUNabmxvS2RKQXNrb2xoT2VUYTFhcnlHamEtX1ZWWFdRdWRSXzJtQURfNmtq?oc=5",
+   "company": "阿斯麦",
+   "company_en": "ASML Holding",
+   "ticker": "ASML",
+   "tags": [
+    "战略合作"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-30",
+   "time": "16:58",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-005",
+   "title": "Anthropic 称已挫败针对其系统的入侵尝试",
+   "summary": "据 Techmeme 转述路透社消息，知情人士称 Anthropic 发现并挫败了与谷歌此前披露手法相似的入侵尝试，目前没有迹象显示有任何资料被窃取。前沿 AI 公司的系统与模型资产正成为攻击者的重点目标。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261230/p29#a261230p29",
+   "company": "Anthropic",
+   "company_en": "Anthropic",
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-31",
+   "time": "03:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-006",
+   "title": "阿里发布 Qwen-Image-3.5 图像生成与编辑模型",
+   "summary": "阿里巴巴推出图像生成与编辑模型 Qwen-Image-3.5，称其在 100 多次编辑后仍能保持画面细节完整，并可原生生成透明背景图像。图像模型在多轮编辑一致性上的进步，正缩小与商用设计工具之间的差距。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261230/p19#a261230p19",
+   "company": "阿里巴巴",
+   "company_en": "Alibaba",
+   "ticker": null,
+   "tags": [
+    "AI 模型",
+    "新品发布"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-30",
+   "time": "20:35",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-007",
+   "title": "Snap 以最高 5 亿美元和解未成年人安全诉讼",
+   "summary": "Snap 与 39 个州及地方的总检察长达成和解，金额最高达 5 亿美元，并同意为青少年账户加强保护、增加使用时长限制等措施。社交平台围绕未成年人安全的诉讼压力，正在转化为具体的产品整改义务。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261230/p24#a261230p24",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "诉讼"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-30",
+   "time": "22:35",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-008",
+   "title": "美股连续第三日下跌，科技股受 AI 担忧拖累",
+   "summary": "据 Yahoo Finance 报道，美股连续第三个交易日下跌，科技股在不断升温的 AI 担忧下领跌。临近年末，市场对高估值 AI 交易的耐心正在经受考验，资金对盈利兑现与资本开支回报的要求明显提高。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/video/us-stocks-fall-third-day-212436391.html?.tsrc=rss",
+   "company": "英伟达",
+   "company_en": "NVIDIA",
+   "ticker": "NVDA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-31",
+   "time": "05:24",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-009",
+   "title": "Meta 首席 AI 官因贬低人类的言论惹争议",
+   "summary": "据《华尔街日报》报道，Meta 的首席 AI 官因贬低人类的言论而受到抨击，公司对外讲述的 AI 乐观叙事与内部表态之间的落差被推上台面。此事为标题级引用，具体表述与上下文以原文外链为准。",
+   "outlet": "WSJ",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRGxvOXIxb2Rla1RLZDlwcHd6b2Y2eUtTSUZiN0pqanVQUU1tb3VaTDlwZXBfTnRUYTVmQ1RZTzhrcFFZRUhVTDFFOUFQQ3BuakFWSkZVSENLMVp1VlRDbXFVR3NJcW1pczlETGlUYlpkeDhpdkFmLTNNRkgwN3dDb2JFdmxaZTNCUU42MkFWN3FNZS0xcExzVg?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "突发"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-31",
+   "time": "03:51",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-010",
+   "title": "英特尔洽谈投资数据中心 CPU 初创 RosaicLabs",
+   "summary": "据 Techmeme 转述 The Information 消息，英特尔曾洽谈投资数据中心 CPU 初创公司 RosaicLabs，并计划向其开放部分英特尔技术以加速芯片开发。英特尔正通过外部投资补强其在数据中心处理器上的技术短板。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261230/p23#a261230p23",
+   "company": "英特尔",
+   "company_en": "Intel",
+   "ticker": "INTC",
+   "tags": [
+    "战略合作",
+    "融资"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-30",
+   "time": "22:25",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "company_news": [
+  {
+   "id": "tech-20261231-011",
+   "title": "美法官拒绝阻止据称由 AI 工具主导的 Meta 裁员",
+   "summary": "据路透社报道，一名美国法官拒绝阻止 Meta 的一轮裁员，该轮裁员据称是在 AI 工具的指导下进行的。案件把算法参与人事决策的合规边界摆上法庭，企业用 AI 做组织调整时的程序风险值得持续跟踪。",
+   "outlet": "Reuters",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUVBOWENwVnBXRDNrLVNNRlJodVEyd2t2UGQwYm5yRENockhkS0dWWTFoTlhiRzV3bGMzUlVBT2pkUWFPUnN4Qk5nRkMzaWdobDlhN0Fxc1g3QllGVnJzaEwyTmxiTGxmMFNlaDJYcGVDWXlRRVJlLW9RdWRRZEpibzhqWGRKTnViY0JqMmpwYk1tX3R6NEk2WURFNE44MFd2b1ZBWFJDSEtlbzFRMlh5aGF2cEhMblBEX0E?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "诉讼"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-31",
+   "time": "02:45",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-012",
+   "title": "Meta 放弃就意大利选举数据罚款上诉",
+   "summary": "据路透社报道，Meta 已放弃就意大利一笔 2500 万欧元罚款的上诉，该罚款涉及其在选举期间的数据收集行为。欧洲监管对平台数据做法的追责仍在逐案落地，Meta 在当地的合规成本短期内难以下降。",
+   "outlet": "Reuters",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHE5Si0xWjM5SnJpNWpMT2YyX1lHVjZRbFhoVkI1X2JpeHAzVThmYWo2R3lRcnAzNU5nak9NMnhwYmZYZTI3UGNIZXIxT01OcVItYVcyOFp4bmZjREtsb2NpZ3B3MHdlSS1jV0ZpWjdlb1dwaUtyX3ExUW0zd0dfbFRhRDVCamk5ODVXcFE0cTJpSWlQWmhmN2NCY1d1S3JkaDBiWC1wa055dXI2dk5Xb3lhR016Y2NBWVBZ?oc=5",
+   "company": "Meta Platforms",
+   "company_en": "Meta Platforms",
+   "ticker": "META",
+   "tags": [
+    "监管政策"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-31",
+   "time": "01:22",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-013",
+   "title": "高盛预计亚马逊 AI 业务 2028 年约达 1370 亿美元",
+   "summary": "据 Yahoo Finance 转述高盛预计，亚马逊的 AI 业务规模到 2028 年约为 1370 亿美元，超过 AWS 在 2025 年的全部体量。若这一预期兑现，AI 将从云业务的增量选项变成亚马逊增长叙事的绝对主线。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1NvYXdqa2NrR0R1OW1Mb2lVZUQxbHBFUzlVaGZpTjZpRFdrc2NjRzhJVjh1WkdjVHRFaVc0bzN1V1NVMEFUSVRoZGhIdlVESWRZaW1SeTZHT2RvV3lOM05wZXRCTG80UEloZ3d1V0psUkNOaFVtN1ozOHVoSTB1SHlsTVFuTU5sbU9COVBwQnBPSkI4bDVsTXI4VQ?oc=5",
+   "company": "亚马逊",
+   "company_en": "Amazon",
+   "ticker": "AMZN",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-31",
+   "time": "05:19",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-014",
+   "title": "美光称 2027 年高带宽内存产能已售罄",
+   "summary": "据 Yahoo Finance 报道，美光面向 2027 年的高带宽内存已经售罄，文章同时讨论若价格继续上涨对公司意味着什么。HBM 供不应求的局面延续，存储厂商在 AI 供应链中的议价地位仍在强化。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-sold-high-bandwidth-190207457.html?.tsrc=rss",
+   "company": "美光",
+   "company_en": "Micron Technology",
+   "ticker": "MU",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-31",
+   "time": "03:02",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-015",
+   "title": "马斯克称特斯拉上海工厂 2026 年产车 100 万辆",
+   "summary": "据 Yahoo Finance 报道，马斯克称赞特斯拉上海工厂表现惊人，该厂在 2026 年已建成 100 万辆车，全年有望创下纪录。上海工厂仍是特斯拉全球产量与出口的关键支点，其产能利用率牵动交付预期。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUW1MaENBb0ozMVhJS2dmSEtMeVBYYVA1cXk0UlFCSnpCS2lFdW9tTkJJdHZqMjRKVnhGS3RwQldqdWtIRmViWVlMRWpiQW1UZjhhdnFVSU5Dc1dqVHFYTVBPdXpObTJYb2d3UUF6TXBNcWdQTXMtTnpndzFZSUNIWlV6MGFYNldrNEdJY0ZIZ2ZtSEdxdGpkZ2lZU0V0dlNCMzFj?oc=5",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-31",
+   "time": "04:44",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-016",
+   "title": "思科股价创历史新高，市场问 2027 年还有多大空间",
+   "summary": "据 Yahoo Finance 报道，思科股价创下历史新高，讨论焦点随即转向 2027 年是否还有进一步上涨空间。AI 网络设备需求是这轮重估的主要背景，老牌网络厂商正在重新回到增长股的讨论名单之中。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-high-182900248.html?.tsrc=rss",
+   "company": "思科",
+   "company_en": "Cisco Systems",
+   "ticker": "CSCO",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-31",
+   "time": "02:29",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-017",
+   "title": "AI 威胁推高网络安全股，CrowdStrike 等走强",
+   "summary": "据 Yahoo Finance 报道，AI 带来的新型威胁推动 CrowdStrike、Okta 与 Palo Alto Networks 等网络安全股在周三走高，文章并梳理了华尔街对后续走势的看法。攻击面随 AI 扩张，防御支出随之抬升。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/article/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html?.tsrc=rss",
+   "company": "CrowdStrike",
+   "company_en": "CrowdStrike",
+   "ticker": "CRWD",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "网络安全",
+   "date": "2026-12-31",
+   "time": "03:11",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-018",
+   "title": "奈飞下调 2026 年广告收入预期，寄望新市场",
+   "summary": "据 Yahoo Finance 报道，奈飞已下调其 2026 年广告收入预期，文章讨论 15 个新市场能否在 2027 年帮上忙。广告业务被视为奈飞下一阶段的增长引擎，预期下调意味着这块业务的爬坡速度慢于此前设想。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-cut-2026-ad-190119149.html?.tsrc=rss",
+   "company": "奈飞",
+   "company_en": "Netflix",
+   "ticker": "NFLX",
+   "tags": [
+    "财报"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-31",
+   "time": "03:01",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-019",
+   "title": "微软 AI 变现势头获对冲基金关注",
+   "summary": "据 Yahoo Finance 报道，微软的 AI 变现推进正在积聚势头，对冲基金也开始留意这一变化。市场对科技巨头的考核正从投入规模转向收入转化，能把算力开支变成订阅与云收入的公司更容易获得溢价。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ai-monetization-push-gaining-202211339.html?.tsrc=rss",
+   "company": "微软",
+   "company_en": "Microsoft",
+   "ticker": "MSFT",
+   "tags": [
+    "AI 模型"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-31",
+   "time": "04:22",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-020",
+   "title": "帕兰提尔上调指引后，多头逻辑或生变",
+   "summary": "据 Yahoo Finance 报道，在帕兰提尔上调业绩指引之后，其股票的多头论证可能随之改变，文章梳理了支持看涨的理由。指引上调通常意味着订单能见度改善，但高估值下任何预期差都会放大股价波动。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-palantir-210927655.html?.tsrc=rss",
+   "company": "帕兰提尔",
+   "company_en": "Palantir Technologies",
+   "ticker": "PLTR",
+   "tags": [
+    "财报"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-31",
+   "time": "05:09",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-021",
+   "title": "苹果内存成本飙升，被视为美光与三星的警示",
+   "summary": "据 Yahoo Finance 报道，苹果的内存成本正在飙升，文章认为这同时是对美光与三星的一个警示信号。存储涨价在产业链上是双刃剑，上游厂商受益于价格，下游整机厂商则要消化成本并权衡售价策略。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html?.tsrc=rss",
+   "company": "苹果",
+   "company_en": "Apple",
+   "ticker": "AAPL",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-31",
+   "time": "01:49",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-022",
+   "title": "特斯拉走向 2022 年以来最大年度股价跌幅",
+   "summary": "据 Yahoo Finance 报道，特斯拉正走向 2022 年以来的最大年度股价跌幅。交付、估值与业务叙事多重压力叠加之下，这家电动车龙头在年末收官阶段的表现，成为观察成长股情绪的一个窗口。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFlOczNUcFRQMmhOdm4xY0RXakJXNlJsN2NMZHdpRjMydzdiQ181MGJ6dnQwSndKdlA3SHVKdkJjYmNkdFlHc1FPSlZ3MmExUXZMMUlfM3ZVSGR0NXFxTThXc3dPQml3T1ZTMzdoQU5xdUlhVC04aEF4d2dUQ25pd0lOSENvcTB1NTNGem13WWxqMVRJY3FURE05Q1FpUXc5bnBrbzkzTldMY2ItMzNQNzlXdXhUa20zRG1qc3dQWGs?oc=5",
+   "company": "特斯拉",
+   "company_en": "Tesla",
+   "ticker": "TSLA",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-30",
+   "time": "23:32",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-023",
+   "title": "AMD 股价今年跑赢英伟达，2027 年能否再胜引讨论",
+   "summary": "据 Yahoo Finance 报道，AMD 股价今年的表现跑赢了英伟达，文章讨论它在 2027 年能否再次压过这位竞争对手。两家公司在 AI 加速器上的份额之争，最终仍要落到产品节奏与大客户订单的兑现上。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGcycjFlMF9zbVN4dV90RWhOd1BmeUZzeXJoYVdTUTg3SjlDMTRRSUJ3Wmh4OXdPREZDd1c5WURRamxCTWtwaHhCSVJSTFpSbjRReWdGTHh6aXAwclVpLTEwalRRZHNlb3MyZUs3a3BkNlNfWmdFdDB4RElETU5Ma29IdkpwS01zVFh1TVlYelcxSHlyT3JWak9n?oc=5",
+   "company": "超威半导体",
+   "company_en": "Advanced Micro Devices",
+   "ticker": "AMD",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-31",
+   "time": "03:42",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-024",
+   "title": "Lumentum 十月高点在前，美满出价能否匹配成焦点",
+   "summary": "据 Yahoo Finance 报道，Lumentum 股价曾在十月触及 1133.40 美元，文章讨论美满电子的收购出价能否与这一价格相匹配。这宗潜在交易的价格锚，直接关系到光通信板块并购估值的参照系。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-hit-1-133-190001634.html?.tsrc=rss",
+   "company": "美满电子",
+   "company_en": "Marvell Technology",
+   "ticker": "MRVL",
+   "tags": [
+    "并购"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-31",
+   "time": "03:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-025",
+   "title": "Mozilla 称 DMA 选择屏为 Firefox 带来逾 800 万用户",
+   "summary": "Mozilla 首席执行官表示，欧盟数字市场法的浏览器选择屏为 Firefox 带来 800 多万新用户，但 Windows 11 的一处提示又让其流失约 100 万用户，公司目标是 2027 年收入超过 8 亿美元。默认入口之争仍在继续。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261230/p27#a261230p27",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-31",
+   "time": "00:40",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-026",
+   "title": "NRG 签 15 年协议为未具名 AI 巨头供约 1GW 电力",
+   "summary": "NRG 签署一份为期 15 年的协议，将通过一座计划投资 32 亿美元的得州燃气电厂，为一家未具名的 AI 超大规模厂商供应约 1GW 电力，并正洽谈再供 2.4GW。电力正成为 AI 扩张最硬的约束之一。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261230/p21#a261230p21",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "战略合作"
+   ],
+   "section": "硬件存储",
+   "date": "2026-12-30",
+   "time": "21:30",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-027",
+   "title": "特朗普签署法案，禁止与死亡等事件挂钩的预测市场合约",
+   "summary": "特朗普签署一项法案，禁止与恐怖主义、暗杀、战争、美国军事行动或个人死亡挂钩的预测市场合约。预测市场近年扩张迅速，监管者开始为其可交易事件的边界划出明确红线，平台合规范围随之收窄。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261230/p28#a261230p28",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-31",
+   "time": "01:05",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-028",
+   "title": "印度执法局指控 CoinSwitch 约 50 亿美元跨境交易违规",
+   "summary": "印度执法局指控当地加密货币交易所 CoinSwitch 进行了约 50 亿美元的跨境交易，涉嫌违反外汇法律。印度对加密行业的执法口径持续收紧，交易所在当地展业的合规成本与不确定性同步上升。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261230/p25#a261230p25",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-30",
+   "time": "23:35",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-029",
+   "title": "美 SEC 旧规被指掩盖 AI 循环融资与集中度风险",
+   "summary": "据《华尔街日报》经 Techmeme 转述，2020 年美国证监会的一项规则变更取消了披露占收入一成以上客户名称的要求，被认为掩盖了 AI 循环融资与客户集中度风险。透明度缺口正成为审视 AI 交易的议题。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261230/p22#a261230p22",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "监管政策",
+    "融资"
+   ],
+   "section": "AI前沿",
+   "date": "2026-12-30",
+   "time": "22:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-030",
+   "title": "消息称俄方曾警告马斯克星链卫星或成打击目标",
+   "summary": "据《华尔街日报》经 Techmeme 转述，俄方曾在夏末警告马斯克，若乌克兰继续使用星链在前线后方实施打击，SpaceX 的卫星将被视为合法目标。商业卫星系统深度卷入战场后，其安全边界愈发模糊。",
+   "outlet": "Techmeme",
+   "first_party": false,
+   "url": "https://www.techmeme.com/261230/p16#a261230p16",
+   "company": null,
+   "company_en": null,
+   "ticker": null,
+   "tags": [
+    "突发"
+   ],
+   "section": "权重科技",
+   "date": "2026-12-30",
+   "time": "19:10",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-031",
+   "title": "财捷面临 AI 投入压力，投资者是否该行动引讨论",
+   "summary": "据 Yahoo Finance 报道，文章讨论 AI 支出压力是否应促使财捷的股票投资者采取行动。软件公司普遍面临两难：不投入 AI 怕掉队，大举投入又会侵蚀利润率，市场对投入产出比的审视正在变严。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ai-spending-pressure-require-action-180729119.html?.tsrc=rss",
+   "company": "财捷",
+   "company_en": "Intuit",
+   "ticker": "INTU",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-31",
+   "time": "02:07",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-032",
+   "title": "欧特克获评级上调至买入",
+   "summary": "据 Yahoo Finance 报道，欧特克获得评级上调至买入，文章汇总了投资者需要了解的要点。评级调整往往反映分析师对其订单与现金流预期的修正，具体目标与论证细节可通过原文外链进一步核对。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/know-autodesk-adsk-rating-upgrade-160002843.html?.tsrc=rss",
+   "company": "欧特克",
+   "company_en": "Autodesk",
+   "ticker": "ADSK",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "软件云AI",
+   "date": "2026-12-31",
+   "time": "00:00",
+   "text_en": "",
+   "title_en": ""
+  },
+  {
+   "id": "tech-20261231-033",
+   "title": "阿斯特拉在出口消息后被认为现金流估值合理",
+   "summary": "据 Yahoo Finance 报道，在出口相关消息之后，阿斯特拉的股价按现金流口径看被认为处于合理水平。AI 互连芯片厂商的估值锚正从收入增速逐步扩展到现金流，市场对其盈利质量的要求在提高。",
+   "outlet": "Yahoo Finance",
+   "first_party": false,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-alab-stock-looks-200709847.html?.tsrc=rss",
+   "company": "阿斯特拉",
+   "company_en": "Astera Labs",
+   "ticker": "ALAB",
+   "tags": [
+    "股价异动"
+   ],
+   "section": "芯片半导体",
+   "date": "2026-12-31",
+   "time": "04:07",
+   "text_en": "",
+   "title_en": ""
+  }
+ ],
+ "breaking": []
+}
