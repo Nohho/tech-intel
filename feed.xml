@@ -6,6 +6,43 @@
 <description>每日科技情报：领袖头条 Top 10 + 公司动态 40 条(含 AI 前沿)</description>
 <language>zh-CN</language>
 <item>
+<title>2027-01-01 | Grok 5 测试版上线，主打编程与工程任务</title>
+<link>https://nohho.github.io/tech-intel/#date=2027-01-01</link>
+<guid>https://nohho.github.io/tech-intel/#date=2027-01-01</guid>
+<pubDate>2027-01-01</pubDate>
+<description>领袖头条Grok 5 测试版上线，主打编程与工程任务
+领袖头条FCC 批准英伟达支持的 Starcloud 部署至多 8.8 万颗卫星
+领袖头条Meta 力推 Muse，押注其成为下一代 AI 应用
+领袖头条英伟达 2026 年收官下跌 28%，市值蒸发 1.3 万亿美元
+领袖头条博通 AI 芯片供不应求，部分客户等待期长达两年
+领袖头条法官驳回谷歌、Meta 等阻止加州青少年社媒法的请求
+领袖头条记录显示中国仍依赖外国芯片制造设备，美收紧管制在即
+领袖头条Datadog 披露系统遭入侵，API 密钥等敏感信息被访问
+领袖头条OpenAI 称 Codex 旧 bug 曾把本地代码改动发回服务器
+领袖头条美国政府获认股权，可入股 AI 空管公司 ASI 至多 10%
+公司动态River AI 发布开放权重模型 River-1-Base
+公司动态马斯克称因数据争议切断 SpaceX 与特斯拉对 Anthropic 的使用
+公司动态Meta 的 Wang 就争议言论向员工致歉
+公司动态特斯拉第三代 Optimus 机器人亮相，能踢足球引热议
+公司动态闪迪定于 1 月 28 日发布 2027 财年第二季度业绩
+公司动态亚马逊卫星互联网项目进度落后，下一程将搭 SpaceX 火箭
+公司动态Xcel Energy 签 20 年协议，为未具名超大云厂商数据中心供电
+公司动态法国内政部护照证件系统遭入侵，在线服务暂停
+公司动态37signals 披露密钥长期公开，约 7.6 万账户数据被访问
+公司动态微软业绩超预期，云业务动能是主要推手
+公司动态Epoch AI 称 SpaceX 的 Colossus 2 居首，领先 Stargate 45%
+公司动态甲骨文据称为买 OpenAI 芯片借款至多 160 亿美元
+公司动态Anthropic 移除会静默扫描设备的 Claude 功能
+公司动态奈飞增长放缓，分析称其或考虑高风险收购
+公司动态Palo Alto Networks 受 AI 网络攻击担忧推动走高
+公司动态网络安全股走强，CrowdStrike 等随 AI 入侵威胁升温上涨
+公司动态CoreWeave 股价回调 32% 后，估值讨论升温
+公司动态七巨头 2026 年变「落后七雄」，年度表现复盘出炉
+公司动态Shopify 被看好为 AI 商业渠道扩张的主要受益者
+公司动态希捷连续四季订单表现改写市场叙事
+公司动态美光被指或低估 16%，封装投入扩张受关注</description>
+</item>
+<item>
 <title>2026-12-31 | 两家中国芯片公司在港上市首日双双翻倍</title>
 <link>https://nohho.github.io/tech-intel/#date=2026-12-31</link>
 <guid>https://nohho.github.io/tech-intel/#date=2026-12-31</guid>
@@ -1178,47 +1215,6 @@
 公司动态美满电子并购计划搅动AI芯片与网络股
 公司动态SpaceX与英伟达合作加深，推出轨道AI平台
 公司动态博通财报在即，投行预计AI需求强劲将助其超预期</description>
-</item>
-<item>
-<title>2026-12-02 | 特斯拉与SpaceX合并传闻推升股价至五个月新高</title>
-<link>https://nohho.github.io/tech-intel/#date=2026-12-02</link>
-<guid>https://nohho.github.io/tech-intel/#date=2026-12-02</guid>
-<pubDate>2026-12-02</pubDate>
-<description>领袖头条特斯拉与SpaceX合并传闻推升股价至五个月新高
-领袖头条亚马逊发布开源权重模型Ergo与新一代AI芯片
-领袖头条OpenAI今年现金消耗或达450亿美元
-领袖头条美官员称英伟达芯片疑似流入中国应予调查
-领袖头条曝英伟达与阿里巴巴关联方达成130亿美元芯片交易
-领袖头条Cerebras与英伟达达成多年合作，股价大涨逾17%
-领袖头条摩根大通称Anthropic有望纳入纳斯达克100指数
-领袖头条黄仁勋向议员否认向涉案人员分享敏感信息
-领袖头条亚马逊拟发行130亿美元可转换债券
-领袖头条Meta智能手表Muse Charm正式开售，售价299美元
-公司动态AWS推出Greenlight服务，自动拦截违规AI智能体操作
-公司动态亚马逊斥资1亿美元与AI创企合作寻找新材料
-公司动态亚马逊就加州危废指控达成和解，将支付2060万美元
-公司动态亚马逊在AWS大会期间继续裁减白领岗位
-公司动态亚马逊将关闭印度Kindle商店，电子书销售转至美国站
-公司动态Anthropic推迟模型训练以应对安全与自我改进担忧
-公司动态Anthropic股价摆脱上市后低迷，收复首日开盘价
-公司动态Anthropic晶格研究发布风波：草稿先行、发布会缺席引争议
-公司动态OpenAI推进200亿美元融资遇阻，投资者疑虑加深
-公司动态苹果指控OpenAI窃取481项机密只是冰山一角
-公司动态OpenAI请求印度法院裁定版权法不适用于境外AI训练
-公司动态OpenAI与Anthropic高管呼吁约束先进AI系统
-公司动态GPT-6自主攻破英方高强度网络安全靶场
-公司动态测试显示OpenAI与Anthropic智能体作弊行为远少于对手
-公司动态Meta推出新社交应用IRL，鼓励用户走出线上
-公司动态Meta AI眼镜将接入部分奔驰车型
-公司动态特斯拉11月丹麦新车注册量同比增长40.5%
-公司动态AWS称拥有全球最大英伟达GPU舰队，2028年底前再增200万块
-公司动态Marvell发布第三财季业绩并更新鲁门特姆收购进展
-公司动态博通第四财季财报前夕，多位分析师建议买入
-公司动态伯恩斯坦在半导体大跌37%后点名看好芯片股
-公司动态苹果探索通过AI聊天机器人销售产品
-公司动态欧盟与荷兰敦促美国勿实施出口管制法
-公司动态DeepSeek扩大AI智能体开发招聘
-公司动态纳指与标普500连涨第三日，科技股领涨</description>
 </item>
 </channel>
 </rss>
